@@ -117,6 +117,17 @@ if (typeof document !== 'undefined') (async () => {
   const cap = s => s[0].toUpperCase() + s.slice(1);
   const article = s => (/^[aeiou]/.test(s) ? 'an ' : 'a ') + s;
   const fmtCF = s => s.replace(/√(\d+)/g, '√<span style="text-decoration:overline">$1</span>');
+  // 28 Nov: a scale with no expression in radicals, as the root of an irreducible integer polynomial in an interval
+  const algText = a => {
+    const terms = [];
+    for (let k = a.coeffs.length - 1; k >= 0; k--) {
+      const c = a.coeffs[k]; if (c === '0') continue;
+      const neg = c.startsWith('-'), m = neg ? c.slice(1) : c;
+      const mono = k === 0 ? m : `${m === '1' ? '' : m}x${k > 1 ? '^' + k : ''}`;
+      terms.push((terms.length ? (neg ? ' - ' : ' + ') : (neg ? '-' : '')) + mono);
+    }
+    return `s ≈ ${a.value}…, the only root in [${a.lo}, ${a.hi}] of ${terms.join('')} (irreducible over Q; Galois group ${a.galois || 'not computed'}, so no expression in radicals). Found by ${a.by || ''}, ${a.issue || ''}`;
+  };
   const pct = r => (100 * (r.sf / r.ref - 1)).toFixed(2);
   const pad = n => String(n).padStart(2, '0');
   const chartScale = r => r.st ?? r.published_sf ?? r.sf;
@@ -351,7 +362,7 @@ if (typeof document !== 'undefined') (async () => {
       const tr = document.createElement('tr');
       if (!r) { tr.innerHTML = `<td class="n">${n}</td><td class="pending" colspan="${ncol}">no packing yet</td>`; tr.style.cursor = 'default'; tb.appendChild(tr); continue }
       tr.tabIndex = 0; tr.dataset.n = n;
-      tr.innerHTML = `<td class="n">${n}</td><td class="s">${r.s}</td><td class="cf"${r.cfby ? ` title="Closed form by ${escapeHTML(r.cfby)}"` : ''}>${r.cf ? fmtCF(r.cf) + (r.cfby ? '<sup>†</sup>' : '') : ''}</td>` +
+      tr.innerHTML = `<td class="n">${n}</td><td class="s">${r.s}</td><td class="cf"${r.cfby ? ` title="Closed form by ${escapeHTML(r.cfby)}"` : r.alg ? ` title="${escapeHTML(algText(r.alg))}"` : ''}>${r.cf ? fmtCF(r.cf) + (r.cfby ? '<sup>†</sup>' : '') : r.alg ? `algebraic, degree ${r.alg.deg}<sup>†</sup>` : ''}</td>` +
         (p.hasref ? `<td class="mut" title="${escapeHTML(r.refsrc || '')}">${r.ref != null ? r.ref.toFixed(5) + (r.refcode && !r.external ? ' ' + r.refcode : '') : ''}</td><td>${chip(r)}</td>` : '') +
         `<td class="mut">${r.den.toFixed(3)}</td><td class="mut">${r.vlb.toFixed(3)}</td>` +
         `<td>${r.ok ? '<span class="tick" title="Exact certificate: CERTIFIED">✓ certified</span>' : r.source_only ? `<span class="mut" title="Source linked; no coordinates or local certificate">${r.author_report ? 'author report' : 'published source'}</span>` : r.ver ? '<span class="tick" title="Floating-point check passed; exact certificate pending">✓ float-checked</span>' : '<span class="cross">pending</span>'}</td>`;
@@ -471,7 +482,8 @@ if (typeof document !== 'undefined') (async () => {
       facts.push(['Orientations', k === 1 ? 'all pieces are translates of one another' : k === r.n ? `${k}, every piece oriented differently` :
         k <= 8 ? `${k} (${sizes.join(' + ')} pieces)` : `${k} (largest groups: ${sizes.slice(0, 5).join(', ')} pieces)`]);
     }
-    facts.push(['Origin', escapeHTML(r.external ? `${r.source_derivation ? 'Source construction credit: ' : 'Published construction by '}${r.source_author || r.who}` : r.who && /published packing/.test(r.who) ? r.who : r.derived ? `record = ${r.derived}` : `found by ${r.who || 'the search'}` + (r.move ? ` (move: ${r.move})` : ''))]);
+    facts.push(['Origin', escapeHTML(r.external ? `${r.source_derivation ? 'Source construction credit: ' : 'Published construction by '}${r.source_author || r.who}` : r.who && /published packing/.test(r.who) ? r.who : r.derived ? `record = ${r.derived}; ${r.who}` : `found by ${r.who || 'the search'}` + (r.move ? ` (move: ${r.move})` : ''))]);
+    if (r.alg) facts.push(['Algebraic value', escapeHTML(algText(r.alg))]);
     const derivation = packingDerivationText(r.source_derivation);
     if (derivation) facts.push(['Derivation', escapeHTML(derivation)]);
     if (r.refined_by) facts.push(['Certificate refinement', escapeHTML(`${r.refined_by}; inherited piece positions and orientations, smaller certified container padding.`)]);
