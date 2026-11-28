@@ -1,0 +1,2 @@
+rtcinrtc_n44: 44 pieces, 126 near pairs tested; min wall gap 1.050000e-07, min pair separation 1.050000e-07
+VALID

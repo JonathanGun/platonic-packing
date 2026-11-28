@@ -1,0 +1,555 @@
+{
+ "about": "Closed forms for rows the site shows from a file other than the catalogue record (a community or published packing with the same scale). Each is bound to that file by SHA-256; its tight scale was computed here (scripts/community_sync.py method) and the closed form is at most it and within 2.4e-7 of it.",
+ "files": {
+  "records/community/cubincub/cubincub_n14_pingyou_20261013.json": {
+   "record_id": "cubincub_n14",
+   "sha256": "6efa7d5175597ea04528b5fd7dd11d440ebce9ec35ef3dd2a48e88dd76a4a55d",
+   "closed_form": "7*√2/10 + 2",
+   "s_tight_computed": 2.989949666070524,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 19,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubinoct/cubinoct_n24_pingyou_20261013.json": {
+   "record_id": "cubinoct_n24",
+   "sha256": "4a833553d14a67022c67286194c2e11db977d04a4a45f1e27b4fe258a57eabb7",
+   "closed_form": "√2/2 + 4",
+   "s_tight_computed": 4.707107081199093,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubinoct/cubinoct_n25_pingyou_20261013.json": {
+   "record_id": "cubinoct_n25",
+   "sha256": "2e767d1753b9b517106053b883b668c97c8bd2f349c52f21b3e25eea2b98e923",
+   "closed_form": "√2/2 + 4",
+   "s_tight_computed": 4.70710714424372,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n27_submission_13_25e61f5147b5.json": {
+   "record_id": "cubintet_n27",
+   "sha256": "dd83d74bfb9e890f2c5a64cb48bde235d33ec3bcf9485561c96f73dda1640ed7",
+   "closed_form": "√6/2 + 2 + 8*√3/3",
+   "s_tight_computed": 7.843547069549613,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n36_submission_13_37a3dd13541e.json": {
+   "record_id": "cubintet_n36",
+   "sha256": "bffa8377f071c8e7d88d46ea09ef3899f1175c0c56e20a408a3ef89c5b0a66c9",
+   "closed_form": "2*√3/3 + √6/2 + 6",
+   "s_tight_computed": 8.37944545977084,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n37_submission_13_607f6de5785f.json": {
+   "record_id": "cubintet_n37",
+   "sha256": "e6a973508b57cccd1e0a4ae16306159688df7bca6cbda5e3b225e6e334c29634",
+   "closed_form": "√6/2 + 4*√3/3 + 5",
+   "s_tight_computed": 8.5341459996971,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n38_submission_13_50d53de5b464.json": {
+   "record_id": "cubintet_n38",
+   "sha256": "70bff02a68bb522e058902cf51ed9ce0d84d63ceb493de6d1080b7eeff43a9bf",
+   "closed_form": "2*√3/3 + √6 + 5",
+   "s_tight_computed": 8.60419033340988,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n39_submission_13_e18910c9e503.json": {
+   "record_id": "cubintet_n39",
+   "sha256": "215e6ee6ad1c8936c66b59969f69ecd7eaf15b3225af0f6bdb355c7ee5288aab",
+   "closed_form": "√6/2 + 2*√3 + 4",
+   "s_tight_computed": 8.688846539623356,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/cubintet/cubintet_n40_submission_13_7b09dde3e11f.json": {
+   "record_id": "cubintet_n40",
+   "sha256": "918a6fd9a6499de11ffa440531ab6d7221ab10a83d270b39d5fcff10ff08a039",
+   "closed_form": "4*√3/3 + √6 + 4",
+   "s_tight_computed": 8.758890873336137,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/dodincub/dodincub_n28_submission_101_c4e71dea67e5.json": {
+   "record_id": "dodincub_n28",
+   "sha256": "f3c2739830e71461ae9f0886634019435bb8d6ca6a9c5c4147494bef1d4ee9e3",
+   "closed_form": "3 + 2*√5",
+   "s_tight_computed": 7.472136172981048,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/dodincub/dodincub_n29_submission_101_fae4fd494104.json": {
+   "record_id": "dodincub_n29",
+   "sha256": "9a13b09d239a0f8836ca9f9d058946c36ec4d1b2cb7b2b1405f9f7d93127ea41",
+   "closed_form": "3 + 2*√5",
+   "s_tight_computed": 7.472136172981048,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/dodincub/dodincub_n30_submission_101_6f7b89c04642.json": {
+   "record_id": "dodincub_n30",
+   "sha256": "a864c18d07b3887c4dc33f9eae2ad27a55fa931703269a744efa1eaa69bb3dba",
+   "closed_form": "3 + 2*√5",
+   "s_tight_computed": 7.472136172981048,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/dodindod/dodindod_n13_pingyou_20261013.json": {
+   "record_id": "dodindod_n13",
+   "sha256": "a62ea92e601582f394cc0c199fd8107599c9b360b84b5113034d47e1bee79d20",
+   "closed_form": "19/5 - 2*√(5)/5",
+   "s_tight_computed": 2.905572894565775,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/dodindod/dodindod_n15_pingyou_20261013.json": {
+   "record_id": "dodindod_n15",
+   "sha256": "3e789b9effd22e79be5ab56ae5e3963d1c93ace8ab423d2c4cd6d89fa90f404b",
+   "closed_form": "223/242 + 229*√5/242",
+   "s_tight_computed": 3.0374363181290573,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/dodindod/dodindod_n17_pingyou_20261013.json": {
+   "record_id": "dodindod_n17",
+   "sha256": "dd1cffe4aaa66acc623a69864e94d81459d989fee6a4831ec8fa47a15bc3ecfc",
+   "closed_form": "6/5 + 22*√(5)/25",
+   "s_tight_computed": 3.167739917537402,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/dodindod/dodindod_n21_pingyou_20261013.json": {
+   "record_id": "dodindod_n21",
+   "sha256": "c1cfd2258a04765413d05f120e944909f1ad12a9bec6ffa02c2e98b03f7160b1",
+   "closed_form": "-6 + 21*√(5)/5",
+   "s_tight_computed": 3.391485612883792,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/dodindod/dodindod_n27_pingyou_20261013.json": {
+   "record_id": "dodindod_n27",
+   "sha256": "500188db65d72224f53108a56fec60f264f7bbfc10758606196c28d845711e51",
+   "closed_form": "√(10*√5 + 50)/5 + 2",
+   "s_tight_computed": 3.701301737992033,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/icoinico/icoinico_n09_pingyou_20261013.json": {
+   "record_id": "icoinico_n09",
+   "sha256": "e289f7d41708e50a0a5ec6108b6adc6313ff395e2409faa2fa23e4351bcd292a",
+   "closed_form": "127*√5/271 + 416/271",
+   "s_tight_computed": 2.5829544705652014,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/icoinico/icoinico_n10_pingyou_20261013.json": {
+   "record_id": "icoinico_n10",
+   "sha256": "81b36326347b667151fae0d2415fab230952cc58a215161833a89eb37b75d44a",
+   "closed_form": "71/88 + (3*√(-118 + 53*√5) + 70*√5)/88",
+   "s_tight_computed": 2.6098927301639723,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 109,
+   "first_sent_in": "#99"
+  },
+  "records/community/icoinico/icoinico_n14_pingyou_20261013.json": {
+   "record_id": "icoinico_n14",
+   "sha256": "f68379ae6482d901ccc50b4f8e799088adb24e6892c4a64d854f69603337fa63",
+   "closed_form": "1/7 + 9*√(5)/7",
+   "s_tight_computed": 3.0178018321714983,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/icoinico/icoinico_n26_pingyou_20261013.json": {
+   "record_id": "icoinico_n26",
+   "sha256": "c75be8f976c3b3d59f1c57ba1142f68e335800d93176827ceb89c4109ad3ca87",
+   "closed_form": "50545/36502 + 37359*√5/36502",
+   "s_tight_computed": 3.673285574138378,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octincub/octincub_n07_pingyou_20261013.json": {
+   "record_id": "octincub_n07",
+   "sha256": "7bdb67220adb4c09588f8f1633859c7468152588ea832502db1c414aa776655b",
+   "closed_form": "19*√2/15",
+   "s_tight_computed": 1.7913372829289755,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octincub/octincub_n08_pingyou_20261013.json": {
+   "record_id": "octincub_n08",
+   "sha256": "e897dc5ced16a231de433fbc068ab90ae4fd0c9287aab6c744e55b0f0f7b6514",
+   "closed_form": "19*√2/15",
+   "s_tight_computed": 1.7913372829290004,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octincub/octincub_n10_pingyou_20261013.json": {
+   "record_id": "octincub_n10",
+   "sha256": "cb9b9ed0b5f2acf34151d6837a859edcc8b02201833c90d32f5e736267276775",
+   "closed_form": "1801*√2/1185",
+   "s_tight_computed": 2.149366076746316,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octincub/octincub_n26_pingyou_20261013.json": {
+   "record_id": "octincub_n26",
+   "sha256": "55906ec861faab8df0322bbbfdb760d0064dbc052cd19dfc799feb1929e849c8",
+   "closed_form": "28*√2/15",
+   "s_tight_computed": 2.639865524276508,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octincub/octincub_n27_pingyou_20261013.json": {
+   "record_id": "octincub_n27",
+   "sha256": "577852dcbe6de5bfc4c643c73fb4a5f5541be0cdd4e73be7f1409740e02fb4aa",
+   "closed_form": "28*√2/15",
+   "s_tight_computed": 2.6398655242765448,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octinoct/octinoct_n33_pingyou_20261013.json": {
+   "record_id": "octinoct_n33",
+   "sha256": "61f89b16b27e56e0c7cd0b27f8bbc17cffadc7d5b0204ba3597ab0db71afcf18",
+   "closed_form": "71/19",
+   "s_tight_computed": 3.736842440456626,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/community/octinoct/octinoct_n61_submission_123_7895197160e2.json": {
+   "record_id": "octinoct_n61",
+   "sha256": "2f87844a9b2cf574b334717eff8aa5a68909d1437e6058f69e7980d4d797f46f",
+   "closed_form": "9/2",
+   "s_tight_computed": 4.500000350000003,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/octinoct/octinoct_n62_submission_123_cc445aff7314.json": {
+   "record_id": "octinoct_n62",
+   "sha256": "1bf2a0bd7387fae8208bb82e50d6010cc5c7e7b66a61e6d424b6dd1d9fcd1740",
+   "closed_form": "9/2",
+   "s_tight_computed": 4.500000350000013,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/octinoct/octinoct_n90_submission_123_6fc0207422b5.json": {
+   "record_id": "octinoct_n90",
+   "sha256": "29e3a2e04b003aa25f87498e58ab1b6036854b5c7651a75913222c0f1f219e51",
+   "closed_form": "5",
+   "s_tight_computed": 5.000000400000003,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/octintet/octintet_n57_submission_123_f88fe8051183.json": {
+   "record_id": "octintet_n57",
+   "sha256": "e8ace31f233cfd8b1897fdaf94d3a5a879f68d3f2b46338de270b75ab77ca7bc",
+   "closed_form": "7",
+   "s_tight_computed": 7.000000500000032,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/octintet/octintet_n70_submission_123_11dc58a9b388.json": {
+   "record_id": "octintet_n70",
+   "sha256": "3c90b520ce27d7486bdd3df81830f6796d45beb80ae0a0f66702759dcfa9d18b",
+   "closed_form": "15/2",
+   "s_tight_computed": 7.500000550000035,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/octintet/octintet_n87_submission_123_c96455d31109.json": {
+   "record_id": "octintet_n87",
+   "sha256": "6c58b4af871384d4f35fc73c7bfc46cc15d5b15a3ff197b9f9474e340533aeec",
+   "closed_form": "8",
+   "s_tight_computed": 8.00000060000005,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#143"
+  },
+  "records/community/tetintet/tetintet_n18_pingyou_20261013.json": {
+   "record_id": "tetintet_n18",
+   "sha256": "352c55801ffecbd0010f023075a272e343654a4f1324416d5f5f4481b78e62f9",
+   "closed_form": "251704511789/6577993305 - 6027514273*√654/4385328870",
+   "s_tight_computed": 3.1146657639245934,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoincub/icoincub_n02_kamp.json": {
+   "record_id": "icoincub_n02",
+   "sha256": "6522589aaa815fa3c10994ea82b7b70a67e2e1db03a58acb9607f7cd507c4bb1",
+   "closed_form": "1 + 2*√5/3",
+   "s_tight_computed": 2.4907120427350105,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoincub/icoincub_n09_kamp.json": {
+   "record_id": "icoincub_n09",
+   "sha256": "e9af7f85a8fac6c579864a3105840c698ccaeedd036abac7c569e0b34a0ebffa",
+   "closed_form": "3/2 + 5*√5/6",
+   "s_tight_computed": 3.3633901004464573,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n02_kamp.json": {
+   "record_id": "icoinoct_n02",
+   "sha256": "c83be5ee3adae1d48f9159a1012b5fd5e5523302b79a55e3a71d2eb1e3e6a5fb",
+   "closed_form": "√2 + √10/2",
+   "s_tight_computed": 2.9953524631681123,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n04_kamp.json": {
+   "record_id": "icoinoct_n04",
+   "sha256": "2af3041d6f97fd06a58d7ca403d943606de50d05f9c5907e0636481deed4b14c",
+   "closed_form": "11*√10/20 + 5*√2/4",
+   "s_tight_computed": 3.5070197763965507,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n05_kamp.json": {
+   "record_id": "icoinoct_n05",
+   "sha256": "ad2ba215ea2dd8e2383082fa9059fa60d024bd5779d00b81d11f0a8baa814b89",
+   "closed_form": "11*√10/20 + 5*√2/4",
+   "s_tight_computed": 3.5070197765280104,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n06_kamp.json": {
+   "record_id": "icoinoct_n06",
+   "sha256": "86a16e7e53fdedfef25101bc716081e2a5b2b1b5b797a25bbaa2216b750df876",
+   "closed_form": "11*√10/20 + 5*√2/4",
+   "s_tight_computed": 3.5070197866283146,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n08_kamp.json": {
+   "record_id": "icoinoct_n08",
+   "sha256": "5017d6cfaef6676de948548a7fa8665e99cd163d1ffd6467afcbc277e70dc34d",
+   "closed_form": "(9*√2 + 7*√10)/8",
+   "s_tight_computed": 4.357983396124026,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icoinoct/icoinoct_n14_kamp.json": {
+   "record_id": "icoinoct_n14",
+   "sha256": "57305c5a4079510f68b2a909171f155879ad9b88b26b77216efc317d51885dad",
+   "closed_form": "(29*√10 + 71*√2)/38",
+   "s_tight_computed": 5.0556638464560955,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icointet/icointet_n05_kamp.json": {
+   "record_id": "icointet_n05",
+   "sha256": "8743d998e8f95d6cdc306c651af9d09849889a7b2e11b2ecc808849828140d44",
+   "closed_form": "5*√10/6 + 5*√2/2",
+   "s_tight_computed": 6.170765452806157,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icointet/icointet_n09_kamp.json": {
+   "record_id": "icointet_n09",
+   "sha256": "870107101fd796318c833b9b61c5d2be791d35067b9d6d00e2fef52ea253fad7",
+   "closed_form": "11*√10/10 + 5*√2/2",
+   "s_tight_computed": 7.014039567501302,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icointet/icointet_n10_kamp.json": {
+   "record_id": "icointet_n10",
+   "sha256": "edd178c9b2359d57de9dcac48c94ad3128a368591e5449a233c634d7de8b3f83",
+   "closed_form": "11*√10/10 + 5*√2/2",
+   "s_tight_computed": 7.014039587568888,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/icointet/icointet_n11_kamp.json": {
+   "record_id": "icointet_n11",
+   "sha256": "71abdebd1d0c8c25ed7cd4f308c723c8c87cc6838ff37b835bad5d440b1ee8c5",
+   "closed_form": "17*√10/15 + 3*√2",
+   "s_tight_computed": 7.826555671731458,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n02_kamp.json": {
+   "record_id": "octintet_n02",
+   "sha256": "fc50b85fa4c63e52f152661def420862a9752776700e2d708ef8def68e9ccf05",
+   "closed_form": "3",
+   "s_tight_computed": 3.000000122490544,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n04_kamp.json": {
+   "record_id": "octintet_n04",
+   "sha256": "83a7be314b53b1b6f5982a12cdce0d5db6d68b05eaefc73623798e1f8caa2509",
+   "closed_form": "3",
+   "s_tight_computed": 3.0000001225732587,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n07_kamp.json": {
+   "record_id": "octintet_n07",
+   "sha256": "2c2b5fea61b58fcd196c968d1534c701fefffa1649efa6ad7df478b8042fe075",
+   "closed_form": "4",
+   "s_tight_computed": 4.000000245543151,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n08_kamp.json": {
+   "record_id": "octintet_n08",
+   "sha256": "5cf64abb58e3b79569af128c08fa443b70c6d671bb66acc9cd6aff8403341ca8",
+   "closed_form": "4",
+   "s_tight_computed": 4.000000245870926,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n09_kamp.json": {
+   "record_id": "octintet_n09",
+   "sha256": "81b1c51abdc7107df325f06b0b17165e686081eacb87726ebbdef4d0819fbccb",
+   "closed_form": "4",
+   "s_tight_computed": 4.000000246547473,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n10_kamp.json": {
+   "record_id": "octintet_n10",
+   "sha256": "c2b4f93545969e2240bb9e2f1d878edfda1c077522804df27fb689d7ec06c89e",
+   "closed_form": "4",
+   "s_tight_computed": 4.000000247291329,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n11_kamp.json": {
+   "record_id": "octintet_n11",
+   "sha256": "9a15b6380f93cfa1ceda7a486dfff5b73795be8f5847e715fce273efb68f1a82",
+   "closed_form": "13/3",
+   "s_tight_computed": 4.3333336685661745,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n12_kamp.json": {
+   "record_id": "octintet_n12",
+   "sha256": "f8c1f51c48d3258ea0635b75539590d230dff470e2c36fbfa2d37b58dc2d1e46",
+   "closed_form": "22/5",
+   "s_tight_computed": 4.400000349782569,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  },
+  "records/external/octintet/octintet_n13_kamp.json": {
+   "record_id": "octintet_n13",
+   "sha256": "c665e041d55d0a7bd423f145456b3204a0908b9251b3490671c04a1a921363ad",
+   "closed_form": "9/2",
+   "s_tight_computed": 4.500000326414362,
+   "name": "konoha-ily2 (Hirotaka Nakano)",
+   "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+   "digits": 117,
+   "first_sent_in": "#99"
+  }
+ }
+}

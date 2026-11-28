@@ -602,7 +602,7 @@
   "cap": 3.7559686898078
  },
  "s_tight": 3.488393962986,
- "closed_form_conjecture": null,
+ "closed_form_conjecture": "37\u221a2/15",
  "volume_lower_bound": 3.113086864904042,
  "found_by": "PolyPack (Michael Sinko using Opus 5.5) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/101)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -613,5 +613,14 @@
   "submitted_by": "sinkomr",
   "record_file": "records/community/octincub/octincub_n64_submission_101_9fd265d503e3.json"
  },
- "density": 0.7107175891931207
+ "density": 0.7107175891931207,
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "work": "zerogap-packing (method); values from the issue",
+  "doi": "https://doi.org/10.5281/zenodo.23630728",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": 117,
+  "via": "issue table",
+  "exact_touching_check": false
+ }
 }

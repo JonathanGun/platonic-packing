@@ -911,7 +911,7 @@
  },
  "density": 0.6053786235534997,
  "closed_form_source": {
-  "name": "Hirotaka Nakano (konoha-ily2)",
+  "name": "konoha-ily2 (Hirotaka Nakano)",
   "work": "zerogap-packing v1.4.0",
   "doi": "https://doi.org/10.5281/zenodo.23630728",
   "issue": "https://github.com/alejandrozu/platonic-packing/issues/112",

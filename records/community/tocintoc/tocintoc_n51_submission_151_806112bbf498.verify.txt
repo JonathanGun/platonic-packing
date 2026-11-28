@@ -1,0 +1,2 @@
+tocintoc_n51: 51 pieces, 202 near pairs tested; min wall gap 1.050000e-07, min pair separation 1.050000e-07
+VALID

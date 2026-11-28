@@ -293,7 +293,7 @@
   "replayed_on": "2026-10-13"
  },
  "certificate_refined_by": "PingYou Ltd",
- "found_by": "konoha-ily2",
+ "found_by": "konoha-ily2 (Hirotaka Nakano)",
  "credit": "Construction and original exact certificate by konoha-ily2; original geometry retained.",
  "method": "Sphere-to-cube continuation with L-BFGS; explicit separating-plane tightening; basin hopping for n=28.",
  "source": {
