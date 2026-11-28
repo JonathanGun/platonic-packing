@@ -200,7 +200,7 @@
  "s_tight": 3.0,
  "closed_form_conjecture": "3",
  "volume_lower_bound": 2.668401648721945,
- "found_by": "PingYou Ltd (re-tightened by the search)",
+ "found_by": "PingYou Ltd (re-tightened by Alejandro Zarzuelo's search)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {

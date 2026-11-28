@@ -27,6 +27,9 @@ def log(msg):
     with open(LOG, 'a') as f: f.write(time.strftime('%m-%d %H:%M:%S ') + msg + '\n')
 
 
+import credits
+
+
 def credit_of(src):
     """found_by of a record: contributed packings keep their contributor's credit, and packings the search derived
     from them name it (as for the 3D records)"""
@@ -37,7 +40,7 @@ def credit_of(src):
     if src.get('lineage') and src.get('move') == 'compose':
         return f"Alejandro Zarzuelo (nested construction using the packing of {src['lineage']})"
     if src.get('lineage') and src.get('move') == 'tighten':
-        return f"{src['lineage']} (re-tightened by the search)"
+        return f"{src['lineage']} (re-tightened by Alejandro Zarzuelo's search)"
     if src.get('lineage'):
         return f"Alejandro Zarzuelo (search started from the packing of {src['lineage']})"
     return 'Alejandro Zarzuelo'
@@ -82,8 +85,9 @@ def build(p, deadline):
         old = E._read(fn)
         if old and old.get('source') == src and cert_ok(fn):          # (a failed certificate is rebuilt)
             rec = old; ok = cert_ok(fn)
-            if rec.get('found_by') != credit_of(b.get('src')):         # credit corrected without a new packing
-                rec['found_by'] = credit_of(b.get('src')); json.dump(rec, open(fn, 'w'), indent=1)
+            want = credits.derived(prev['found_by']) if rec.get('derived_from') and prev and prev.get('found_by') else credit_of(b.get('src'))
+            if rec.get('found_by') != want:                              # credit corrected without a new packing
+                rec['found_by'] = want; json.dump(rec, open(fn, 'w'), indent=1)
             if 'closed_form_conjecture' not in rec:                    # records built before 15 Oct 10:20
                 try:
                     from records import closed_form
@@ -127,6 +131,7 @@ def build(p, deadline):
                 rec['n'] = n; rec['pieces'] = prev['pieces'][:-1]
                 rec['planes'] = [pl for pl in prev['planes'] if pl[0] < n and pl[1] < n]
                 rec['derived_from'] = f'{p}_n{n + 1:02d} minus its last piece'
+                if prev.get('found_by'): rec['found_by'] = credits.derived(prev['found_by'])   # the n + 1 packing's credit (28 Nov)
                 rec['s_tight'] = min(round(b['s'], 12), prev.get('s_tight', b['s'])); rec['record_id'] = f'{p}_n{n:02d}'
             rec['s'] = math.floor(rec['s_full'] * 1e5) / 1e5; rec['s_plus'] = f"{rec['s']:.5f}+"
             rec['density'] = n * vP / (vC * (rec['s_full'] * mu) ** d)

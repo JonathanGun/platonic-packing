@@ -2269,7 +2269,7 @@
  },
  "s_tight": 14.539745937837,
  "volume_lower_bound": 11.06114911634295,
- "found_by": "PingYou Ltd (re-tightened by the search)",
+ "found_by": "PingYou Ltd (re-tightened by Alejandro Zarzuelo's search)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to regular polytopes of dimensions 4-6, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_nd.py (src/polytopes_nd.json)",
  "search": {

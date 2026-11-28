@@ -112,7 +112,8 @@ def archive_pass():
             # a refinement of a catalogue packing keeps the original credit too (25 Oct, issue #100: the submitted
             # found_by is the seed record's, the contribution credit is the refiner's)
             fb = rec.get('found_by') or ''
-            seed = fb.split(' (')[0].strip()
+            import credits
+            seed = credits.lead(fb)                     # 28 Nov: a name with a bracket ("konoha-ily2 (Hirotaka Nakano)") stays whole
             m = re.search(r'\s*\(search started from the (?:published )?packing of (.+)\)\s*$', fb)
             own = fb[:m.start()].strip() if m else fb.strip()
             if own.count('(') != own.count(')'):
@@ -127,7 +128,7 @@ def archive_pass():
             if kind == 'community' and m:                       # 28 Oct, issue #102: a search from someone else's packing
                 src['started_from'] = m.group(1).strip()
             elif kind == 'community' and seed and con.get('credit') and con['credit'] not in own \
-                    and seed != con['credit'].split(' (')[0].strip():
+                    and seed.split(' (')[0].strip() != con['credit'].split(' (')[0].strip():
                 src['refines'] = seed
             uses = uses_of(rec, con.get('credit'))                # 30 Oct, issue #104: records placed in cells
             if kind == 'community' and uses: src['uses'] = uses

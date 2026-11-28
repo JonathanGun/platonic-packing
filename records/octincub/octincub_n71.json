@@ -667,7 +667,7 @@
  "s_tight": 3.771236166328,
  "closed_form_conjecture": "(8\u221a2)/3",
  "volume_lower_bound": 3.2226813364224505,
- "found_by": "Alejandro Zarzuelo",
+ "found_by": "Alejandro Zarzuelo (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "compose",

@@ -24,20 +24,37 @@ FAM_TITLE = {'archimedean': 'Archimedean solids', 'catalan': 'Catalan solids', '
 
 
 
-def credit_of(bs, default='Alejandro Zarzuelo'):
+def credit_of(bs, default='Alejandro Zarzuelo', nplus1=None):
     """found_by for a record from the archive's src: community packings and everything derived from them, or from a
-    published packing, keep that credit (13 Oct 2026)."""
+    published packing, keep that credit (13 Oct 2026). 28 Nov 2026: a refinement names the refiner AND everyone the
+    refined packing came from (scripts/credits.py); a packing cut from the n + 1 record carries that record's full credit
+    (`nplus1`, the n + 1 record's found_by in the same publish)."""
+    import credits
     bs = bs or {}
     lin = bs.get('lineage')
     if bs.get('move') == 'community':
-        return (f"{lin} (community contribution" + (f", {bs['issue']}" if bs.get('issue') else '')
-                + (f"; refinement of the packing by {bs['refines']}" if bs.get('refines') else '')
-                + (f"; search started from the packing of {bs['started_from']}" if bs.get('started_from') else '')
-                + (f"; cells filled with packings by {', '.join(bs['uses'])}" if bs.get('uses') else '') + ')')
+        cf = None
+        if bs.get('record_file'):
+            try: cf = json.load(open(os.path.join(ROOT, bs['record_file']), encoding='utf-8'))
+            except Exception: cf = None
+        seed_fb = credits.repair((cf or {}).get('found_by') or '')
+        lead_l, notes = credits.split(credits.repair(lin or ''))
+        refined = bs.get('refines')
+        if seed_fb and credits.lead(seed_fb).split(' (')[0] != lead_l.split(' (')[0]:
+            refined = credits.chain(seed_fb)            # the seed's credit, with its own origin (search start, refinement, ...)
+        elif refined and seed_fb and credits.lead(seed_fb).startswith(refined):
+            refined = credits.chain(seed_fb)
+        cert_by = (cf or {}).get('certificate_refined_by')
+        notes = list(notes) + [f"community contribution" + (f", {bs['issue']}" if bs.get('issue') else '')]
+        if refined and refined.split(' (')[0] != lead_l.split(' (')[0]: notes.append(f"refinement of the packing by {refined}")
+        if bs.get('started_from'): notes.append(f"search started from the packing of {bs['started_from']}")
+        if bs.get('uses'): notes.append(f"cells filled with packings by {', '.join(bs['uses'])}")
+        if cert_by and cert_by not in (lin or ''): notes.append(f"certificate refinement by {cert_by}")
+        return f"{lead_l} ({'; '.join(notes)})"
     if bs.get('move') == 'literature':
         return f"{bs.get('source')} (published packing, imported as a starting point; not improved yet)"
     if bs.get('move') == 'tighten' and lin:
-        return f"{lin} (re-tightened by the search)"
+        return f"{lin} (re-tightened by {credits.SEARCH})"
     if bs.get('move') == 'arrow' and lin and bs.get('reproduced_from_catalogue'):
         return (f"{lin} (arrows: subset relaxation, fixed-orientation LP and free tightening, with kicks; first "
                 f"reported {bs.get('reported', '')}; this witness reproduced from catalogue records by their "
@@ -46,11 +63,20 @@ def credit_of(bs, default='Alejandro Zarzuelo'):
         return (f"{default} (arrows procedure of PingYou Ltd: kicks with fixed-orientation LP and free tightening, "
                 f"scripts/patterns/" + (f"; PingYou Ltd reports a stronger bound, {bs['stronger']}" if bs.get('stronger') else '') + ")")
     if bs.get('move') == 'monotone' and lin:
-        sfx = ' (their packing for n + 1 minus one piece)'
-        return lin if lin.endswith(sfx) else f"{lin}{sfx}"      # 11 Nov: a lineage copied from a record has it already
+        if nplus1 and (credits.lead(nplus1) == credits.lead(lin) or nplus1.startswith(lin)):
+            return credits.derived(nplus1)              # the n + 1 record's full credit (its refiner and its origin)
+        return credits.derived(lin)                     # 11 Nov: a lineage copied from a record has the suffix already
     if lin:
         return f"{default} (search started from the packing of {lin})"
     return default
+
+
+def credit_line(rec, b, prev):
+    """found_by of a record: a record cut from the n + 1 record (derived_from) takes that record's credit; otherwise the
+    credit of its archive packing (credit_of)"""
+    import credits
+    if rec.get('derived_from') and prev and prev.get('found_by'): return credits.derived(prev['found_by'])
+    return credit_of(b.get('src'), nplus1=prev.get('found_by') if prev else None)
 
 
 POLY = {3: 'triangular', 4: 'square', 5: 'pentagonal', 6: 'hexagonal', 8: 'octagonal', 12: 'dodecagonal'}
@@ -120,6 +146,8 @@ def build_problem(p, log, deadline):
             cert = cert_status(fn)
             if closed_forms_ext.apply(rec, h, b['s'], b.get('src')):           # closed forms from others (13 Nov)
                 json.dump(rec, open(fn, 'w'), indent=1)
+            want = credit_line(rec, b, prev)                                    # 28 Nov: credits refreshed without a rebuild
+            if rec.get('found_by') != want: rec['found_by'] = want; json.dump(rec, open(fn, 'w'), indent=1)
             if cert is None and time.time() < deadline:          # records built before the exact certifier existed
                 cert = certify(fn)
                 rec['certificate'] = 'exact certificate: certify_general.py (src/solids_exact.json)' if cert else 'exact certification FAILED'
@@ -134,7 +162,7 @@ def build_problem(p, log, deadline):
             meta = {'record_id': f'{p}_n{n:02d}', 'title': f'{n} {plural(piece)} in ' + ('a cube' if container == 'cube' else 'a ' + name(container)),
                     'family': FAM[p], 'source': src, 's_tight': round(b['s'], 12), 'closed_form_conjecture': cf,
                     'volume_lower_bound': (n * SOL[piece]['volume'] / SOL[container]['volume']) ** (1 / 3),
-                    'found_by': credit_of(b.get('src')),
+                    'found_by': credit_of(b.get('src'), nplus1=prev.get('found_by') if prev else None),
                     'credit': "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and "
                               "antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under "
                               "Alejandro Zarzuelo's direction",
@@ -150,6 +178,7 @@ def build_problem(p, log, deadline):
                 rec = dict(prev); rec.update(meta)
                 rec['n'] = n; rec['pieces'] = prev['pieces'][:-1]; rec['derived_from'] = f'{p}_n{n + 1:02d} minus its last piece'
                 rec['s_tight'] = min(round(b['s'], 12), prev.get('s_tight', b['s'])); rec['record_id'] = f'{p}_n{n:02d}'
+                rec['found_by'] = credit_line(rec, b, prev)                    # the n + 1 packing, so its credit (28 Nov)
                 if rec.pop('closed_form_source', None): rec['closed_form_conjecture'] = cf   # bound to the archive packing, not this one
                 rec.pop('closed_form_confirmation', None)
             rec['density'] = n * SOL[piece]['volume'] / (SOL[container]['volume'] * rec['s_full'] ** 3)

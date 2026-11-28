@@ -533,7 +533,7 @@
  "s_tight": 7.242640687119,
  "closed_form_conjecture": "3 + 3\u221a2",
  "volume_lower_bound": 6.466429831732101,
- "found_by": "Alejandro Zarzuelo",
+ "found_by": "Alejandro Zarzuelo (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {

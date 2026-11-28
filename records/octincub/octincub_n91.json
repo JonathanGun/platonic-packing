@@ -847,7 +847,7 @@
  "s_tight": 4.082483324639,
  "closed_form_conjecture": "5\u221a6/3",
  "volume_lower_bound": 3.5006206080985995,
- "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/104) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/104; community contribution, https://github.com/alejandrozu/platonic-packing/issues/151)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "community",

@@ -71,6 +71,9 @@ def build_problem(p, log):
             rec, (ver, cert) = old, st
             if closed_forms_ext.apply(rec, h, b['s'], b.get('src')):           # closed form from others (25 Oct)
                 json.dump(rec, open(fn, 'w'), indent=1)
+            from publish_families import credit_line
+            want = credit_line(rec, b, prev)                                    # 28 Nov: credits refreshed without a rebuild
+            if rec.get('found_by') != want: rec['found_by'] = want; json.dump(rec, open(fn, 'w'), indent=1)
         elif time.time() > DEADLINE:                    # time budget (15 Oct: n <= 100): the next publish continues
             if old and st is not None: rec, (ver, cert) = old, st
             else: prev = None; continue
@@ -78,7 +81,7 @@ def build_problem(p, log):
             try: cf = closed_form(b['s'])
             except Exception: cf = None                   # a hint only; never let it stop a publish
             from publish_families import credit_of
-            found_by = credit_of(b.get('src'))       # community / literature / derived packings keep their credit
+            found_by = credit_of(b.get('src'), nplus1=prev.get('found_by') if prev else None)   # keep everyone's credit
             meta = {'record_id': f'{p}_n{n:02d}', 'title': f'{n} unit {PL[piece]} in {art(container)}', 'source': src,
                     's_tight': round(b['s'], 12), 'closed_form_conjecture': cf,
                     'volume_lower_bound': (n * SOL[piece]['volume'] / SOL[container]['volume']) ** (1 / 3),
@@ -95,6 +98,8 @@ def build_problem(p, log):
                 rec['n'] = n; rec['pieces'] = prev['pieces'][:-1]; rec['derived_from'] = f'{p}_n{n + 1:02d} minus its last piece'
                 rec['s_tight'] = min(round(b['s'], 12), prev.get('s_tight', b['s']))
                 rec['problem'] = prev['problem']; rec['record_id'] = f'{p}_n{n:02d}'; rec['title'] = meta['title']
+                from publish_families import credit_line
+                rec['found_by'] = credit_line(rec, b, prev)                    # the n + 1 packing, so its credit (28 Nov)
                 if rec.pop('closed_form_source', None): rec['closed_form_conjecture'] = cf   # bound to the archive packing, not this one
                 rec.pop('closed_form_confirmation', None)
             rec['density'] = n * SOL[piece]['volume'] / (SOL[container]['volume'] * rec['s_full'] ** 3)
