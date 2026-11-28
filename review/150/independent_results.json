@@ -1,0 +1,249 @@
+{
+ "polynomials": {
+  "tetintet": {
+   "degree": 5,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 3,
+   "rank_from_largest": 1,
+   "rank_matches": true,
+   "root": "1.953564244561580702920717120118231801788",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 6e-10,
+   "mod_157": [
+    2,
+    1,
+    1,
+    1
+   ],
+   "galois": "S5 (irreducible of prime degree 5 with a transposition: pattern 2+1+1+1)"
+  },
+  "dodintet": {
+   "degree": 16,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 16,
+   "positive_real_roots": 8,
+   "rank_from_largest_among_positive": 3,
+   "root": "8.477789736103879248059148361768938310797",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 5.65685424949238e-10,
+   "Pw_irreducible": true,
+   "Pw_at_sqrt2_s0": "1.705e-97",
+   "Pw_real_roots": 8,
+   "w0": "11.989405223745528449",
+   "w0_rank_from_largest": 2,
+   "w0_in_11.9894_11.9895": true,
+   "Pw_as_printed_equals_file": true,
+   "Pw_galois": "not decided: 4+4, 2+2+2+2, 2+2+1+1+1+1, 1+1+1+1+1+1+1+1",
+   "P_is_Pw(sqrt2 s)Pw(-sqrt2 s)_up_to_a_constant": true
+  },
+  "cubindod": {
+   "degree": 32,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 4,
+   "rank_from_largest": 1,
+   "rank_matches": true,
+   "root": "0.9155438531793994491639192187546859470477",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 2e-10
+  },
+  "icoinico": {
+   "degree": 48,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 14,
+   "rank_from_largest": 2,
+   "rank_matches": true,
+   "root": "1.963086047134291036449610430903997562346",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 2e-10
+  },
+  "dodindod": {
+   "degree": 28,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 6,
+   "rank_from_largest": 2,
+   "rank_matches": true,
+   "root": "1.987598085504994765106028712727488226803",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 2e-10
+  },
+  "octinoct": {
+   "degree": 20,
+   "irreducible": true,
+   "sturm_roots_in_interval": 1,
+   "real_roots": 8,
+   "positive_real_roots": 4,
+   "rank_from_largest_among_positive": 2,
+   "root": "1.933119581160600360970996648451447091714",
+   "expansion_matches": true,
+   "spec_a_le_s0_le_b": true,
+   "spec_b_minus_a": 2e-10,
+   "equals_Pu_of_s_squared": true,
+   "Pu_irreducible": true,
+   "Pu_galois": "S10: transitive (10-cycle mod 59), a prime cycle of length in (n/2, n-3] (7+2+1 mod 7), discriminant not a square"
+  }
+ },
+ "catalogue": {
+  "cubinoct": {
+   "proved": "2.4142135623731",
+   "s_tight": 2.414213562373,
+   "s_full": 2.4142138780328,
+   "not_below": true,
+   "rel_above": -3.941675420221076e-14,
+   "closed_form_conjecture": "1 + \u221a2"
+  },
+  "icoincub": {
+   "proved": "2.49071198499986",
+   "s_tight": 2.490712042735,
+   "s_full": 2.4907122427351,
+   "not_below": true,
+   "rel_above": 2.3180175125947492e-08,
+   "closed_form_conjecture": "1 + 2\u221a5/3"
+  },
+  "dodinico": {
+   "proved": "2.89442719099992",
+   "s_tight": 2.894427191,
+   "s_full": 2.89442737589,
+   "not_below": true,
+   "rel_above": 2.910516159160964e-14,
+   "closed_form_conjecture": "(10 + 2\u221a5)/5"
+  },
+  "icoinoct": {
+   "proved": "2.99535239245728",
+   "s_tight": 2.995352463168,
+   "s_full": 2.9953527081171,
+   "not_below": true,
+   "rel_above": 2.3606810147335664e-08,
+   "closed_form_conjecture": "\u221a2 + \u221a10/2"
+  },
+  "icoindod": {
+   "proved": "1.23606797749979",
+   "s_tight": 1.2360679775,
+   "s_full": 1.2360681029876,
+   "not_below": true,
+   "rel_above": 1.7020494584256318e-13,
+   "closed_form_conjecture": "-1 + \u221a5"
+  },
+  "octindod": {
+   "proved": "0.740066684264955",
+   "s_tight": 0.740066720225,
+   "s_full": 0.7400668100855,
+   "not_below": true,
+   "rel_above": 4.859027730908388e-08,
+   "closed_form_conjecture": "(-4 - \u221a2 + \u221a10 + 2\u221a5)/3"
+  },
+  "cubinico": {
+   "proved": "1.48861397098657",
+   "s_tight": 1.488614044226,
+   "s_full": 1.4886141778715,
+   "not_below": true,
+   "rel_above": 4.919974592491239e-08,
+   "closed_form_conjecture": "-53/38 + 49\u221a5/38"
+  },
+  "icointet": {
+   "proved": "5.35824925288089",
+   "s_tight": 5.358249362429,
+   "s_full": 5.3582498523266,
+   "not_below": true,
+   "rel_above": 2.044475754544118e-08,
+   "closed_form_conjecture": "4\u221a10/5 + 2\u221a2"
+  },
+  "cubintet": {
+   "proved": "4.37944540977084",
+   "s_tight": 4.379445526964,
+   "s_full": 4.3794460168617,
+   "not_below": true,
+   "rel_above": 2.6759817392474454e-08,
+   "closed_form_conjecture": "2\u221a3/3 + \u221a6/2 + 2"
+  },
+  "octintet": {
+   "proved": "3.0",
+   "s_tight": 3.000000122491,
+   "s_full": 3.0000006123885,
+   "not_below": true,
+   "rel_above": 4.0830333336572266e-08,
+   "closed_form_conjecture": "3"
+  },
+  "octinico": {
+   "proved": "1.08036302695091",
+   "s_tight": 1.08036309311,
+   "s_full": 1.0803632254272,
+   "not_below": true,
+   "rel_above": 6.123783619932857e-08,
+   "closed_form_conjecture": "-\u221a10 + 3\u221a2"
+  },
+  "dodincub": {
+   "proved": "3.83684830052686",
+   "s_tight": 3.836848358937,
+   "s_full": 3.836848558937,
+   "not_below": true,
+   "rel_above": 1.5223468270130775e-08,
+   "closed_form_conjecture": "(16 + 46\u221a5 + 137\u221a10 + 334\u221a2)/267"
+  },
+  "dodinoct": {
+   "proved": "4.72683932799025",
+   "s_tight": 4.726839426706,
+   "s_full": 4.7268396594867,
+   "not_below": true,
+   "rel_above": 2.088409204429376e-08,
+   "closed_form_conjecture": "(157\u221a10 + 411\u221a2)/228"
+  },
+  "tetintet": {
+   "proved": "1.95356424456158",
+   "s_tight": 1.953564244562,
+   "s_full": 1.9535648569341,
+   "not_below": true,
+   "rel_above": 2.1466403249229302e-13,
+   "closed_form_conjecture": null
+  },
+  "dodintet": {
+   "proved": "8.47778973610388",
+   "s_tight": 8.477789848827,
+   "s_full": 8.4777903387249,
+   "not_below": true,
+   "rel_above": 1.3296286371288242e-08,
+   "closed_form_conjecture": null
+  },
+  "cubindod": {
+   "proved": "0.915543853179399",
+   "s_tight": 0.915543919129,
+   "s_full": 0.9155439894213,
+   "not_below": true,
+   "rel_above": 7.203325142594061e-08,
+   "closed_form_conjecture": null
+  },
+  "icoinico": {
+   "proved": "1.96308604713429",
+   "s_tight": 1.963086047134,
+   "s_full": 1.9630862485264,
+   "not_below": true,
+   "rel_above": -1.4829382029595434e-13,
+   "closed_form_conjecture": null
+  },
+  "dodindod": {
+   "proved": "1.98759808550499",
+   "s_tight": 1.987598085505,
+   "s_full": 1.9875982173898,
+   "not_below": true,
+   "rel_above": 2.606194005361844e-15,
+   "closed_form_conjecture": null
+  },
+  "octinoct": {
+   "proved": "1.9331195811606",
+   "s_tight": 1.93311958116,
+   "s_full": 1.9331199262199,
+   "not_below": true,
+   "rel_above": -3.1060029346225563e-13,
+   "closed_form_conjecture": null
+  }
+ }
+}
