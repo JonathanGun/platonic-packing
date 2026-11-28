@@ -757,7 +757,7 @@
  "s_tight": 10.503171903846,
  "closed_form_conjecture": "2\u221a3/3 + 2 + 3\u221a6",
  "volume_lower_bound": 8.825048260298638,
- "found_by": "konoha-ily2 (Hirotaka Nakano) (their packing for n + 1 minus one piece)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/123) (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "monotone",

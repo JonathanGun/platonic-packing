@@ -108,6 +108,23 @@ def symmetric_version(f, r, nd=False):
     return s, os.path.relpath(sf, ROOT).replace(os.sep, '/'), cert, vtxt
 
 
+def display_credit(r):
+    """28 Nov 2026: every row names who refined the packing AND who found it. A contributed file keeps the found_by it
+    was submitted with (the seed record's credit for a refinement), so the contributor is added when the file is a
+    refinement of someone else's packing, and a certificate refinement names its refiner."""
+    import credits
+    fb = credits.repair(r.get('found_by') or '')          # some contributed files arrived with the credit cut short
+    con = r.get('contribution') if isinstance(r.get('contribution'), dict) else {}
+    who = fb
+    cr = con.get('credit')
+    if cr and fb and credits.lead(fb).split(' (')[0] != credits.lead(cr).split(' (')[0] and credits.lead(cr) not in fb:
+        who = f"{cr} (community contribution" + (f", {con['issue']}" if con.get('issue') else '') + f"; refinement of the packing by {credits.chain(fb)})"
+    cb = r.get('certificate_refined_by')
+    if cb and cb not in who:
+        who = f"{who} (certificate refinement by {cb})"
+    return who
+
+
 def load():
     probs = {}
     files = glob.glob(os.path.join(ROOT, 'records', '*', '*_n[0-9][0-9].json')) + glob.glob(os.path.join(ROOT, 'records', '*', '*_n[0-9][0-9][0-9].json'))
@@ -137,7 +154,7 @@ def load():
                           'sf': r['s_full'], 'st': r.get('s_tight'), 'cf': r.get('closed_form_conjecture'),
                           'cfby': (r.get('closed_form_source') or {}).get('name') if isinstance(r.get('closed_form_source'), dict) else None,
                           'den': round(r['density'], 4), 'vlb': round(r['volume_lower_bound'], 5),
-                          'move': (r.get('search') or {}).get('move'), 'derived': r.get('derived_from'), 'who': r.get('found_by'),
+                          'move': (r.get('search') or {}).get('move'), 'derived': r.get('derived_from'), 'who': display_credit(r),
                           'issue': contribution.get('issue') or src.get('issue'), 'file': os.path.relpath(f, ROOT).replace(os.sep, '/'),
                           'refined_by': r.get('certificate_refined_by'), 'contribution_kind': contribution.get('kind'),
                           'source_url': public_url(src.get('url')), 'source_author': src.get('author'),

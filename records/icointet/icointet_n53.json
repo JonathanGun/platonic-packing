@@ -505,7 +505,7 @@
  "s_tight": 11.981411225619,
  "closed_form_conjecture": "4\u221a2 + 2\u221a10",
  "volume_lower_bound": 9.936773351664145,
- "found_by": "PolyPack (Michael Sinko using Opus 5.5) (their packing for n + 1 minus one piece)",
+ "found_by": "PolyPack (Michael Sinko using Opus 5.5) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/101) (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "monotone",

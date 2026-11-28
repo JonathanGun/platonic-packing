@@ -614,7 +614,7 @@
  "s_tight": 11.104939862958,
  "closed_form_conjecture": "39\u221a2/11 + 67/11",
  "volume_lower_bound": 9.801219094924466,
- "found_by": "PingYou Ltd (their packing for n + 1 minus one piece)",
+ "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/60) (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
