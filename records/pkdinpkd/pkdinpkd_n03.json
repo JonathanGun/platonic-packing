@@ -3,68 +3,75 @@
  "piece": "pentakis_dodecahedron",
  "container": "pentakis_dodecahedron",
  "n": 3,
- "s": 2.10325,
- "s_plus": "2.10325+",
- "s_full": 2.1032513869348,
+ "s": 2.10324,
+ "s_plus": "2.10324+",
+ "s_full": 2.1032492043596,
  "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 9.510432289704054e-06,
-  "min_wall_gap": 1.0000015837619003e-07
+  "min_pair_gap": 1.0499999991534488e-07,
+  "min_wall_gap": 1.0000008288102435e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
-   1.6548770173004983,
-   1.65487701730052,
-   1.6548770173006657,
+   1.6548737434380867,
+   1.6548737434380867,
+   1.6548737434380867,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   3.903925751786392e-123,
+   -3.5095975396162674e-124,
+   7.967986303658605e-123
   ],
   [
-   -1.6053541295028442,
-   -1.8457432765363102,
-   1.2163963190756313,
+   -1.605350953612091,
+   -1.845739625080627,
+   1.2163939126655672,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   4.079887958600779e-123,
+   8.349520846294758e-123,
+   -9.776597727678197e-123
   ],
   [
-   0.48077829406810974,
-   1.155755678664585e-12,
-   -2.677647261193568,
+   0.48077734293707247,
+   0.0,
+   -2.6776419639725977,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.3944900311951096e-122,
+   -1.3964825494971835e-122,
+   -3.407804453987207e-122
   ]
  ],
  "record_id": "pkdinpkd_n03",
  "title": "3 pentakis dodecahedra in a pentakis dodecahedron",
  "family": "catalan",
  "source": {
-  "hash": "97497930ef8e2581",
+  "hash": "2b6c3944b1696ff9",
   "clear": 1e-07,
-  "cap": 2.1459003681884
+  "cap": 2.1458981011255
  },
- "s_tight": 2.103251344867,
- "closed_form_conjecture": null,
+ "s_tight": 2.103249162292,
+ "closed_form_conjecture": "2044/739 - 219\u221a5/739",
  "volume_lower_bound": 1.4422495703074083,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/25)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/25",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/pkdinpkd/pkdinpkd_n03_submission_25_48cf48579be2.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/pkdinpkd/pkdinpkd_n03_submission_151_85e1f7454e63.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.32243910188181674
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.32244010568343406
 }

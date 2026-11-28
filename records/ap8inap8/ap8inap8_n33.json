@@ -324,7 +324,7 @@
   "cap": 4.0000005811965
  },
  "s_tight": 3.979110363412,
- "closed_form_conjecture": null,
+ "closed_form_conjecture": "1 + (10 - 7\u221a2)^(1/4)\u221a(2^(1/4) + 2^(3/4) + 7\u221a2 + 10)\u00b7(-13\u221a(7\u221a2 + 10) - 2^(3/4)\u221a(7\u221a2 + 10) + 7\u00b72^(1/4) + 3\u00b72^(1/4)\u221a(7\u221a2 + 10) + 9\u221a2\u221a(7\u221a2 + 10))/14",
  "volume_lower_bound": 3.207534329995826,
  "found_by": "Alejandro Zarzuelo",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -341,5 +341,14 @@
   "raw": 3.980714454279571,
   "host": "actions"
  },
- "density": 0.5237882613444415
+ "density": 0.5237882613444415,
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "work": "zerogap-packing (method); values from the issue",
+  "doi": "https://doi.org/10.5281/zenodo.23630728",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": 117,
+  "via": "issue table",
+  "exact_touching_check": false
+ }
 }

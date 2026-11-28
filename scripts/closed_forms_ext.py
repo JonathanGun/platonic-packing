@@ -18,7 +18,7 @@ from a contribution is executed."""
 import ast, json, os, re, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, 'docs', 'closed_forms_external.json')
-ZEROGAP = {'name': 'Hirotaka Nakano (konoha-ily2)', 'work': 'zerogap-packing v1.1.1',
+ZEROGAP = {'name': 'konoha-ily2 (Hirotaka Nakano)', 'work': 'zerogap-packing v1.1.1',
            'doi': 'https://doi.org/10.5281/zenodo.23630728', 'issue': 'https://github.com/alejandrozu/platonic-packing/issues/99'}
 # 11 Nov 2026: issue #112 (v1.2.0, imported from v1.4.0, which contains it) adds more; entries already imported from #99 keep their provenance
 ZEROGAP_112 = dict(ZEROGAP, work='zerogap-packing v1.4.0', issue='https://github.com/alejandrozu/platonic-packing/issues/112')

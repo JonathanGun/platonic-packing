@@ -5,84 +5,91 @@
  "n": 5,
  "s": 2.3628,
  "s_plus": "2.36280+",
- "s_full": 2.3628057097309,
+ "s_full": 2.3628030135404,
  "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 9.510899499165238e-06,
-  "min_wall_gap": 1.0000011485544746e-07
+  "min_pair_gap": 1.0499999968441959e-07,
+  "min_wall_gap": 1.0000005001842283e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
-   -3.307598835508863,
-   -1.263390334014685,
-   -3.9028998277473255e-12,
+   -3.30759229171869,
+   -1.2633878345093823,
+   -5.164758824552014e-135,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   8.288311412523624e-136,
+   1.1853822206263922e-136,
+   1.6188549516248702e-136
   ],
   [
-   -0.12479661835576156,
-   0.12642496391525768,
-   3.2815538605914654,
+   -0.12479637145253554,
+   0.12642471379549688,
+   3.281547368337492,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -9.902702292341342e-137,
+   -2.2502746224653276e-136,
+   -5.842629662640187e-136
   ],
   [
-   -0.12479661835576156,
-   0.12642496391525768,
-   -3.2815538605992716,
+   -0.12479637145253554,
+   0.12642471379549688,
+   -3.281547368337492,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -5.0713044380762926e-136,
+   -8.552677456894833e-136,
+   -5.154649180380871e-136
   ],
   [
-   3.0456338454176963,
-   1.556276096796728,
-   -3.9028998277473255e-12,
+   3.045627819907769,
+   1.5562730178389061,
+   1.4378992935827964e-135,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.7687874873950826e-136,
+   -6.651090137536697e-137,
+   -8.843674025535278e-136
   ],
   [
-   1.5465128413721254,
-   -2.988999668839255,
-   -3.9028998277473255e-12,
+   1.546509781735977,
+   -2.988993755369685,
+   -2.296244225808481e-135,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.745213609876662e-136,
+   1.181990844890106e-136,
+   4.431784031303631e-136
   ]
  ],
  "record_id": "pkdinpkd_n05",
  "title": "5 pentakis dodecahedra in a pentakis dodecahedron",
  "family": "catalan",
  "source": {
-  "hash": "22fbb1c60e1ff196",
+  "hash": "ce8b1577ddc00d8f",
   "clear": 1e-07,
-  "cap": 2.3881372345866
+  "cap": 2.3881344882777
  },
- "s_tight": 2.362805667663,
- "closed_form_conjecture": null,
+ "s_tight": 2.362802971473,
+ "closed_form_conjecture": "229353/43276 - 56841\u221a5/43276",
  "volume_lower_bound": 1.7099759466766968,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/39)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/39",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/pkdinpkd/pkdinpkd_n05_submission_39_bb0bb630d673.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/pkdinpkd/pkdinpkd_n05_submission_151_04dd1be0d2ca.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.37904080816354213
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.3790421057334874
 }

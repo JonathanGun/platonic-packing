@@ -1,0 +1,2 @@
+ap12inap12_n90: 90 pieces, 392 near pairs tested; min wall gap 1.050000e-07, min pair separation 1.050000e-07
+VALID

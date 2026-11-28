@@ -5,93 +5,99 @@
  "n": 6,
  "s": 2.28571,
  "s_plus": "2.28571+",
- "s_full": 2.2857157067532,
+ "s_full": 2.2857144224775,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 7.348469157174496e-07,
-  "min_wall_gap": 1.0000001626764288e-07
+  "min_pair_gap": 1.049999997961434e-07,
+  "min_wall_gap": 1.0000004468935231e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-11-13",
+ "date": "2026-11-28",
  "pieces": [
   [
-   0.3030397985711944,
-   -1.818276474376412,
-   0.6060890246007328,
+   0.30304577635604435,
+   -1.8182746581362659,
+   0.6060915527120887,
    0.7071067811865476,
-   5.606567143977825e-17,
-   0.7071067811865475,
-   2.2821261906842917e-17
+   1.7771408715922425e-129,
+   0.7071067811865476,
+   -2.2916071308714702e-130
   ],
   [
-   -1.818276474376412,
-   -0.6060890246007323,
-   -0.3030492125874727,
-   0.7071067811865475,
+   -1.8182746581362659,
+   -0.6060915527120888,
+   -0.30304577635604435,
+   0.7071067811865476,
    -0.7071067811865476,
-   -2.5189789057572002e-17,
-   -4.233049671804481e-18
+   1.5380457357877583e-129,
+   -8.948497884269061e-130
   ],
   [
-   1.818276454769121,
-   -0.30304646285612147,
-   -0.6060863852362897,
-   0.5000000346611109,
-   0.4999999792033325,
-   -0.5000000069322219,
-   -0.49999997920333267
-  ],
-  [
-   0.6060910608699954,
-   1.81827645476912,
-   0.30304719592550244,
-   1.386444489336537e-08,
-   0.9999999999999998,
-   -1.3864444819740699e-08,
-   1.3864444607762286e-08
-  ],
-  [
-   -0.6060937316088717,
-   0.3030445055793341,
-   1.818276474376412,
-   0.7071067811865476,
-   -1.189582199315138e-17,
-   -0.7071067811865475,
-   2.906162130713976e-17
-  ],
-  [
-   -0.3030445190213991,
-   0.6060937181668068,
-   -1.818276474376412,
-   0.49999999999999983,
-   0.4999999999999999,
+   1.8182746581362659,
+   -0.30304577635604435,
+   -0.6060915527120887,
    0.5,
-   0.5000000000000001
+   0.5,
+   -0.5,
+   -0.5
+  ],
+  [
+   0.6060915527120887,
+   1.8182746581362659,
+   0.30304577635604435,
+   2.847093834812482e-129,
+   -1.0,
+   -2.200959668204133e-129,
+   5.438828315786481e-129
+  ],
+  [
+   -0.6060915527120887,
+   0.30304577635604435,
+   1.8182746581362659,
+   0.7071067811865476,
+   5.901430909255338e-129,
+   -0.7071067811865476,
+   2.724832945743302e-129
+  ],
+  [
+   -0.30304577635604435,
+   0.6060915527120887,
+   -1.8182746581362659,
+   0.5,
+   0.5,
+   0.5,
+   0.5
   ]
  ],
  "record_id": "tocintoc_n06",
  "title": "6 truncated octahedra in a truncated octahedron",
  "family": "archimedean",
  "source": {
-  "hash": "a45a3b7bab70b609",
+  "hash": "67674229a679f2fa",
   "clear": 1e-07,
   "cap": 2.5000001428871
  },
- "s_tight": 2.285715625104,
- "closed_form_conjecture": null,
+ "s_tight": 2.285714340828,
+ "closed_form_conjecture": "16/7",
  "volume_lower_bound": 1.8171205928321397,
- "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "konoha-ily2 (Hirotaka Nakano)",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/130",
+  "lineage": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
   "submitted_by": "konoha-ily2",
-  "record_file": "records/community/tocintoc/tocintoc_n06_submission_130_8cf629f191df.json"
+  "record_file": "records/community/tocintoc/tocintoc_n06_submission_151_b588c6edba11.json"
  },
- "density": 0.5024404691408778
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.5024413160609148
 }

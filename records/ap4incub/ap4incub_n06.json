@@ -81,7 +81,7 @@
   "cap": 2.3399066010193
  },
  "s_tight": 2.147459772099,
- "closed_form_conjecture": null,
+ "closed_form_conjecture": "2^(3/4)/2 + \u221a(\u221a2/2 + 1)",
  "volume_lower_bound": 1.7906926868783528,
  "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -93,5 +93,14 @@
   "submitted_by": "konoha-ily2",
   "record_file": "records/community/ap4incub/ap4incub_n06_submission_130_514fe6cdbcb0.json"
  },
- "density": 0.5798129986890489
+ "density": 0.5798129986890489,
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "work": "zerogap-packing (method); values from the issue",
+  "doi": "https://doi.org/10.5281/zenodo.23630728",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": 117,
+  "via": "issue table",
+  "exact_touching_check": false
+ }
 }

@@ -5,84 +5,91 @@
  "n": 5,
  "s": 2.2,
  "s_plus": "2.20000+",
- "s_full": 2.2000024816497,
+ "s_full": 2.200000133089,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 4.898979485673235e-06,
-  "min_wall_gap": 1.0000005179477967e-07
+  "min_pair_gap": 1.050000003060459e-07,
+  "min_wall_gap": 1.0000007000243727e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-11-13",
+ "date": "2026-11-28",
  "pieces": [
   [
-   -1.697059668960264,
+   -1.6970563475938483,
    0.0,
    0.0,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   1.590589352858696e-124,
+   -5.309364324069132e-124,
+   2.184226538954362e-124
   ],
   [
-   1.697059668960264,
+   1.6970563475938483,
    0.0,
    0.0,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   3.548060869500893e-124,
+   2.463664447939676e-124,
+   -1.734197679474552e-124
   ],
   [
-   0.0,
-   -1.4142163908002199,
-   -1.1313731126401758,
+   1.253411821484024e-124,
+   -1.4142136229948736,
+   -1.1313708983958988,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.0837813705234072e-123,
+   -3.322257096202746e-125,
+   -1.3572645935807854e-125
   ],
   [
-   0.0,
-   -0.848529834480132,
-   1.697059668960264,
+   -5.787420056909124e-125,
+   -0.8485281737969241,
+   1.6970563475938483,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   1.6202668761594876e-124,
+   -8.64527301815185e-125,
+   -1.0509393023717054e-124
   ],
   [
-   0.0,
-   1.4142163908002199,
-   -1.1313731126401758,
+   6.282440597302706e-125,
+   1.4142136229948736,
+   -1.1313708983958988,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   1.1989768754333543e-123,
+   -9.178210433818543e-125,
+   1.839989861414523e-125
   ]
  ],
  "record_id": "tocintoc_n05",
  "title": "5 truncated octahedra in a truncated octahedron",
  "family": "archimedean",
  "source": {
-  "hash": "266175459e559711",
+  "hash": "e94461f1670d3848",
   "clear": 1e-07,
-  "cap": 2.2857157067532
+  "cap": 2.2857144224775
  },
- "s_tight": 2.2000024,
- "closed_form_conjecture": null,
+ "s_tight": 2.200000051439,
+ "closed_form_conjecture": "11/5",
  "volume_lower_bound": 1.7099759466766968,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/15",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/tocintoc/tocintoc_n05_submission_15_5cba0c0317b2.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/tocintoc/tocintoc_n05_submission_151_037a6718fe3f.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.4695701615044429
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.4695716653432673
 }

@@ -21,6 +21,10 @@ EXTERNAL_PATH = os.path.join(ROOT, 'docs', 'external_records.json')
 EXTERNAL = json.loads(Path(EXTERNAL_PATH).read_text(encoding='utf-8')) if os.path.exists(EXTERNAL_PATH) else {'entries': []}
 COMMUNITY_PATH = Path(ROOT, 'docs', 'community_records.json')
 COMMUNITY = json.loads(COMMUNITY_PATH.read_text(encoding='utf-8')) if COMMUNITY_PATH.exists() else {'entries': []}
+# 28 Nov 2026 (#151, part 2): closed forms for rows shown from a community or published file with the record's scale,
+# each bound to that file by SHA-256 and checked against its own tight scale (docs/closed_forms_shown.json)
+SHOWN_CF_PATH = Path(ROOT, 'docs', 'closed_forms_shown.json')
+SHOWN_CF = json.loads(SHOWN_CF_PATH.read_text(encoding='utf-8')).get('files', {}) if SHOWN_CF_PATH.exists() else {}
 WEB = os.path.join(ROOT, 'web')
 OUT = os.environ.get('PP_SITE_OUT') or os.path.join(ROOT, 'site')
 ND_RECORDS = os.environ.get('PP_ND_RECORDS') or os.path.join(ROOT, 'records')     # 4D/5D/6D records (tests: elsewhere)
@@ -121,6 +125,13 @@ def load():
         ref = REF.get(pid, {}).get(str(r['n']))
         src = r.get('source') if isinstance(r.get('source'), dict) else {}
         contribution = r.get('contribution') if isinstance(r.get('contribution'), dict) else {}
+        rel = os.path.relpath(f, ROOT).replace(os.sep, '/')
+        shown_cf = SHOWN_CF.get(rel) if not r.get('closed_form_conjecture') else None
+        if shown_cf and hashlib.sha256(Path(f).read_bytes()).hexdigest() != shown_cf.get('sha256'): shown_cf = None
+        if shown_cf:
+            import closed_forms_ext
+            r = dict(r, closed_form_conjecture=closed_forms_ext.pretty(shown_cf['closed_form']),
+                     closed_form_source={'name': shown_cf.get('name'), 'issue': shown_cf.get('issue')})
         p['rows'].append({'n': r['n'], 'id': r['record_id'], 's': r['s_plus'], 'ref': ref[0] if ref else None, 'refsrc': ref[1] if ref else None,
                           'refcode': src_code(ref[1]) if ref else None, 'cmp': compare(r['s_full'], ref[0]) if ref else None,
                           'sf': r['s_full'], 'st': r.get('s_tight'), 'cf': r.get('closed_form_conjecture'),

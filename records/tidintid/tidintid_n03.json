@@ -5,66 +5,73 @@
  "n": 3,
  "s": 2.08271,
  "s_plus": "2.08271+",
- "s_full": 2.0827140181435,
+ "s_full": 2.0827118670737,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 1.377758357017965e-05,
-  "min_wall_gap": 1.0000021166689521e-07
+  "min_pair_gap": 1.049999994656167e-07,
+  "min_wall_gap": 1.0000020456146785e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
-   3.0413620004422945,
-   1.7518680373460385,
-   2.08644506057791,
+   3.041356037112433,
+   1.7518646847666042,
+   2.086440708370392,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   1.4469952581940126e-123,
+   4.157920891503934e-123,
+   -4.8685299265036805e-123
   ],
   [
-   -2.08644506057791,
-   -3.041362000442305,
-   1.7518680373460493,
+   -2.086440708370392,
+   -3.041356037112433,
+   1.7518646847666042,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -4.765684613983785e-123,
+   -5.578559749049154e-123,
+   -5.4614891923426245e-123
   ],
   [
-   -1.7518680373460493,
-   2.0864450605778995,
-   -3.0413620004422945,
+   -1.7518646847666042,
+   2.086440708370392,
+   -3.041356037112433,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   2.1637013438404697e-123,
+   -2.250730824012132e-123,
+   1.7507012743672972e-123
   ]
  ],
  "record_id": "tidintid_n03",
  "title": "3 truncated icosidodecahedra in a truncated icosidodecahedron",
  "family": "archimedean",
  "source": {
-  "hash": "d2ccef18c20ad02a",
+  "hash": "6b8289850eb92db4",
   "clear": 1e-07,
   "cap": 2.1495976914771
  },
- "s_tight": 2.082713990885,
- "closed_form_conjecture": null,
+ "s_tight": 2.082711839815,
+ "closed_form_conjecture": "57/22 - 5\u221a5/22",
  "volume_lower_bound": 1.4422495703074083,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/21",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/tidintid/tidintid_n03_submission_21_442f88b3ae0a.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/tidintid/tidintid_n03_submission_151_40cb1dd7a1bb.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.3320720584415537
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.3320730873561991
 }

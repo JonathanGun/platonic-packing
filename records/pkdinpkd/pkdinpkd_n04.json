@@ -3,77 +3,84 @@
  "piece": "pentakis_dodecahedron",
  "container": "pentakis_dodecahedron",
  "n": 4,
- "s": 2.1459,
- "s_plus": "2.14590+",
- "s_full": 2.1459003681884,
+ "s": 2.14589,
+ "s_plus": "2.14589+",
+ "s_full": 2.1458981011255,
  "measure": "linear size of the container divided by the linear size of the pieces (same canonical solid)",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 9.510898982107005e-06,
-  "min_wall_gap": 1.0000016104072529e-07
+  "min_pair_gap": 1.0499999942050495e-07,
+  "min_wall_gap": 1.0000003314303285e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
-   2.7811585130682546,
-   1.0623080238861973,
-   5.8054956442664006e-12,
+   2.781153010797516,
+   1.0623059222105478,
+   0.0,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   1.3775213203194623e-124,
+   1.0054481568899381e-125,
+   -4.746196836986925e-125
   ],
   [
-   1.776200311923247e-12,
-   -2.7811585130732324,
-   -1.062308023887146,
+   0.0,
+   -2.781153010797516,
+   -1.0623059222105478,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   6.459392575953892e-126,
+   -5.69726660745821e-126,
+   1.6103573908775372e-125
   ],
   [
-   -1.0623080238911753,
-   -6.754136268666595e-12,
-   2.781158513072284,
+   -1.0623059222105478,
+   0.0,
+   2.781153010797516,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.1839248631766696e-125,
+   3.037890686991205e-126,
+   -6.61071296962402e-125
   ],
   [
-   -1.7188504891817504,
-   1.7188504891767724,
-   -1.718850489177721,
+   -1.7188470885869684,
+   1.7188470885869684,
+   -1.7188470885869684,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   7.950990972711302e-125,
+   -8.522145112608714e-126,
+   4.504792003395972e-125
   ]
  ],
  "record_id": "pkdinpkd_n04",
  "title": "4 pentakis dodecahedra in a pentakis dodecahedron",
  "family": "catalan",
  "source": {
-  "hash": "d900955c7129ddfa",
+  "hash": "7b68023e4c362f0f",
   "clear": 1e-07,
-  "cap": 2.3628057097309
+  "cap": 2.3628030135404
  },
- "s_tight": 2.14590032612,
- "closed_form_conjecture": null,
+ "s_tight": 2.145898059058,
+ "closed_form_conjecture": "11/2 - 3\u221a5/2",
  "volume_lower_bound": 1.5874010519681994,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/25)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/25",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/pkdinpkd/pkdinpkd_n04_submission_25_51497806346e.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/pkdinpkd/pkdinpkd_n04_submission_151_925a1b94a86d.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.4047914478787346
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.4047927308221924
 }

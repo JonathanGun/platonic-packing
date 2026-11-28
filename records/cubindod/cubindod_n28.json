@@ -290,7 +290,7 @@
   "record_file": "records/community/cubindod/cubindod_n28_submission_12_2311aada300a.json"
  },
  "closed_form_source": {
-  "name": "Hirotaka Nakano (konoha-ily2)",
+  "name": "konoha-ily2 (Hirotaka Nakano)",
   "work": "zerogap-packing v1.1.1",
   "doi": "https://doi.org/10.5281/zenodo.23630728",
   "issue": "https://github.com/alejandrozu/platonic-packing/issues/99",

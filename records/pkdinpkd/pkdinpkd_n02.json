@@ -15,7 +15,7 @@
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
    -0.1045467365693057,
@@ -42,10 +42,10 @@
  "source": {
   "hash": "e47bd31c94a354ac",
   "clear": 1e-07,
-  "cap": 2.1032513869348
+  "cap": 2.1032492043596
  },
  "s_tight": 1.977304356448,
- "closed_form_conjecture": null,
+ "closed_form_conjecture": "-7103/5042 + (14303\u221a5 + \u221a(1318147070 + 684825350\u221a5))/25210",
  "volume_lower_bound": 1.2599210498948732,
  "found_by": "Alejandro Zarzuelo",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -61,6 +61,15 @@
   "from": "best",
   "raw": 1.977322842078734,
   "host": "actions"
+ },
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "work": "zerogap-packing (method); values from the issue",
+  "doi": "https://doi.org/10.5281/zenodo.23630728",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": 247,
+  "via": "issue table",
+  "exact_touching_check": false
  },
  "density": 0.2587077178884361
 }

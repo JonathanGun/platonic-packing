@@ -26,9 +26,9 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 21 | [5.16435+](octintet_n21.json) | 5.164351366621 |  | 4.37952 | 0.6099 | ![](octintet_n21.png) |
 | 22 | [5.33181+](octintet_n22.json) | 5.331813992444 |  | 4.44796 | 0.5806 | ![](octintet_n22.png) |
 | 23 | [5.33333+](octintet_n23.json) | 5.333334333333 | 16/3 | 4.51436 | 0.6064 | ![](octintet_n23.png) |
-| 24 | [5.40000+](octintet_n24.json) | 5.400000402092 |  | 4.57886 | 0.6097 | ![](octintet_n24.png) |
+| 24 | [5.40000+](octintet_n24.json) | 5.400000402092 | 27/5 | 4.57886 | 0.6097 | ![](octintet_n24.png) |
 | 25 | [5.49998+](octintet_n25.json) | 5.499980664706 |  | 4.64159 | 0.6011 | ![](octintet_n25.png) |
-| 26 | [5.66666+](octintet_n26.json) | 5.666667101598 |  | 4.70267 | 0.5715 | ![](octintet_n26.png) |
+| 26 | [5.66666+](octintet_n26.json) | 5.666667101598 | 17/3 | 4.70267 | 0.5715 | ![](octintet_n26.png) |
 | 27 | [5.70596+](octintet_n27.json) | 5.705963791584 |  | 4.76220 | 0.5813 | ![](octintet_n27.png) |
 | 28 | [5.75000+](octintet_n28.json) | 5.750001125000 | 23/4 | 4.82028 | 0.5891 | ![](octintet_n28.png) |
 | 29 | [5.86666+](octintet_n29.json) | 5.866667826667 | 88/15 | 4.87700 | 0.5745 | ![](octintet_n29.png) |
@@ -37,7 +37,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 32 | [5.99255+](octintet_n32.json) | 5.992557829896 |  | 5.03968 | 0.5948 | ![](octintet_n32.png) |
 | 33 | [6.00000+](octintet_n33.json) | 6.000000666667 | 6 | 5.09164 | 0.6111 | ![](octintet_n33.png) |
 | 34 | [6.00000+](octintet_n34.json) | 6.000000666667 | 6 | 5.14256 | 0.6296 | ![](octintet_n34.png) |
-| 35 | [6.00000+](octintet_n35.json) | 6.000000666667 |  | 5.19249 | 0.6481 | ![](octintet_n35.png) |
+| 35 | [6.00000+](octintet_n35.json) | 6.000000666667 | 6 | 5.19249 | 0.6481 | ![](octintet_n35.png) |
 | 36 | [6.09663+](octintet_n36.json) | 6.096636624508 |  | 5.24148 | 0.6355 | ![](octintet_n36.png) |
 | 37 | [6.18099+](octintet_n37.json) | 6.180998269997 |  | 5.28957 | 0.6267 | ![](octintet_n37.png) |
 | 38 | [6.33315+](octintet_n38.json) | 6.333149998167 |  | 5.33680 | 0.5984 | ![](octintet_n38.png) |
@@ -67,7 +67,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 62 | [7.27769+](octintet_n62.json) | 7.277696388649 |  | 6.28276 | 0.6434 | ![](octintet_n62.png) |
 | 63 | [7.33333+](octintet_n63.json) | 7.333333866667 | 22/3 | 6.31636 | 0.6390 | ![](octintet_n63.png) |
 | 64 | [7.39185+](octintet_n64.json) | 7.391857084190 |  | 6.34960 | 0.6338 | ![](octintet_n64.png) |
-| 65 | [7.40000+](octintet_n65.json) | 7.400000540000 |  | 6.38250 | 0.6416 | ![](octintet_n65.png) |
+| 65 | [7.40000+](octintet_n65.json) | 7.400000540000 | 37/5 | 6.38250 | 0.6416 | ![](octintet_n65.png) |
 | 66 | [7.40000+](octintet_n66.json) | 7.400000540000 | 37/5 | 6.41507 | 0.6515 | ![](octintet_n66.png) |
 | 67 | [7.42647+](octintet_n67.json) | 7.426469830745 |  | 6.44731 | 0.6543 | ![](octintet_n67.png) |
 | 68 | [7.44444+](octintet_n68.json) | 7.444444988889 | 67/9 | 6.47922 | 0.6593 | ![](octintet_n68.png) |

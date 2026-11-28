@@ -88,9 +88,9 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 83 | [4.95357+](octinoct_n83.json) | 4.953570433089 |  | 4.36207 | 0.6828 | ![](octinoct_n83.png) |
 | 84 | [4.95636+](octinoct_n84.json) | 4.956361221172 |  | 4.37952 | 0.6899 | ![](octinoct_n84.png) |
 | 85 | [4.96826+](octinoct_n85.json) | 4.968269532136 |  | 4.39683 | 0.6931 | ![](octinoct_n85.png) |
-| 86 | [5.00000+](octinoct_n86.json) | 5.000000400000 |  | 4.41400 | 0.6880 | ![](octinoct_n86.png) |
-| 87 | [5.00000+](octinoct_n87.json) | 5.000000400000 |  | 4.43105 | 0.6960 | ![](octinoct_n87.png) |
-| 88 | [5.00000+](octinoct_n88.json) | 5.000000400000 |  | 4.44796 | 0.7040 | ![](octinoct_n88.png) |
+| 86 | [5.00000+](octinoct_n86.json) | 5.000000400000 | 5 | 4.41400 | 0.6880 | ![](octinoct_n86.png) |
+| 87 | [5.00000+](octinoct_n87.json) | 5.000000400000 | 5 | 4.43105 | 0.6960 | ![](octinoct_n87.png) |
+| 88 | [5.00000+](octinoct_n88.json) | 5.000000400000 | 5 | 4.44796 | 0.7040 | ![](octinoct_n88.png) |
 | 89 | [5.00000+](octinoct_n89.json) | 5.000000400000 | 5 | 4.46475 | 0.7120 | ![](octinoct_n89.png) |
 | 90 | [5.00000+](octinoct_n90.json) | 5.000000400000 | 5 | 4.48140 | 0.7200 | ![](octinoct_n90.png) |
 | 91 | [5.00000+](octinoct_n91.json) | 5.000000400000 | 5 | 4.49794 | 0.7280 | ![](octinoct_n91.png) |

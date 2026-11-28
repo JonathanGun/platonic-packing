@@ -629,7 +629,7 @@
   "cap": 10.0682943928521
  },
  "s_tight": 10.053682026216,
- "closed_form_conjecture": "4 + 2\u221a(18\u221a2 + 57)/3",
+ "closed_form_conjecture": "2\u221a3/3 + 4 + 2\u221a6",
  "volume_lower_bound": 8.284132126156582,
  "found_by": "konoha-ily2 (Hirotaka Nakano) (their packing for n + 1 minus one piece)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -641,12 +641,14 @@
  },
  "density": 0.5594555044088366,
  "closed_form_source": {
-  "name": "Hirotaka Nakano (konoha-ily2)",
+  "name": "konoha-ily2 (Hirotaka Nakano)",
   "work": "zerogap-packing (method); values from the issue",
   "doi": "https://doi.org/10.5281/zenodo.23630728",
   "issue": "https://github.com/alejandrozu/platonic-packing/issues/143",
   "digits": 117,
   "via": "issue table",
-  "exact_touching_check": false
+  "exact_touching_check": false,
+  "denested_from": "4 + 2*\u221a(18*\u221a2 + 57)/3",
+  "denested": "2026-11-28, #151 (exact equality checked here)"
  }
 }

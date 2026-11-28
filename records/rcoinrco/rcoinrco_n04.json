@@ -3,77 +3,84 @@
  "piece": "rhombicuboctahedron",
  "container": "rhombicuboctahedron",
  "n": 4,
- "s": 2.16019,
- "s_plus": "2.16019+",
- "s_full": 2.1601910260492,
+ "s": 2.16018,
+ "s_plus": "2.16018+",
+ "s_full": 2.1601887538107,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 4.83325620144768e-06,
-  "min_wall_gap": 1.0000007533150779e-07
+  "min_pair_gap": 1.0500000007166946e-07,
+  "min_wall_gap": 1.0000006156474228e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-11-13",
+ "date": "2026-11-28",
  "pieces": [
   [
-   -0.5800954716033322,
-   -1.1270147272114506,
-   -0.8535550994073313,
+   -0.5800943354839679,
+   -1.1270125199487917,
+   -0.8535534277163798,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   2.122918680522495e-125,
+   1.7902476239113382e-124,
+   -2.0843774811663134e-124
   ],
   [
-   -1.127014727211492,
-   0.8535550994074121,
-   0.5800954716033716,
+   -1.1270125199487917,
+   0.8535534277163798,
+   0.5800943354839679,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -2.6381159830074335e-124,
+   1.4554550317529094e-124,
+   2.654654665743522e-124
   ],
   [
-   0.8535550994073706,
-   -0.5800954716032908,
-   1.1270147272115312,
+   0.8535534277163799,
+   -0.5800943354839679,
+   1.1270125199487917,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.2222857084765376e-124,
+   2.2165091440443285e-124,
+   -1.5126127932149947e-124
   ],
   [
-   0.8535550994073706,
-   0.8535550994074121,
-   -0.8535550994073313,
+   0.8535534277163799,
+   0.8535534277163798,
+   -0.8535534277163798,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -2.015428468684969e-124,
+   1.8078823094324474e-124,
+   -2.823771240764653e-124
   ]
  ],
  "record_id": "rcoinrco_n04",
  "title": "4 rhombicuboctahedra in a rhombicuboctahedron",
  "family": "archimedean",
  "source": {
-  "hash": "1c5a7942d93eb597",
+  "hash": "4422af53292d451c",
   "clear": 1e-07,
   "cap": 2.3281646117103
  },
- "s_tight": 2.160190943206,
- "closed_form_conjecture": null,
+ "s_tight": 2.160188670968,
+ "closed_form_conjecture": "3\u221a2/14 + 13/7",
  "volume_lower_bound": 1.5874010519681994,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/19",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/rcoinrco/rcoinrco_n04_submission_19_c67461acf3ba.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/rcoinrco/rcoinrco_n04_submission_151_c6b513e4f3f5.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.3968108317470683
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "digits": null,
+  "with": "the submitted packing"
+ },
+ "density": 0.39681208392903056
 }

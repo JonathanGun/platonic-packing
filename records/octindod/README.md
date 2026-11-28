@@ -4,7 +4,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 
 | n | s | touching limit | closed form (conj.) | volume bound | density | picture |
 |---|---|---|---|---|---|---|
-| 2 | [0.74006+](octindod_n02.json) | 0.740066720225 | -4/3 + (2√(3 - √5) + 2√5)/3 | 0.49736 | 0.3035 | ![](octindod_n02.png) |
+| 2 | [0.74006+](octindod_n02.json) | 0.740066720225 | (-4 - √2 + √10 + 2√5)/3 | 0.49736 | 0.3035 | ![](octindod_n02.png) |
 | 3 | [0.83184+](octindod_n03.json) | 0.831841816941 |  | 0.56934 | 0.3206 | ![](octindod_n03.png) |
 | 4 | [0.89628+](octindod_n04.json) | 0.896286525156 |  | 0.62664 | 0.3417 | ![](octindod_n04.png) |
 | 5 | [0.94386+](octindod_n05.json) | 0.943865253782 |  | 0.67502 | 0.3658 | ![](octindod_n05.png) |
@@ -23,7 +23,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 18 | [1.25756+](octindod_n18.json) | 1.257562660247 |  | 1.03455 | 0.5568 | ![](octindod_n18.png) |
 | 19 | [1.27091+](octindod_n19.json) | 1.270911897973 |  | 1.05337 | 0.5694 | ![](octindod_n19.png) |
 | 20 | [1.27855+](octindod_n20.json) | 1.278553384454 |  | 1.07153 | 0.5887 | ![](octindod_n20.png) |
-| 21 | [1.27941+](octindod_n21.json) | 1.279411596388 | -7/6 + (4√(3 - √5) + 5√5)/6 | 1.08910 | 0.6168 | ![](octindod_n21.png) |
+| 21 | [1.27941+](octindod_n21.json) | 1.279411596388 | (-7 - 2√2 + 2√10 + 5√5)/6 | 1.08910 | 0.6168 | ![](octindod_n21.png) |
 | 22 | [1.36881+](octindod_n22.json) | 1.368812747204 |  | 1.10612 | 0.5277 | ![](octindod_n22.png) |
 | 23 | [1.38189+](octindod_n23.json) | 1.381898627437 |  | 1.12264 | 0.5362 | ![](octindod_n23.png) |
 | 24 | [1.42761+](octindod_n24.json) | 1.427618876377 |  | 1.13868 | 0.5074 | ![](octindod_n24.png) |
@@ -37,7 +37,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 32 | [1.56824+](octindod_n32.json) | 1.568246276529 |  | 1.25327 | 0.5104 | ![](octindod_n32.png) |
 | 33 | [1.58102+](octindod_n33.json) | 1.581020986617 |  | 1.26620 | 0.5137 | ![](octindod_n33.png) |
 | 34 | [1.58102+](octindod_n34.json) | 1.581020990375 |  | 1.27886 | 0.5292 | ![](octindod_n34.png) |
-| 35 | [1.58614+](octindod_n35.json) | 1.586145280348 |  | 1.29127 | 0.5395 | ![](octindod_n35.png) |
+| 35 | [1.58614+](octindod_n35.json) | 1.586143553340 |  | 1.29127 | 0.5395 | ![](octindod_n35.png) |
 | 36 | [1.62021+](octindod_n36.json) | 1.620211221470 |  | 1.30346 | 0.5207 | ![](octindod_n36.png) |
 | 37 | [1.63642+](octindod_n37.json) | 1.636426595328 |  | 1.31542 | 0.5194 | ![](octindod_n37.png) |
 | 38 | [1.65151+](octindod_n38.json) | 1.651514559111 |  | 1.32716 | 0.5189 | ![](octindod_n38.png) |

@@ -1,0 +1,2 @@
+ap8inap8_n40: 40 pieces, 152 near pairs tested; min wall gap 1.050000e-07, min pair separation 1.050000e-07
+VALID

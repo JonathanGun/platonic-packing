@@ -1,0 +1,2 @@
+rcoinrco_n11: 11 pieces, 24 near pairs tested; min wall gap 1.050001e-07, min pair separation 1.050000e-07
+VALID

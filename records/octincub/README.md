@@ -16,7 +16,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 11 | [2.19539+](octincub_n11.json) | 2.195398572604 | 163√2/105 | 2.19540 (R. Walsh, June 2026 (Friedman's Packing Center)) | equal | 1.73086 | 0.4901 | ![](octincub_n11.png) |
 | 12 | [2.29102+](octincub_n12.json) | 2.291026016941 |  | 2.25949 (H. Lin, July 2026 (Hyra-results; Friedman's Packing Center)) | behind +1.396% | 1.78180 | 0.4704 | ![](octincub_n12.png) |
 | 13 | [2.33663+](octincub_n13.json) | 2.336632396579 |  | 2.33667 (H. Lin, July 2026 (Hyra-results; Friedman's Packing Center)) | **better** -0.002% | 1.82998 | 0.4804 | ![](octincub_n13.png) |
-| 14 | [2.35702+](octincub_n14.json) | 2.357022886820 |  | 2.35702 (R. Walsh, June 2026 (Friedman's Packing Center)) | equal | 1.87575 | 0.5040 | ![](octincub_n14.png) |
+| 14 | [2.35702+](octincub_n14.json) | 2.357022886820 | 5√2/3 | 2.35702 (R. Walsh, June 2026 (Friedman's Packing Center)) | equal | 1.87575 | 0.5040 | ![](octincub_n14.png) |
 | 15 | [2.41967+](octincub_n15.json) | 2.419678689992 |  | 2.41976 (R. Walsh, June 2026 (Friedman's Packing Center)) | **better** -0.003% | 1.91938 | 0.4991 | ![](octincub_n15.png) |
 | 16 | [2.45865+](octincub_n16.json) | 2.458657514093 |  | 2.46211 (R. Walsh, June 2026 (Friedman's Packing Center)) | **better** -0.140% | 1.96112 | 0.5075 | ![](octincub_n16.png) |
 | 17 | [2.48024+](octincub_n17.json) | 2.480248519663 |  | 2.47487 (H. Lin, July 2026 (Hyra-results; Friedman's Packing Center)) | behind +0.217% | 2.00116 | 0.5252 | ![](octincub_n17.png) |
@@ -62,11 +62,11 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 57 | [3.47576+](octincub_n57.json) | 3.475764415183 |  | | | 2.99518 | 0.6399 | ![](octincub_n57.png) |
 | 58 | [3.48816+](octincub_n58.json) | 3.488167007141 |  | | | 3.01259 | 0.6442 | ![](octincub_n58.png) |
 | 59 | [3.48816+](octincub_n59.json) | 3.488167007463 |  | | | 3.02981 | 0.6553 | ![](octincub_n59.png) |
-| 60 | [3.48839+](octincub_n60.json) | 3.488393962986 |  | | | 3.04683 | 0.6663 | ![](octincub_n60.png) |
-| 61 | [3.48839+](octincub_n61.json) | 3.488393962986 |  | | | 3.06366 | 0.6774 | ![](octincub_n61.png) |
-| 62 | [3.48839+](octincub_n62.json) | 3.488393962986 |  | | | 3.08032 | 0.6885 | ![](octincub_n62.png) |
-| 63 | [3.48839+](octincub_n63.json) | 3.488393962986 |  | | | 3.09679 | 0.6996 | ![](octincub_n63.png) |
-| 64 | [3.48839+](octincub_n64.json) | 3.488393962986 |  | | | 3.11309 | 0.7107 | ![](octincub_n64.png) |
+| 60 | [3.48839+](octincub_n60.json) | 3.488393962986 | 37√2/15 | | | 3.04683 | 0.6663 | ![](octincub_n60.png) |
+| 61 | [3.48839+](octincub_n61.json) | 3.488393962986 | 37√2/15 | | | 3.06366 | 0.6774 | ![](octincub_n61.png) |
+| 62 | [3.48839+](octincub_n62.json) | 3.488393962986 | 37√2/15 | | | 3.08032 | 0.6885 | ![](octincub_n62.png) |
+| 63 | [3.48839+](octincub_n63.json) | 3.488393962986 | 37√2/15 | | | 3.09679 | 0.6996 | ![](octincub_n63.png) |
+| 64 | [3.48839+](octincub_n64.json) | 3.488393962986 | 37√2/15 | | | 3.11309 | 0.7107 | ![](octincub_n64.png) |
 | 65 | [3.75596+](octincub_n65.json) | 3.755968489808 |  | | | 3.12922 | 0.5783 | ![](octincub_n65.png) |
 | 66 | [3.76881+](octincub_n66.json) | 3.768812383295 |  | | | 3.14518 | 0.5812 | ![](octincub_n66.png) |
 | 67 | [3.76927+](octincub_n67.json) | 3.769277582720 |  | | | 3.16099 | 0.5898 | ![](octincub_n67.png) |
@@ -87,13 +87,13 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 82 | [4.03197+](octincub_n82.json) | 4.031974855777 |  | | | 3.38119 | 0.5897 | ![](octincub_n82.png) |
 | 83 | [4.05346+](octincub_n83.json) | 4.053463968022 |  | | | 3.39488 | 0.5875 | ![](octincub_n83.png) |
 | 84 | [4.08037+](octincub_n84.json) | 4.080374429749 |  | | | 3.40846 | 0.5829 | ![](octincub_n84.png) |
-| 85 | [4.08248+](octincub_n85.json) | 4.082483884435 | 5√6/3 | | | 3.42193 | 0.5889 | ![](octincub_n85.png) |
-| 86 | [4.08248+](octincub_n86.json) | 4.082483884435 | 5√6/3 | | | 3.43530 | 0.5958 | ![](octincub_n86.png) |
-| 87 | [4.08248+](octincub_n87.json) | 4.082483884435 | 5√6/3 | | | 3.44856 | 0.6028 | ![](octincub_n87.png) |
-| 88 | [4.08248+](octincub_n88.json) | 4.082483884435 | 5√6/3 | | | 3.46172 | 0.6097 | ![](octincub_n88.png) |
-| 89 | [4.08248+](octincub_n89.json) | 4.082483884435 | 5√6/3 | | | 3.47478 | 0.6166 | ![](octincub_n89.png) |
-| 90 | [4.08248+](octincub_n90.json) | 4.082483884435 |  | | | 3.48775 | 0.6235 | ![](octincub_n90.png) |
-| 91 | [4.08248+](octincub_n91.json) | 4.082483884435 |  | | | 3.50062 | 0.6305 | ![](octincub_n91.png) |
+| 85 | [4.08248+](octincub_n85.json) | 4.082483324639 | 5√6/3 | | | 3.42193 | 0.5889 | ![](octincub_n85.png) |
+| 86 | [4.08248+](octincub_n86.json) | 4.082483324639 | 5√6/3 | | | 3.43530 | 0.5958 | ![](octincub_n86.png) |
+| 87 | [4.08248+](octincub_n87.json) | 4.082483324639 | 5√6/3 | | | 3.44856 | 0.6028 | ![](octincub_n87.png) |
+| 88 | [4.08248+](octincub_n88.json) | 4.082483324639 | 5√6/3 | | | 3.46172 | 0.6097 | ![](octincub_n88.png) |
+| 89 | [4.08248+](octincub_n89.json) | 4.082483324639 | 5√6/3 | | | 3.47478 | 0.6166 | ![](octincub_n89.png) |
+| 90 | [4.08248+](octincub_n90.json) | 4.082483324639 | 5√6/3 | | | 3.48775 | 0.6235 | ![](octincub_n90.png) |
+| 91 | [4.08248+](octincub_n91.json) | 4.082483324639 | 5√6/3 | | | 3.50062 | 0.6305 | ![](octincub_n91.png) |
 | 92 | [4.10094+](octincub_n92.json) | 4.100941879985 |  | | | 3.51340 | 0.6288 | ![](octincub_n92.png) |
 | 93 | [4.10273+](octincub_n93.json) | 4.102735178057 |  | | | 3.52608 | 0.6348 | ![](octincub_n93.png) |
 | 94 | [4.10289+](octincub_n94.json) | 4.102893527953 |  | | | 3.53867 | 0.6416 | ![](octincub_n94.png) |

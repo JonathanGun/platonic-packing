@@ -73844,6 +73844,1166 @@
       "file": "records/community/tetintet/tetintet_n96_submission_146_cd4457aed56f.json",
       "author": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/105; cells",
       "url": "https://github.com/alejandrozu/platonic-packing/issues/146"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 5,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n05_submission_151_037a6718fe3f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n16_submission_151_6d1da2e44c52.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "cubincub",
+      "n": 74,
+      "kind": "coordinates",
+      "file": "records/community/cubincub/cubincub_n74_submission_151_1ce1a0f348fe.json",
+      "author": "Mohsen Karimi (ORCID 0009-0004-1055-8267) (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 3,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n03_submission_151_85e1f7454e63.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/25)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 3,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n03_submission_151_4dc7e88d9968.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tidintid",
+      "n": 3,
+      "kind": "coordinates",
+      "file": "records/community/tidintid/tidintid_n03_submission_151_40cb1dd7a1bb.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 4,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n04_submission_151_c6b513e4f3f5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 4,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n04_submission_151_925a1b94a86d.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/25)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 4,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n04_submission_151_f5fffefda79a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/23)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ticintic",
+      "n": 5,
+      "kind": "coordinates",
+      "file": "records/community/ticintic/ticintic_n05_submission_151_2fe43f657e8f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dtcindtc",
+      "n": 4,
+      "kind": "coordinates",
+      "file": "records/community/dtcindtc/dtcindtc_n04_submission_151_9f3be874bbb5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/39)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 5,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n05_submission_151_04dd1be0d2ca.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/39)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 6,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n06_submission_151_b588c6edba11.json",
+      "author": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/130)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dtcindtc",
+      "n": 5,
+      "kind": "coordinates",
+      "file": "records/community/dtcindtc/dtcindtc_n05_submission_151_d7e31fa3db33.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/64)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 6,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n06_submission_151_71bcb09a4182.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 6,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n06_submission_151_12e78292953c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/72)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 7,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n07_submission_151_058ad347f84c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/25)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 7,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n07_submission_151_7545b0b59043.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 6,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n06_submission_151_cea869e936e3.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 8,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n08_submission_151_188a0ea2879e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/74)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 7,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n07_submission_151_5416e286ff1e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/23)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 8,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n08_submission_151_1c2b66b6de47.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 11,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n11_submission_151_786d136fa307.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/72)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 12,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n12_submission_151_a3c3658816db.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 14,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n14_submission_151_356817fd1d59.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/23)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n16_submission_151_c3b49cfe7dfe.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 15,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n15_submission_151_727bf7cff650.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n16_submission_151_c9f86ecc988a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/23)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5incub",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/ap5incub/ap5incub_n16_submission_151_41ff098c0eae.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/64)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n16_submission_151_9fabdef4eb0a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/74)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n17_submission_151_0f1fa9bb6605.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 16,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n16_submission_151_8ffc55d38268.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/74)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n17_submission_151_33f6c5023508.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n17_submission_151_2d2a06e583e5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pkdinpkd",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/pkdinpkd/pkdinpkd_n17_submission_151_366adf5a8b1f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/39)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n17_submission_151_eda6bd37df42.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 18,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n18_submission_151_7ca8843830b3.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 18,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n18_submission_151_2aae64f2395e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 19,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n19_submission_151_e7dd2419634e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 19,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n19_submission_151_79807846186b.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 19,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n19_submission_151_7dbc7f697c38.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/62)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 20,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n20_submission_151_f16178bb2961.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 20,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n20_submission_151_273f6776dc7e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/42)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n21_submission_151_30088536e99c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 20,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n20_submission_151_a8816ff7c7e5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/60)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n21_submission_151_71ff2bd03640.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n21_submission_151_06e22a4792af.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/58)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n21_submission_151_e37c17624438.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n22_submission_151_cfdcc4701f7a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n22_submission_151_27e69f82912a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n22_submission_151_cde5274b7e3f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n22_submission_151_ac65c6872333.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/70)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 23,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n23_submission_151_b75e94655bf4.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n22_submission_151_2f2d595364ac.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 23,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n23_submission_151_a3d5f22b82e3.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 24,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n24_submission_151_6f3b1d671886.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 25,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n25_submission_151_30a91d284e35.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 33,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n33_submission_151_e8d0061d111d.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "pr6l3incub",
+      "n": 32,
+      "kind": "coordinates",
+      "file": "records/community/pr6l3incub/pr6l3incub_n32_submission_151_d4d67952f9f3.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/77)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 34,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n34_submission_151_e65576bf579f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 34,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n34_submission_151_f579921663f4.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12incub",
+      "n": 33,
+      "kind": "coordinates",
+      "file": "records/community/ap12incub/ap12incub_n33_submission_151_557398aa741d.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "octindod",
+      "n": 35,
+      "kind": "coordinates",
+      "file": "records/community/octindod/octindod_n35_submission_151_d85257ef3030.json",
+      "author": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/146)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12incub",
+      "n": 34,
+      "kind": "coordinates",
+      "file": "records/community/ap12incub/ap12incub_n34_submission_151_8457a3f57a21.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/64)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 35,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n35_submission_151_4a7b0bcadaef.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 35,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n35_submission_151_89eef8b11e30.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 35,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n35_submission_151_d25a2dad7c18.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 36,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n36_submission_151_f417fd021397.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12incub",
+      "n": 35,
+      "kind": "coordinates",
+      "file": "records/community/ap12incub/ap12incub_n35_submission_151_57682aa0070f.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/64)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 36,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n36_submission_151_d2b54eb15929.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12incub",
+      "n": 36,
+      "kind": "coordinates",
+      "file": "records/community/ap12incub/ap12incub_n36_submission_151_091aa3b153dc.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/64)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 37,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n37_submission_151_eadad0e5a425.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 38,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n38_submission_151_0aaea5534523.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 38,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n38_submission_151_8843439785de.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 38,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n38_submission_151_e004b65b7308.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 39,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n39_submission_151_ffac8a09ae12.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 38,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n38_submission_151_d613444b4063.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "dhcindhc",
+      "n": 40,
+      "kind": "coordinates",
+      "file": "records/community/dhcindhc/dhcindhc_n40_submission_151_5ebd6c68987a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/70)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 39,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n39_submission_151_e369422ffebc.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/42)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 41,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n41_submission_151_a496eac0c15d.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 40,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n40_submission_151_4ecea8abbc9f.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 42,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n42_submission_151_84a891e82570.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 34,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n34_submission_151_7d86c663db56.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 41,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n41_submission_151_94fbc4ff4bfc.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/53)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 43,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n43_submission_151_c803ba91b90c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/23)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ridinrid",
+      "n": 42,
+      "kind": "coordinates",
+      "file": "records/community/ridinrid/ridinrid_n42_submission_151_bdbcd56ebf02.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/21)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 44,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n44_submission_151_12511f55bbf6.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/70)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 44,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n44_submission_151_4ae0d1b8a5c8.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 45,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n45_submission_151_74b1d78b54ea.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "cboincbo",
+      "n": 46,
+      "kind": "coordinates",
+      "file": "records/community/cboincbo/cboincbo_n46_submission_151_1082878596ad.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 48,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n48_submission_151_dc7f8616b65e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 43,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n43_submission_151_8a03952c2d36.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/41)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 48,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n48_submission_151_39b11a46c35e.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/53)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 48,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n48_submission_151_0aa3c3d4897c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/69)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rtcinrtc",
+      "n": 49,
+      "kind": "coordinates",
+      "file": "records/community/rtcinrtc/rtcinrtc_n49_submission_151_aa61339f1a77.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/24)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 49,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n49_submission_151_cf2a06c116ff.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap4incub",
+      "n": 49,
+      "kind": "coordinates",
+      "file": "records/community/ap4incub/ap4incub_n49_submission_151_7126ce684729.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 49,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n49_submission_151_437c6f22891c.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 50,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n50_submission_151_1e1ebc0c2d0b.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 51,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n51_submission_151_806112bbf498.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 52,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n52_submission_151_924f1d23ae64.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 52,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n52_submission_151_543018ff432b.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/38)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 53,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n53_submission_151_0b30f5c41bcc.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 54,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n54_submission_151_580e8dae0ddb.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 56,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n56_submission_151_b68c7ce997e5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 56,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n56_submission_151_da40665796d5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/62)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 58,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n58_submission_151_0b3858394014.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/38)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 60,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n60_submission_151_d9f6936942f5.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/38)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 61,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n61_submission_151_d1aa2c33b079.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/42)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 58,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n58_submission_151_3f462d70b456.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 63,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n63_submission_151_930ea028b370.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/74)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 57,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n57_submission_151_51aa17d4b18a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/73)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 62,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n62_submission_151_39d0143cfe39.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/74)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "cubincub",
+      "n": 75,
+      "kind": "coordinates",
+      "file": "records/community/cubincub/cubincub_n75_submission_151_7111f95b761a.json",
+      "author": "Mohsen Karimi (ORCID 0009-0004-1055-8267) (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 79,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n79_submission_151_e111596c1a73.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "cubincub",
+      "n": 76,
+      "kind": "coordinates",
+      "file": "records/community/cubincub/cubincub_n76_submission_151_ef05be482d4f.json",
+      "author": "Mohsen Karimi (ORCID 0009-0004-1055-8267) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/122)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 80,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n80_submission_151_3582d6cab609.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 80,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n80_submission_151_53a43ef52488.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8incub",
+      "n": 81,
+      "kind": "coordinates",
+      "file": "records/community/ap8incub/ap8incub_n81_submission_151_4a0cddd79b46.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/62)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap4inap4",
+      "n": 84,
+      "kind": "coordinates",
+      "file": "records/community/ap4inap4/ap4inap4_n84_submission_151_ad159713a70b.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap4inap4",
+      "n": 87,
+      "kind": "coordinates",
+      "file": "records/community/ap4inap4/ap4inap4_n87_submission_151_2c9295c4fc55.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap4inap4",
+      "n": 85,
+      "kind": "coordinates",
+      "file": "records/community/ap4inap4/ap4inap4_n85_submission_151_d266a279072a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/56)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 87,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n87_submission_151_07e322d92f09.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/72)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 89,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n89_submission_151_588e10e70d8d.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 90,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n90_submission_151_c3703d6cc132.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 89,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n89_submission_151_3a603ed717d7.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/60)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "octincub",
+      "n": 90,
+      "kind": "coordinates",
+      "file": "records/community/octincub/octincub_n90_submission_151_48c990566822.json",
+      "author": "konoha-ily2 (Hirotaka Nakano) (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 90,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n90_submission_151_59b53f1cee34.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6inap6",
+      "n": 91,
+      "kind": "coordinates",
+      "file": "records/community/ap6inap6/ap6inap6_n91_submission_151_a69cd2650c3a.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/60)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "octincub",
+      "n": 91,
+      "kind": "coordinates",
+      "file": "records/community/octincub/octincub_n91_submission_151_e2179e084adf.json",
+      "author": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/104)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 91,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n91_submission_151_397cf5beedb7.json",
+      "author": "PingYou Ltd (their packing for n + 1 minus one piece)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 92,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n92_submission_151_20463a74c3fb.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/41)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap8inap8",
+      "n": 94,
+      "kind": "coordinates",
+      "file": "records/community/ap8inap8/ap8inap8_n94_submission_151_c8dfb7b45a66.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/61)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 95,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n95_submission_151_eed2833eacda.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 95,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n95_submission_151_4afda4868616.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/38)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 93,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n93_submission_151_9f4cf13eef83.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/41)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 96,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n96_submission_151_3cb6cee94eb8.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap6incub",
+      "n": 96,
+      "kind": "coordinates",
+      "file": "records/community/ap6incub/ap6incub_n96_submission_151_f69b44171d5b.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/57)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 97,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n97_submission_151_786871701580.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 96,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n96_submission_151_422669a0492d.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/38)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap12inap12",
+      "n": 94,
+      "kind": "coordinates",
+      "file": "records/community/ap12inap12/ap12inap12_n94_submission_151_ba76b92d6798.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/58)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 99,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n99_submission_151_400cc70734e0.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "tocintoc",
+      "n": 100,
+      "kind": "coordinates",
+      "file": "records/community/tocintoc/tocintoc_n100_submission_151_3d02e26d74ff.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/15)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "rcoinrco",
+      "n": 100,
+      "kind": "coordinates",
+      "file": "records/community/rcoinrco/rcoinrco_n100_submission_151_65245d14b3ff.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/19)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
+    },
+    {
+      "problem": "ap5inap5",
+      "n": 99,
+      "kind": "coordinates",
+      "file": "records/community/ap5inap5/ap5inap5_n99_submission_151_14f0a3432ab7.json",
+      "author": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/27)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/151"
     }
   ]
 }
