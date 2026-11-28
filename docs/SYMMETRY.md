@@ -17,13 +17,15 @@ themselves are unchanged.
 
 _Updated after the record submissions [#136](https://github.com/alejandrozu/platonic-packing/issues/136) (14 Nov)
 and [#146](https://github.com/alejandrozu/platonic-packing/issues/146) (21 Nov) by Hirotaka Nakano, which improved
-263 and 683 Platonic records. The new records were symmetrized again: 54 and 159 of them could be made more
-symmetric, all certified. The older symmetric versions of 17 and 16 others were removed, because they belong to the
-packings these records replace. The numbers below are after these updates._
+263 and 683 Platonic records, and the 145 packings tightened onto their contact solution in
+[#151](https://github.com/alejandrozu/platonic-packing/issues/151) (28 Nov), which changed 156 records (16 Platonic, 140
+in the other families). The new records were symmetrized again: 54, 159 and 80 of them could be made more symmetric,
+all certified. The older symmetric versions of 17, 16 and 12 others were removed, because they belong to the packings
+these records replace. The numbers below are after these updates._
 
 **In total:**
-- 2,925 packings changed, all certified in their record's container.
-- Pieces on symmetric placements: 70,234 → 78,328.
+- 2,914 packings changed, all certified in their record's container.
+- Pieces on symmetric placements: 70,373 → 78,380.
 - The packing group grew in 36 records.
 
 ## Method ([scripts/symmetrize.py](../scripts/symmetrize.py))
@@ -51,14 +53,14 @@ to where it was, within 0.35 edge lengths. On a mirror plane it is placed at the
 
 ## Results (all 2,475 Platonic records, n = 2–100)
 
-- 594 packings changed, 1,607 piece moves.
-- Pieces on symmetric placements, over all records: 19,139 → 20,589 of 126,225.
+- 589 packings changed, 1,577 piece moves.
+- Pieces on symmetric placements, over all records: 19,182 → 20,619 of 126,225.
 - The packing group grew in 13 records, for example:
   - 15 icosahedra in a dodecahedron: 6 → 24
   - 11 octahedra in a cube and 15 and 21 octahedra in a dodecahedron: 1 → 6
   - 18 tetrahedra in a tetrahedron, 11 cubes in a cube and 28 octahedra in a tetrahedron: 1 → 3
 
-All 594 symmetrized packings use the record's container (identical `s_full` and n). All 594 are VALID
+All 589 symmetrized packings use the record's container (identical `s_full` and n). All 589 are VALID
 (`verify.py`) and CERTIFIED in exact arithmetic (`certify_exact.py`). Their checker outputs sit next to each file in
 [records/symmetric/](../records/symmetric/README.md).
 
@@ -67,7 +69,7 @@ All 594 symmetrized packings use the record's container (identical `s_full` and 
 | cubes in a tetrahedron | 67 | 94 → 341 | 5,049 |
 | dodecahedra in a dodecahedron | 45 | 712 → 917 | 5,049 |
 | icosahedra in an icosahedron | 45 | 367 → 506 | 5,049 |
-| cubes in a cube | 21 | 4,159 → 4,285 | 5,049 |
+| cubes in a cube | 16 | 4,202 → 4,318 | 5,049 |
 | dodecahedra in an icosahedron | 30 | 56 → 161 | 5,049 |
 | cubes in a dodecahedron | 32 | 873 → 954 | 5,049 |
 | octahedra in an octahedron | 42 | 1,451 → 1,525 | 5,049 |
@@ -77,7 +79,7 @@ All 594 symmetrized packings use the record's container (identical `s_full` and 
 | tetrahedra in a tetrahedron | 37 | 832 → 879 | 5,049 |
 | dodecahedra in a tetrahedron | 29 | 537 → 584 | 5,049 |
 | icosahedra in an octahedron | 28 | 2,073 → 2,114 | 5,049 |
-| octahedra in a cube | 23 | 642 → 680 | 5,049 |
+| octahedra in a cube | 23 | 642 → 677 | 5,049 |
 | cubes in an icosahedron | 17 | 138 → 171 | 5,049 |
 | the other 10 problems | 70 | 3,669 → 3,754 | 50,490 |
 
@@ -100,9 +102,9 @@ container is the same size on both sides.
 The same tool (`symmetrize.py --families`) on every family record; checked by `verify_general.py` and
 `certify_general.py`, like those records.
 
-- 1,993 packings changed, with 6,006 piece moves.
-- Pieces on symmetric placements, over all records: 40,599 → 46,408 of 307,989.
-- All 1,993 are VALID and CERTIFIED in the record's container.
+- 1,987 packings changed, with 5,919 piece moves.
+- Pieces on symmetric placements, over all records: 40,695 → 46,430 of 307,989.
+- All 1,987 are VALID and CERTIFIED in the record's container.
 - The packing group grew in 17 records, for example:
   - 13 triakis icosahedra in a triakis icosahedron: 1 → 6
   - 14 square antiprisms in a cube, 13 dodecagonal prisms of height 1.5 in a cube, 15 truncated cuboctahedra in a
@@ -111,9 +113,9 @@ The same tool (`symmetrize.py --families`) on every family record; checked by `v
 
 | family | records | packings changed | pieces on symmetric placements (all n) | pieces (all n) |
 |---|---|---|---|---|
-| prisms and antiprisms | 3,465 | 1,236 | 23,417 → 27,709 | 176,715 |
-| Archimedean | 1,287 | 373 | 11,276 → 12,232 | 65,637 |
-| Catalan | 1,287 | 384 | 5,906 → 6,467 | 65,637 |
+| prisms and antiprisms | 3,465 | 1,232 | 23,503 → 27,726 | 176,715 |
+| Archimedean | 1,287 | 372 | 11,286 → 12,238 | 65,637 |
+| Catalan | 1,287 | 383 | 5,906 → 6,466 | 65,637 |
 
 **Examples.**
 

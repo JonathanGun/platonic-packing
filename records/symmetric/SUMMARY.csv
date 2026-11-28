@@ -6,7 +6,7 @@ ap12inap12_n15,prisms and antiprisms,ap12inap12,15,3.0000004632565,3.00000046325
 ap12inap12_n16,prisms and antiprisms,ap12inap12,16,3.0000004635926,3.0000004635926,0,1,1,1,True,True,ap12inap12/ap12inap12_n16.json
 ap12inap12_n17,prisms and antiprisms,ap12inap12,17,3.0000004636754,3.0000004636754,1,2,1,1,True,True,ap12inap12/ap12inap12_n17.json
 ap12inap12_n21,prisms and antiprisms,ap12inap12,21,3.0343763702317,3.0343763702317,5,14,1,1,True,True,ap12inap12/ap12inap12_n21.json
-ap12inap12_n22,prisms and antiprisms,ap12inap12,22,3.3191043350727,3.3191043350727,1,4,1,1,True,True,ap12inap12/ap12inap12_n22.json
+ap12inap12_n22,prisms and antiprisms,ap12inap12,22,3.3190999774742,3.3190999774742,1,4,1,1,True,True,ap12inap12/ap12inap12_n22.json
 ap12inap12_n23,prisms and antiprisms,ap12inap12,23,3.3262199347168,3.3262199347168,1,4,1,1,True,True,ap12inap12/ap12inap12_n23.json
 ap12inap12_n24,prisms and antiprisms,ap12inap12,24,3.3262199347168,3.3262199347168,1,4,1,1,True,True,ap12inap12/ap12inap12_n24.json
 ap12inap12_n26,prisms and antiprisms,ap12inap12,26,3.6926438891649,3.6926438891649,0,3,1,1,True,True,ap12inap12/ap12inap12_n26.json
@@ -23,15 +23,15 @@ ap12inap12_n37,prisms and antiprisms,ap12inap12,37,4.0000005790264,4.00000057902
 ap12inap12_n38,prisms and antiprisms,ap12inap12,38,4.0000005790264,4.0000005790264,0,3,1,1,True,True,ap12inap12/ap12inap12_n38.json
 ap12inap12_n39,prisms and antiprisms,ap12inap12,39,4.0000005790264,4.0000005790264,0,2,1,1,True,True,ap12inap12/ap12inap12_n39.json
 ap12inap12_n40,prisms and antiprisms,ap12inap12,40,4.0000005790264,4.0000005790264,0,1,1,1,True,True,ap12inap12/ap12inap12_n40.json
-ap12inap12_n43,prisms and antiprisms,ap12inap12,43,4.0000062331203,4.0000062331203,3,10,1,1,True,True,ap12inap12/ap12inap12_n43.json
+ap12inap12_n43,prisms and antiprisms,ap12inap12,43,4.0000005963962,4.0000005963962,3,10,1,1,True,True,ap12inap12/ap12inap12_n43.json
 ap12inap12_n47,prisms and antiprisms,ap12inap12,47,4.0530280945649,4.0530280945649,0,1,1,1,True,True,ap12inap12/ap12inap12_n47.json
-ap12inap12_n48,prisms and antiprisms,ap12inap12,48,4.0789981410745,4.0789981410745,2,3,1,1,True,True,ap12inap12/ap12inap12_n48.json
+ap12inap12_n48,prisms and antiprisms,ap12inap12,48,4.0789923564923,4.0789923564923,2,3,1,1,True,True,ap12inap12/ap12inap12_n48.json
 ap12inap12_n50,prisms and antiprisms,ap12inap12,50,4.2605069478818,4.2605069478818,1,4,1,1,True,True,ap12inap12/ap12inap12_n50.json
 ap12inap12_n51,prisms and antiprisms,ap12inap12,51,4.2630871661494,4.2630871661494,0,1,1,1,True,True,ap12inap12/ap12inap12_n51.json
 ap12inap12_n52,prisms and antiprisms,ap12inap12,52,4.2943612595092,4.2943612595092,1,5,1,1,True,True,ap12inap12/ap12inap12_n52.json
 ap12inap12_n54,prisms and antiprisms,ap12inap12,54,4.3299823547579,4.3299823547579,0,2,1,1,True,True,ap12inap12/ap12inap12_n54.json
-ap12inap12_n57,prisms and antiprisms,ap12inap12,57,4.5385719766039,4.5385719766039,0,2,1,1,True,True,ap12inap12/ap12inap12_n57.json
-ap12inap12_n58,prisms and antiprisms,ap12inap12,58,4.5535781757283,4.5535781757283,1,4,1,1,True,True,ap12inap12/ap12inap12_n58.json
+ap12inap12_n57,prisms and antiprisms,ap12inap12,57,4.5385653293623,4.5385653293623,0,2,1,1,True,True,ap12inap12/ap12inap12_n57.json
+ap12inap12_n58,prisms and antiprisms,ap12inap12,58,4.5535715011684,4.5535715011684,1,7,1,1,True,True,ap12inap12/ap12inap12_n58.json
 ap12inap12_n64,prisms and antiprisms,ap12inap12,64,4.6961854419374,4.6961854419374,0,2,1,1,True,True,ap12inap12/ap12inap12_n64.json
 ap12inap12_n65,prisms and antiprisms,ap12inap12,65,4.709314144038,4.709314144038,0,2,1,1,True,True,ap12inap12/ap12inap12_n65.json
 ap12inap12_n66,prisms and antiprisms,ap12inap12,66,4.7308986651429,4.7308986651429,0,1,1,1,True,True,ap12inap12/ap12inap12_n66.json
@@ -43,16 +43,16 @@ ap12inap12_n75,prisms and antiprisms,ap12inap12,75,5.0000007146949,5.00000071469
 ap12inap12_n76,prisms and antiprisms,ap12inap12,76,5.0000007146949,5.0000007146949,0,1,1,1,True,True,ap12inap12/ap12inap12_n76.json
 ap12inap12_n77,prisms and antiprisms,ap12inap12,77,5.0000007146949,5.0000007146949,0,1,1,1,True,True,ap12inap12/ap12inap12_n77.json
 ap12inap12_n78,prisms and antiprisms,ap12inap12,78,5.0000007146949,5.0000007146949,0,1,1,1,True,True,ap12inap12/ap12inap12_n78.json
-ap12inap12_n85,prisms and antiprisms,ap12inap12,85,5.0000007350734,5.0000007350734,0,4,1,1,True,True,ap12inap12/ap12inap12_n85.json
-ap12inap12_n86,prisms and antiprisms,ap12inap12,86,5.0000007350734,5.0000007350734,0,4,1,1,True,True,ap12inap12/ap12inap12_n86.json
-ap12inap12_n87,prisms and antiprisms,ap12inap12,87,5.0000007350734,5.0000007350734,0,4,1,1,True,True,ap12inap12/ap12inap12_n87.json
-ap12inap12_n88,prisms and antiprisms,ap12inap12,88,5.0000007350734,5.0000007350734,0,3,1,1,True,True,ap12inap12/ap12inap12_n88.json
-ap12inap12_n89,prisms and antiprisms,ap12inap12,89,5.0000007350734,5.0000007350734,0,3,1,1,True,True,ap12inap12/ap12inap12_n89.json
-ap12inap12_n90,prisms and antiprisms,ap12inap12,90,5.0000082336192,5.0000082336192,2,19,1,1,True,True,ap12inap12/ap12inap12_n90.json
-ap12inap12_n91,prisms and antiprisms,ap12inap12,91,5.0000082336192,5.0000082336192,2,20,1,1,True,True,ap12inap12/ap12inap12_n91.json
-ap12inap12_n92,prisms and antiprisms,ap12inap12,92,5.0000082336194,5.0000082336194,2,21,1,1,True,True,ap12inap12/ap12inap12_n92.json
-ap12inap12_n93,prisms and antiprisms,ap12inap12,93,5.0000082336216,5.0000082336216,0,22,1,1,True,True,ap12inap12/ap12inap12_n93.json
-ap12inap12_n94,prisms and antiprisms,ap12inap12,94,5.0000082340227,5.0000082340227,0,16,1,1,True,True,ap12inap12/ap12inap12_n94.json
+ap12inap12_n85,prisms and antiprisms,ap12inap12,85,5.0000007350734,5.0000007179915,0,4,1,1,True,True,ap12inap12/ap12inap12_n85.json
+ap12inap12_n86,prisms and antiprisms,ap12inap12,86,5.0000007350734,5.0000007179915,0,4,1,1,True,True,ap12inap12/ap12inap12_n86.json
+ap12inap12_n87,prisms and antiprisms,ap12inap12,87,5.0000007350734,5.0000007179915,0,4,1,1,True,True,ap12inap12/ap12inap12_n87.json
+ap12inap12_n88,prisms and antiprisms,ap12inap12,88,5.0000007350734,5.0000007179915,0,3,1,1,True,True,ap12inap12/ap12inap12_n88.json
+ap12inap12_n89,prisms and antiprisms,ap12inap12,89,5.0000007350734,5.0000007179915,0,3,1,1,True,True,ap12inap12/ap12inap12_n89.json
+ap12inap12_n90,prisms and antiprisms,ap12inap12,90,5.0000007179915,5.0000007179915,2,20,1,1,True,True,ap12inap12/ap12inap12_n90.json
+ap12inap12_n91,prisms and antiprisms,ap12inap12,91,5.0000007179915,5.0000007179915,1,21,1,1,True,True,ap12inap12/ap12inap12_n91.json
+ap12inap12_n92,prisms and antiprisms,ap12inap12,92,5.0000007179915,5.0000007179915,1,21,1,1,True,True,ap12inap12/ap12inap12_n92.json
+ap12inap12_n93,prisms and antiprisms,ap12inap12,93,5.0000007179915,5.0000007179915,0,20,1,1,True,True,ap12inap12/ap12inap12_n93.json
+ap12inap12_n94,prisms and antiprisms,ap12inap12,94,5.0000007197426,5.0000007197426,0,14,1,1,True,True,ap12inap12/ap12inap12_n94.json
 ap12inap12_n96,prisms and antiprisms,ap12inap12,96,5.0050814104823,5.0050814104823,0,1,1,1,True,True,ap12inap12/ap12inap12_n96.json
 ap12inap12_n97,prisms and antiprisms,ap12inap12,97,5.143760862679,5.143760862679,0,13,1,1,True,True,ap12inap12/ap12inap12_n97.json
 ap12inap12_n98,prisms and antiprisms,ap12inap12,98,5.1980276330372,5.1980276330372,0,3,1,1,True,True,ap12inap12/ap12inap12_n98.json
@@ -103,15 +103,14 @@ ap4inap4_n45,prisms and antiprisms,ap4inap4,45,4.2568312229556,4.2568312229556,0
 ap4inap4_n48,prisms and antiprisms,ap4inap4,48,4.333333967578,4.333333967578,2,3,1,1,True,True,ap4inap4/ap4inap4_n48.json
 ap4inap4_n49,prisms and antiprisms,ap4inap4,49,4.3857870664989,4.3857870664989,0,2,1,1,True,True,ap4inap4/ap4inap4_n49.json
 ap4inap4_n53,prisms and antiprisms,ap4inap4,53,4.4819795904772,4.4819795904772,0,1,1,1,True,True,ap4inap4/ap4inap4_n53.json
-ap4inap4_n84,prisms and antiprisms,ap4inap4,84,5.1345133135095,5.1345133135095,6,8,1,1,True,True,ap4inap4/ap4inap4_n84.json
-ap4inap4_n85,prisms and antiprisms,ap4inap4,85,5.1399636153368,5.1399636153368,3,7,1,1,True,True,ap4inap4/ap4inap4_n85.json
+ap4inap4_n84,prisms and antiprisms,ap4inap4,84,5.1345055582773,5.1345055582773,6,8,1,1,True,True,ap4inap4/ap4inap4_n84.json
+ap4inap4_n85,prisms and antiprisms,ap4inap4,85,5.1399558498818,5.1399558498818,3,7,1,1,True,True,ap4inap4/ap4inap4_n85.json
 ap4inap4_n86,prisms and antiprisms,ap4inap4,86,5.2028643744105,5.2028643744105,2,4,1,1,True,True,ap4inap4/ap4inap4_n86.json
-ap4inap4_n87,prisms and antiprisms,ap4inap4,87,5.2612126377716,5.2612126377716,1,4,1,1,True,True,ap4inap4/ap4inap4_n87.json
+ap4inap4_n87,prisms and antiprisms,ap4inap4,87,5.2612046448879,5.2612046448879,1,4,1,1,True,True,ap4inap4/ap4inap4_n87.json
 ap4inap4_n89,prisms and antiprisms,ap4inap4,89,5.3121179114509,5.3121179114509,0,1,1,1,True,True,ap4inap4/ap4inap4_n89.json
 ap4inap4_n93,prisms and antiprisms,ap4inap4,93,5.3888352031072,5.3888352031072,0,1,1,1,True,True,ap4inap4/ap4inap4_n93.json
 ap4inap4_n94,prisms and antiprisms,ap4inap4,94,5.4131677021152,5.4131677021152,0,1,1,1,True,True,ap4inap4/ap4inap4_n94.json
 ap4incub_n38,prisms and antiprisms,ap4incub,38,3.993010560975,3.993010560975,0,1,1,1,True,True,ap4incub/ap4incub_n38.json
-ap4incub_n49,prisms and antiprisms,ap4incub,49,4.3229988539736,4.3229988539736,5,9,1,1,True,True,ap4incub/ap4incub_n49.json
 ap4incub_n50,prisms and antiprisms,ap4incub,50,4.3261595380768,4.3261595380768,5,17,1,1,True,True,ap4incub/ap4incub_n50.json
 ap4incub_n58,prisms and antiprisms,ap4incub,58,4.5702673037342,4.5702673037342,0,2,1,1,True,True,ap4incub/ap4incub_n58.json
 ap4incub_n59,prisms and antiprisms,ap4incub,59,4.587491652937,4.587491652937,0,1,1,1,True,True,ap4incub/ap4incub_n59.json
@@ -125,15 +124,15 @@ ap4incub_n97,prisms and antiprisms,ap4incub,97,5.3447907701199,5.3447907701199,0
 ap5inap5_n05,prisms and antiprisms,ap5inap5,5,2.0798972779696,2.0798972779696,0,1,1,1,True,True,ap5inap5/ap5inap5_n05.json
 ap5inap5_n100,prisms and antiprisms,ap5inap5,100,5.4421820640926,5.4421820640926,0,1,1,1,True,True,ap5inap5/ap5inap5_n100.json
 ap5inap5_n13,prisms and antiprisms,ap5inap5,13,2.8647682199777,2.8647682199777,0,1,1,1,True,True,ap5inap5/ap5inap5_n13.json
-ap5inap5_n21,prisms and antiprisms,ap5inap5,21,3.1527909462685,3.1527909462685,5,6,1,1,True,True,ap5inap5/ap5inap5_n21.json
-ap5inap5_n22,prisms and antiprisms,ap5inap5,22,3.394432216161,3.394432216161,0,2,1,1,True,True,ap5inap5/ap5inap5_n22.json
+ap5inap5_n21,prisms and antiprisms,ap5inap5,21,3.1527869053432,3.1527869053432,5,6,1,1,True,True,ap5inap5/ap5inap5_n21.json
+ap5inap5_n22,prisms and antiprisms,ap5inap5,22,3.39442772167,3.39442772167,0,2,1,1,True,True,ap5inap5/ap5inap5_n22.json
 ap5inap5_n31,prisms and antiprisms,ap5inap5,31,3.7769019855689,3.7769019855689,0,1,1,1,True,True,ap5inap5/ap5inap5_n31.json
 ap5inap5_n32,prisms and antiprisms,ap5inap5,32,3.7843978918363,3.7843978918363,0,1,1,1,True,True,ap5inap5/ap5inap5_n32.json
 ap5inap5_n33,prisms and antiprisms,ap5inap5,33,3.81734504626,3.81734504626,0,1,1,1,True,True,ap5inap5/ap5inap5_n33.json
 ap5inap5_n36,prisms and antiprisms,ap5inap5,36,3.945375914954,3.945375914954,0,1,1,1,True,True,ap5inap5/ap5inap5_n36.json
 ap5inap5_n37,prisms and antiprisms,ap5inap5,37,3.9742279532006,3.9742279532006,1,2,1,1,True,True,ap5inap5/ap5inap5_n37.json
 ap5inap5_n38,prisms and antiprisms,ap5inap5,38,4.0000005877874,4.0000005877874,2,4,1,1,True,True,ap5inap5/ap5inap5_n38.json
-ap5inap5_n45,prisms and antiprisms,ap5inap5,45,4.0364808180213,4.0364808180213,0,1,1,1,True,True,ap5inap5/ap5inap5_n45.json
+ap5inap5_n45,prisms and antiprisms,ap5inap5,45,4.0364751183587,4.0364751183587,0,1,1,1,True,True,ap5inap5/ap5inap5_n45.json
 ap5inap5_n46,prisms and antiprisms,ap5inap5,46,4.0656060767809,4.0656060767809,1,3,1,1,True,True,ap5inap5/ap5inap5_n46.json
 ap5inap5_n47,prisms and antiprisms,ap5inap5,47,4.1061517557881,4.1061517557881,1,2,1,1,True,True,ap5inap5/ap5inap5_n47.json
 ap5inap5_n48,prisms and antiprisms,ap5inap5,48,4.1260076592504,4.1260076592504,0,2,1,1,True,True,ap5inap5/ap5inap5_n48.json
@@ -145,18 +144,18 @@ ap5inap5_n55,prisms and antiprisms,ap5inap5,55,4.3222814873642,4.3222814873642,1
 ap5inap5_n56,prisms and antiprisms,ap5inap5,56,4.3813704271927,4.3813704271927,5,8,1,1,True,True,ap5inap5/ap5inap5_n56.json
 ap5inap5_n57,prisms and antiprisms,ap5inap5,57,4.3813704271927,4.3813704271927,5,8,1,1,True,True,ap5inap5/ap5inap5_n57.json
 ap5inap5_n59,prisms and antiprisms,ap5inap5,59,4.59210362362,4.59210362362,0,2,1,1,True,True,ap5inap5/ap5inap5_n59.json
-ap5inap5_n60,prisms and antiprisms,ap5inap5,60,4.6467462812708,4.6467462812708,3,4,1,1,True,True,ap5inap5/ap5inap5_n60.json
-ap5inap5_n61,prisms and antiprisms,ap5inap5,61,4.6816009039221,4.6816009039221,0,2,1,1,True,True,ap5inap5/ap5inap5_n61.json
+ap5inap5_n60,prisms and antiprisms,ap5inap5,60,4.6467394361067,4.6467394361067,3,4,1,1,True,True,ap5inap5/ap5inap5_n60.json
+ap5inap5_n61,prisms and antiprisms,ap5inap5,61,4.6815939933285,4.6815939933285,0,2,1,1,True,True,ap5inap5/ap5inap5_n61.json
 ap5inap5_n78,prisms and antiprisms,ap5inap5,78,5.0000007053447,5.0000007053447,0,1,1,1,True,True,ap5inap5/ap5inap5_n78.json
 ap5inap5_n92,prisms and antiprisms,ap5inap5,92,5.1011966938863,5.1011966938863,0,2,1,1,True,True,ap5inap5/ap5inap5_n92.json
 ap5inap5_n93,prisms and antiprisms,ap5inap5,93,5.1011966938863,5.1011966938863,0,2,1,1,True,True,ap5inap5/ap5inap5_n93.json
 ap5inap5_n94,prisms and antiprisms,ap5inap5,94,5.2327119258374,5.2327119258374,1,6,1,1,True,True,ap5inap5/ap5inap5_n94.json
-ap5inap5_n95,prisms and antiprisms,ap5inap5,95,5.2360766868821,5.2360766868821,3,8,1,1,True,True,ap5inap5/ap5inap5_n95.json
-ap5inap5_n96,prisms and antiprisms,ap5inap5,96,5.3452445663888,5.3452445663888,1,4,1,1,True,True,ap5inap5/ap5inap5_n96.json
+ap5inap5_n95,prisms and antiprisms,ap5inap5,95,5.2360687354926,5.2360687354926,3,8,1,1,True,True,ap5inap5/ap5inap5_n95.json
+ap5inap5_n96,prisms and antiprisms,ap5inap5,96,5.3452364100915,5.3452364100915,1,4,1,1,True,True,ap5inap5/ap5inap5_n96.json
 ap5inap5_n97,prisms and antiprisms,ap5inap5,97,5.3459770231218,5.3459770231218,3,7,1,1,True,True,ap5inap5/ap5inap5_n97.json
-ap5inap5_n99,prisms and antiprisms,ap5inap5,99,5.431819831201,5.431819831201,2,9,1,1,True,True,ap5inap5/ap5inap5_n99.json
+ap5inap5_n99,prisms and antiprisms,ap5inap5,99,5.4318115124036,5.4318115124036,2,9,1,1,True,True,ap5inap5/ap5inap5_n99.json
 ap5incub_n11,prisms and antiprisms,ap5incub,11,3.129556920306,3.129556920306,0,1,1,1,True,True,ap5incub/ap5incub_n11.json
-ap5incub_n16,prisms and antiprisms,ap5incub,16,3.4026085385929,3.4026085385929,0,5,1,1,True,True,ap5incub/ap5incub_n16.json
+ap5incub_n16,prisms and antiprisms,ap5incub,16,3.4026037484082,3.4026037484082,0,5,1,1,True,True,ap5incub/ap5incub_n16.json
 ap5incub_n29,prisms and antiprisms,ap5incub,29,4.2761663672352,4.2761663672352,0,2,1,1,True,True,ap5incub/ap5incub_n29.json
 ap5incub_n34,prisms and antiprisms,ap5incub,34,4.5603191620284,4.5603191620284,0,4,1,1,True,True,ap5incub/ap5incub_n34.json
 ap5incub_n35,prisms and antiprisms,ap5incub,35,4.5824449475509,4.5824449475509,0,4,1,1,True,True,ap5incub/ap5incub_n35.json
@@ -169,20 +168,20 @@ ap5incub_n84,prisms and antiprisms,ap5incub,84,5.8495098403149,5.8495098403149,0
 ap6inap6_n100,prisms and antiprisms,ap6inap6,100,5.3968910375441,5.3968910375441,3,7,1,1,True,True,ap6inap6/ap6inap6_n100.json
 ap6inap6_n18,prisms and antiprisms,ap6inap6,18,3.1105308912154,3.1105308912154,3,4,1,1,True,True,ap6inap6/ap6inap6_n18.json
 ap6inap6_n19,prisms and antiprisms,ap6inap6,19,3.1105308912154,3.1105308912154,4,5,1,1,True,True,ap6inap6/ap6inap6_n19.json
-ap6inap6_n20,prisms and antiprisms,ap6inap6,20,3.1339790989846,3.1339790989846,4,5,1,1,True,True,ap6inap6/ap6inap6_n20.json
-ap6inap6_n21,prisms and antiprisms,ap6inap6,21,3.133979099196,3.133979099196,8,11,1,1,True,True,ap6inap6/ap6inap6_n21.json
+ap6inap6_n20,prisms and antiprisms,ap6inap6,20,3.1339750918532,3.1339750918532,4,5,1,1,True,True,ap6inap6/ap6inap6_n20.json
+ap6inap6_n21,prisms and antiprisms,ap6inap6,21,3.1339750991605,3.1339750991605,8,13,1,1,True,True,ap6inap6/ap6inap6_n21.json
 ap6inap6_n31,prisms and antiprisms,ap6inap6,31,3.8345232190668,3.8345232190668,2,3,1,1,True,True,ap6inap6/ap6inap6_n31.json
 ap6inap6_n43,prisms and antiprisms,ap6inap6,43,4.0074738160788,4.0074738160788,0,1,1,1,True,True,ap6inap6/ap6inap6_n43.json
 ap6inap6_n44,prisms and antiprisms,ap6inap6,44,4.0257509625769,4.0257509625769,1,2,1,1,True,True,ap6inap6/ap6inap6_n44.json
 ap6inap6_n45,prisms and antiprisms,ap6inap6,45,4.0562241072141,4.0562241072141,1,2,1,1,True,True,ap6inap6/ap6inap6_n45.json
 ap6inap6_n47,prisms and antiprisms,ap6inap6,47,4.1447990122352,4.1447990122352,0,4,1,1,True,True,ap6inap6/ap6inap6_n47.json
 ap6inap6_n48,prisms and antiprisms,ap6inap6,48,4.1447990122352,4.1447990122352,0,2,1,1,True,True,ap6inap6/ap6inap6_n48.json
-ap6inap6_n49,prisms and antiprisms,ap6inap6,49,4.3016034826922,4.3016034826922,0,1,1,1,True,True,ap6inap6/ap6inap6_n49.json
+ap6inap6_n49,prisms and antiprisms,ap6inap6,49,4.3015972826904,4.3015972826904,0,1,1,1,True,True,ap6inap6/ap6inap6_n49.json
 ap6inap6_n50,prisms and antiprisms,ap6inap6,50,4.3183602159975,4.3183602159975,1,2,1,1,True,True,ap6inap6/ap6inap6_n50.json
 ap6inap6_n52,prisms and antiprisms,ap6inap6,52,4.3660023872619,4.3660023872619,0,1,1,1,True,True,ap6inap6/ap6inap6_n52.json
-ap6inap6_n53,prisms and antiprisms,ap6inap6,53,4.3887925833154,4.3887925833154,7,9,1,1,True,True,ap6inap6/ap6inap6_n53.json
+ap6inap6_n53,prisms and antiprisms,ap6inap6,53,4.3887862278061,4.3887862278061,6,8,1,1,True,True,ap6inap6/ap6inap6_n53.json
 ap6inap6_n55,prisms and antiprisms,ap6inap6,55,4.4312559441286,4.4312559441286,1,2,1,1,True,True,ap6inap6/ap6inap6_n55.json
-ap6inap6_n56,prisms and antiprisms,ap6inap6,56,4.4339731346323,4.4339731346323,0,1,1,1,True,True,ap6inap6/ap6inap6_n56.json
+ap6inap6_n56,prisms and antiprisms,ap6inap6,56,4.4339666860568,4.4339666860568,0,1,1,1,True,True,ap6inap6/ap6inap6_n56.json
 ap6inap6_n59,prisms and antiprisms,ap6inap6,59,4.6307373848989,4.6307373848989,2,3,1,1,True,True,ap6inap6/ap6inap6_n59.json
 ap6inap6_n60,prisms and antiprisms,ap6inap6,60,4.6790133530813,4.6790133530813,1,2,1,1,True,True,ap6inap6/ap6inap6_n60.json
 ap6inap6_n68,prisms and antiprisms,ap6inap6,68,4.9310080240842,4.9310080240842,1,2,1,1,True,True,ap6inap6/ap6inap6_n68.json
@@ -198,19 +197,18 @@ ap6inap6_n81,prisms and antiprisms,ap6inap6,81,5.0000007012659,5.0000007012659,0
 ap6inap6_n82,prisms and antiprisms,ap6inap6,82,5.0000007012659,5.0000007012659,0,1,1,1,True,True,ap6inap6/ap6inap6_n82.json
 ap6inap6_n83,prisms and antiprisms,ap6inap6,83,5.0000007012659,5.0000007012659,0,1,1,1,True,True,ap6inap6/ap6inap6_n83.json
 ap6inap6_n84,prisms and antiprisms,ap6inap6,84,5.0000007012659,5.0000007012659,0,1,1,1,True,True,ap6inap6/ap6inap6_n84.json
-ap6inap6_n87,prisms and antiprisms,ap6inap6,87,5.0000082361568,5.0000082361568,23,38,1,1,True,True,ap6inap6/ap6inap6_n87.json
+ap6inap6_n87,prisms and antiprisms,ap6inap6,87,5.000000724638,5.000000724638,23,38,1,1,True,True,ap6inap6/ap6inap6_n87.json
 ap6inap6_n88,prisms and antiprisms,ap6inap6,88,5.0043218474371,5.0043218474371,8,17,1,1,True,True,ap6inap6/ap6inap6_n88.json
-ap6inap6_n89,prisms and antiprisms,ap6inap6,89,5.0054088438467,5.0054088438467,7,12,1,1,True,True,ap6inap6/ap6inap6_n89.json
+ap6inap6_n89,prisms and antiprisms,ap6inap6,89,5.0054013221839,5.0054013221839,7,12,1,1,True,True,ap6inap6/ap6inap6_n89.json
 ap6inap6_n92,prisms and antiprisms,ap6inap6,92,5.047614375185,5.047614375185,1,2,1,1,True,True,ap6inap6/ap6inap6_n92.json
 ap6inap6_n96,prisms and antiprisms,ap6inap6,96,5.2393971983324,5.2393971983324,0,2,1,1,True,True,ap6inap6/ap6inap6_n96.json
 ap6inap6_n97,prisms and antiprisms,ap6inap6,97,5.3150095821781,5.3150095821781,0,4,1,1,True,True,ap6inap6/ap6inap6_n97.json
 ap6inap6_n98,prisms and antiprisms,ap6inap6,98,5.3581103472183,5.3581103472183,2,3,1,1,True,True,ap6inap6/ap6inap6_n98.json
 ap6inap6_n99,prisms and antiprisms,ap6inap6,99,5.3803329047587,5.3803329047587,0,1,1,1,True,True,ap6inap6/ap6inap6_n99.json
 ap6incub_n07,prisms and antiprisms,ap6incub,7,3.254283509444,3.254283509444,2,4,1,1,True,True,ap6incub/ap6incub_n07.json
-ap6incub_n33,prisms and antiprisms,ap6incub,33,5.133606821571,5.133606821571,0,5,1,1,True,True,ap6incub/ap6incub_n33.json
-ap6incub_n34,prisms and antiprisms,ap6incub,34,5.133606821571,5.133606821571,0,7,1,1,True,True,ap6incub/ap6incub_n34.json
-ap6incub_n35,prisms and antiprisms,ap6incub,35,5.133606821571,5.133606821571,0,5,1,1,True,True,ap6incub/ap6incub_n35.json
-ap6incub_n36,prisms and antiprisms,ap6incub,36,5.133606821571,5.133606821571,0,1,1,1,True,True,ap6incub/ap6incub_n36.json
+ap6incub_n33,prisms and antiprisms,ap6incub,33,5.1335987880042,5.1335987880042,5,6,1,1,True,True,ap6incub/ap6incub_n33.json
+ap6incub_n34,prisms and antiprisms,ap6incub,34,5.1335987880042,5.1335987880042,6,9,1,1,True,True,ap6incub/ap6incub_n34.json
+ap6incub_n35,prisms and antiprisms,ap6incub,35,5.1335987880042,5.1335987880042,4,6,1,1,True,True,ap6incub/ap6incub_n35.json
 ap6incub_n39,prisms and antiprisms,ap6incub,39,5.3612203061665,5.3612203061665,0,3,1,1,True,True,ap6incub/ap6incub_n39.json
 ap6incub_n41,prisms and antiprisms,ap6incub,41,5.3922208755049,5.3922208755049,2,3,1,1,True,True,ap6incub/ap6incub_n41.json
 ap6incub_n52,prisms and antiprisms,ap6incub,52,5.6395906551026,5.6395906551026,5,6,1,1,True,True,ap6incub/ap6incub_n52.json
@@ -221,8 +219,8 @@ ap6incub_n58,prisms and antiprisms,ap6incub,58,5.9891985401728,5.9891985401728,0
 ap6incub_n59,prisms and antiprisms,ap6incub,59,5.9891985401728,5.9891985401728,0,6,1,1,True,True,ap6incub/ap6incub_n59.json
 ap6incub_n60,prisms and antiprisms,ap6incub,60,5.9891985401728,5.9891985401728,0,3,1,1,True,True,ap6incub/ap6incub_n60.json
 ap6incub_n61,prisms and antiprisms,ap6incub,61,5.9891985401728,5.9891985401728,0,3,1,1,True,True,ap6incub/ap6incub_n61.json
-ap6incub_n62,prisms and antiprisms,ap6incub,62,5.9985480131889,5.9985480131889,0,24,1,1,True,True,ap6incub/ap6incub_n62.json
-ap6incub_n63,prisms and antiprisms,ap6incub,63,5.998989426752,5.998989426752,0,22,1,1,True,True,ap6incub/ap6incub_n63.json
+ap6incub_n62,prisms and antiprisms,ap6incub,62,5.9985383553749,5.9985383553749,1,23,1,1,True,True,ap6incub/ap6incub_n62.json
+ap6incub_n63,prisms and antiprisms,ap6incub,63,5.9989797681046,5.9989797681046,6,22,1,1,True,True,ap6incub/ap6incub_n63.json
 ap6incub_n66,prisms and antiprisms,ap6incub,66,6.2276550155246,6.2276550155246,3,4,1,1,True,True,ap6incub/ap6incub_n66.json
 ap6incub_n69,prisms and antiprisms,ap6incub,69,6.3405021119219,6.3405021119219,0,1,1,1,True,True,ap6incub/ap6incub_n69.json
 ap6incub_n72,prisms and antiprisms,ap6incub,72,6.442559653578,6.442559653578,2,3,1,1,True,True,ap6incub/ap6incub_n72.json
@@ -231,16 +229,16 @@ ap6incub_n77,prisms and antiprisms,ap6incub,77,6.6013289705376,6.6013289705376,0
 ap6incub_n80,prisms and antiprisms,ap6incub,80,6.6743904010898,6.6743904010898,6,7,1,1,True,True,ap6incub/ap6incub_n80.json
 ap8inap8_n100,prisms and antiprisms,ap8inap8,100,5.2447715815244,5.2447715815244,0,3,1,1,True,True,ap8inap8/ap8inap8_n100.json
 ap8inap8_n17,prisms and antiprisms,ap8inap8,17,3.0242873841163,3.0242873841163,0,1,1,1,True,True,ap8inap8/ap8inap8_n17.json
-ap8inap8_n19,prisms and antiprisms,ap8inap8,19,3.0761248534547,3.0761248534547,4,4,1,1,True,True,ap8inap8/ap8inap8_n19.json
-ap8inap8_n22,prisms and antiprisms,ap8inap8,22,3.3337752270866,3.3337752270866,0,2,1,1,True,True,ap8inap8/ap8inap8_n22.json
-ap8inap8_n25,prisms and antiprisms,ap8inap8,25,3.6002753190335,3.6002753190335,2,5,1,1,True,True,ap8inap8/ap8inap8_n25.json
+ap8inap8_n19,prisms and antiprisms,ap8inap8,19,3.0761209613734,3.0761209613734,4,4,1,1,True,True,ap8inap8/ap8inap8_n19.json
+ap8inap8_n21,prisms and antiprisms,ap8inap8,21,3.0788821503802,3.0788821503802,5,6,1,1,True,True,ap8inap8/ap8inap8_n21.json
+ap8inap8_n22,prisms and antiprisms,ap8inap8,22,3.3337708506941,3.3337708506941,0,4,1,1,True,True,ap8inap8/ap8inap8_n22.json
+ap8inap8_n25,prisms and antiprisms,ap8inap8,25,3.6002704386798,3.6002704386798,2,6,1,1,True,True,ap8inap8/ap8inap8_n25.json
 ap8inap8_n30,prisms and antiprisms,ap8inap8,30,3.8755937899499,3.8755937899499,0,1,1,1,True,True,ap8inap8/ap8inap8_n30.json
 ap8inap8_n34,prisms and antiprisms,ap8inap8,34,4.0000005811965,4.0000005811965,0,2,1,1,True,True,ap8inap8/ap8inap8_n34.json
 ap8inap8_n35,prisms and antiprisms,ap8inap8,35,4.0000005827268,4.0000005827268,2,3,1,1,True,True,ap8inap8/ap8inap8_n35.json
 ap8inap8_n36,prisms and antiprisms,ap8inap8,36,4.0000005827269,4.0000005827269,2,3,1,1,True,True,ap8inap8/ap8inap8_n36.json
-ap8inap8_n38,prisms and antiprisms,ap8inap8,38,4.0000062339793,4.0000062339793,2,5,1,1,True,True,ap8inap8/ap8inap8_n38.json
-ap8inap8_n39,prisms and antiprisms,ap8inap8,39,4.0000062339793,4.0000062339793,2,5,1,1,True,True,ap8inap8/ap8inap8_n39.json
-ap8inap8_n40,prisms and antiprisms,ap8inap8,40,4.0000062342776,4.0000062342776,2,3,1,1,True,True,ap8inap8/ap8inap8_n40.json
+ap8inap8_n38,prisms and antiprisms,ap8inap8,38,4.0000005986315,4.0000005986315,1,4,1,1,True,True,ap8inap8/ap8inap8_n38.json
+ap8inap8_n39,prisms and antiprisms,ap8inap8,39,4.0000005986315,4.0000005986315,1,4,1,1,True,True,ap8inap8/ap8inap8_n39.json
 ap8inap8_n42,prisms and antiprisms,ap8inap8,42,4.0109728505127,4.0109728505127,3,5,1,1,True,True,ap8inap8/ap8inap8_n42.json
 ap8inap8_n43,prisms and antiprisms,ap8inap8,43,4.0109728505127,4.0109728505127,3,5,1,1,True,True,ap8inap8/ap8inap8_n43.json
 ap8inap8_n44,prisms and antiprisms,ap8inap8,44,4.0109728505127,4.0109728505127,3,5,1,1,True,True,ap8inap8/ap8inap8_n44.json
@@ -258,7 +256,7 @@ ap8inap8_n90,prisms and antiprisms,ap8inap8,90,5.0144836534977,5.0144836534977,2
 ap8inap8_n91,prisms and antiprisms,ap8inap8,91,5.0317872526817,5.0317872526817,0,1,1,1,True,True,ap8inap8/ap8inap8_n91.json
 ap8inap8_n92,prisms and antiprisms,ap8inap8,92,5.0317872690675,5.0317872690675,0,1,1,1,True,True,ap8inap8/ap8inap8_n92.json
 ap8inap8_n93,prisms and antiprisms,ap8inap8,93,5.0318434431818,5.0318434431818,0,1,1,1,True,True,ap8inap8/ap8inap8_n93.json
-ap8inap8_n94,prisms and antiprisms,ap8inap8,94,5.0575301073419,5.0575301073419,0,7,1,1,True,True,ap8inap8/ap8inap8_n94.json
+ap8inap8_n94,prisms and antiprisms,ap8inap8,94,5.0575224850853,5.0575224850853,0,7,1,1,True,True,ap8inap8/ap8inap8_n94.json
 ap8inap8_n95,prisms and antiprisms,ap8inap8,95,5.0919715667846,5.0919715667846,0,3,1,1,True,True,ap8inap8/ap8inap8_n95.json
 ap8inap8_n96,prisms and antiprisms,ap8inap8,96,5.0970551219163,5.0970551219163,0,2,1,1,True,True,ap8inap8/ap8inap8_n96.json
 ap8inap8_n97,prisms and antiprisms,ap8inap8,97,5.1459080577776,5.1459080577776,0,2,1,1,True,True,ap8inap8/ap8inap8_n97.json
@@ -273,14 +271,12 @@ ap8incub_n25,prisms and antiprisms,ap8incub,25,5.6427722587531,5.6427722587531,0
 ap8incub_n28,prisms and antiprisms,ap8incub,28,5.8988704674721,5.8988704674721,0,2,1,1,True,True,ap8incub/ap8incub_n28.json
 ap8incub_n29,prisms and antiprisms,ap8incub,29,5.9268226548883,5.9268226548883,0,1,1,1,True,True,ap8incub/ap8incub_n29.json
 ap8incub_n33,prisms and antiprisms,ap8incub,33,6.0040985252842,6.0040985252842,0,1,1,1,True,True,ap8incub/ap8incub_n33.json
-ap8incub_n34,prisms and antiprisms,ap8incub,34,6.1646721803572,6.1646721803572,14,32,1,1,True,True,ap8incub/ap8incub_n34.json
-ap8incub_n35,prisms and antiprisms,ap8incub,35,6.1646721803572,6.1646721803572,21,33,2,2,True,True,ap8incub/ap8incub_n35.json
 ap8incub_n37,prisms and antiprisms,ap8incub,37,6.4032416195048,6.4032416195048,0,2,1,1,True,True,ap8incub/ap8incub_n37.json
 ap8incub_n39,prisms and antiprisms,ap8incub,39,6.578036847043,6.578036847043,0,2,1,1,True,True,ap8incub/ap8incub_n39.json
 ap8incub_n44,prisms and antiprisms,ap8incub,44,6.7329548852087,6.7329548852087,0,1,1,1,True,True,ap8incub/ap8incub_n44.json
 ap8incub_n45,prisms and antiprisms,ap8incub,45,6.7567037562487,6.7567037562487,0,1,1,1,True,True,ap8incub/ap8incub_n45.json
 ap8incub_n46,prisms and antiprisms,ap8incub,46,6.8241858221593,6.8241858221593,0,1,1,1,True,True,ap8incub/ap8incub_n46.json
-ap8incub_n48,prisms and antiprisms,ap8incub,48,6.8823768066542,6.8823768066542,8,20,1,1,True,True,ap8incub/ap8incub_n48.json
+ap8incub_n48,prisms and antiprisms,ap8incub,48,6.8823654939038,6.8823654939038,20,23,1,1,True,True,ap8incub/ap8incub_n48.json
 ap8incub_n52,prisms and antiprisms,ap8incub,52,7.2360925367878,7.2360925367878,0,1,1,1,True,True,ap8incub/ap8incub_n52.json
 ap8incub_n56,prisms and antiprisms,ap8incub,56,7.383036430471,7.383036430471,0,1,1,1,True,True,ap8incub/ap8incub_n56.json
 ap8incub_n67,prisms and antiprisms,ap8incub,67,7.5265531820063,7.5265531820063,0,2,1,1,True,True,ap8incub/ap8incub_n67.json
@@ -293,8 +289,8 @@ ap8incub_n76,prisms and antiprisms,ap8incub,76,7.7426611287684,7.7426611287684,0
 ap8incub_n77,prisms and antiprisms,ap8incub,77,7.7426611287696,7.7426611287696,0,6,1,1,True,True,ap8incub/ap8incub_n77.json
 ap8incub_n78,prisms and antiprisms,ap8incub,78,7.7426611287696,7.7426611287696,0,5,1,1,True,True,ap8incub/ap8incub_n78.json
 ap8incub_n79,prisms and antiprisms,ap8incub,79,7.7426611287696,7.7426611287696,0,6,1,1,True,True,ap8incub/ap8incub_n79.json
-ap8incub_n80,prisms and antiprisms,ap8incub,80,7.7426740976216,7.7426740976216,18,37,1,1,True,True,ap8incub/ap8incub_n80.json
-ap8incub_n81,prisms and antiprisms,ap8incub,81,7.7426740976216,7.7426740976216,18,38,1,1,True,True,ap8incub/ap8incub_n81.json
+ap8incub_n80,prisms and antiprisms,ap8incub,80,7.7426611687668,7.7426611687668,27,39,1,1,True,True,ap8incub/ap8incub_n80.json
+ap8incub_n81,prisms and antiprisms,ap8incub,81,7.7426611687668,7.7426611687668,27,40,1,1,True,True,ap8incub/ap8incub_n81.json
 ap8incub_n82,prisms and antiprisms,ap8incub,82,8.1251194226088,8.1251194226088,0,1,1,1,True,True,ap8incub/ap8incub_n82.json
 ap8incub_n83,prisms and antiprisms,ap8incub,83,8.1363247911032,8.1363247911032,0,6,1,1,True,True,ap8incub/ap8incub_n83.json
 ap8incub_n84,prisms and antiprisms,ap8incub,84,8.1884775910769,8.1884775910769,0,1,1,1,True,True,ap8incub/ap8incub_n84.json
@@ -580,7 +576,7 @@ cboincbo_n28,Archimedean,cboincbo,28,3.7346407791022,3.7346407791022,0,1,1,1,Tru
 cboincbo_n32,Archimedean,cboincbo,32,3.8865853400336,3.8865853400336,2,3,1,1,True,True,cboincbo/cboincbo_n32.json
 cboincbo_n43,Archimedean,cboincbo,43,4.1034487276283,4.1034487276283,14,17,1,1,True,True,cboincbo/cboincbo_n43.json
 cboincbo_n44,Archimedean,cboincbo,44,4.154700903434,4.154700903434,0,1,1,1,True,True,cboincbo/cboincbo_n44.json
-cboincbo_n46,Archimedean,cboincbo,46,4.2400066214214,4.2400066214214,7,9,1,1,True,True,cboincbo/cboincbo_n46.json
+cboincbo_n46,Archimedean,cboincbo,46,4.2400003819791,4.2400003819791,7,9,1,1,True,True,cboincbo/cboincbo_n46.json
 cboincbo_n47,Archimedean,cboincbo,47,4.2500004664214,4.2500004664214,21,22,1,1,True,True,cboincbo/cboincbo_n47.json
 cboincbo_n50,Archimedean,cboincbo,50,4.3333337109251,4.3333337109251,0,1,1,1,True,True,cboincbo/cboincbo_n50.json
 cboincbo_n51,Archimedean,cboincbo,51,4.3542014653094,4.3542014653094,3,8,1,1,True,True,cboincbo/cboincbo_n51.json
@@ -606,11 +602,6 @@ cubincub_n37,Platonic,cubincub,37,3.9221875605409,3.9221875605409,9,14,1,1,True,
 cubincub_n38,Platonic,cubincub,38,3.9807736594572,3.9807736594572,5,10,1,1,True,True,cubincub/cubincub_n38.json
 cubincub_n43,Platonic,cubincub,43,4.0000005000001,4.0000005000001,34,35,1,1,True,True,cubincub/cubincub_n43.json
 cubincub_n65,Platonic,cubincub,65,4.6346766193663,4.6346766193663,5,32,1,1,True,True,cubincub/cubincub_n65.json
-cubincub_n69,Platonic,cubincub,69,4.7071080933179,4.7071080933179,49,51,1,1,True,True,cubincub/cubincub_n69.json
-cubincub_n70,Platonic,cubincub,70,4.707108093318,4.707108093318,50,52,1,1,True,True,cubincub/cubincub_n70.json
-cubincub_n71,Platonic,cubincub,71,4.707108093318,4.707108093318,50,52,1,1,True,True,cubincub/cubincub_n71.json
-cubincub_n72,Platonic,cubincub,72,4.7071080933202,4.7071080933202,51,53,1,1,True,True,cubincub/cubincub_n72.json
-cubincub_n73,Platonic,cubincub,73,4.7071080933202,4.7071080933202,52,54,1,1,True,True,cubincub/cubincub_n73.json
 cubincub_n77,Platonic,cubincub,77,4.8502184000906,4.8502184000906,17,25,1,1,True,True,cubincub/cubincub_n77.json
 cubincub_n78,Platonic,cubincub,78,4.8587507944788,4.8587507944788,12,23,1,1,True,True,cubincub/cubincub_n78.json
 cubincub_n79,Platonic,cubincub,79,4.8856194488499,4.8856194488499,28,40,1,1,True,True,cubincub/cubincub_n79.json
@@ -794,7 +785,7 @@ dhcindhc_n05,Catalan,dhcindhc,5,2.3389330668193,2.3389330668193,0,3,1,1,True,Tru
 dhcindhc_n13,Catalan,dhcindhc,13,2.9030920684551,2.9030920684551,0,1,1,1,True,True,dhcindhc/dhcindhc_n13.json
 dhcindhc_n14,Catalan,dhcindhc,14,3.0744656539108,3.0744656539108,1,2,1,1,True,True,dhcindhc/dhcindhc_n14.json
 dhcindhc_n15,Catalan,dhcindhc,15,3.1249577443512,3.1249577443512,0,1,1,1,True,True,dhcindhc/dhcindhc_n15.json
-dhcindhc_n16,Catalan,dhcindhc,16,3.1918989401644,3.1918989401644,8,9,1,1,True,True,dhcindhc/dhcindhc_n16.json
+dhcindhc_n16,Catalan,dhcindhc,16,3.191894609525,3.191894609525,8,9,1,1,True,True,dhcindhc/dhcindhc_n16.json
 dhcindhc_n18,Catalan,dhcindhc,18,3.2919957746078,3.2919957746078,3,4,1,1,True,True,dhcindhc/dhcindhc_n18.json
 dhcindhc_n19,Catalan,dhcindhc,19,3.3728306336523,3.3728306336523,0,1,1,1,True,True,dhcindhc/dhcindhc_n19.json
 dhcindhc_n20,Catalan,dhcindhc,20,3.4542423184831,3.4542423184831,0,1,1,1,True,True,dhcindhc/dhcindhc_n20.json
@@ -802,9 +793,8 @@ dhcindhc_n21,Catalan,dhcindhc,21,3.4788694397192,3.4788694397192,0,1,1,1,True,Tr
 dhcindhc_n25,Catalan,dhcindhc,25,3.6884086374754,3.6884086374754,0,1,1,1,True,True,dhcindhc/dhcindhc_n25.json
 dhcindhc_n36,Catalan,dhcindhc,36,4.0968699165523,4.0968699165523,2,3,1,1,True,True,dhcindhc/dhcindhc_n36.json
 dhcindhc_n37,Catalan,dhcindhc,37,4.1119848335965,4.1119848335965,3,4,1,1,True,True,dhcindhc/dhcindhc_n37.json
-dhcindhc_n38,Catalan,dhcindhc,38,4.1192213053141,4.1192213053141,6,8,1,1,True,True,dhcindhc/dhcindhc_n38.json
+dhcindhc_n38,Catalan,dhcindhc,38,4.1192151425292,4.1192151425292,6,8,1,1,True,True,dhcindhc/dhcindhc_n38.json
 dhcindhc_n39,Catalan,dhcindhc,39,4.1976284236021,4.1976284236021,3,4,1,1,True,True,dhcindhc/dhcindhc_n39.json
-dhcindhc_n40,Catalan,dhcindhc,40,4.2383525103088,4.2383525103088,5,5,1,1,True,True,dhcindhc/dhcindhc_n40.json
 dhcindhc_n48,Catalan,dhcindhc,48,4.4426995009342,4.4426995009342,7,8,1,1,True,True,dhcindhc/dhcindhc_n48.json
 dhcindhc_n50,Catalan,dhcindhc,50,4.4566010908757,4.4566010908757,0,1,1,1,True,True,dhcindhc/dhcindhc_n50.json
 dhcindhc_n51,Catalan,dhcindhc,51,4.5154793444569,4.5154793444569,0,1,1,1,True,True,dhcindhc/dhcindhc_n51.json
@@ -1371,13 +1361,13 @@ octincub_n67,Platonic,octincub,67,3.7692777827201,3.7692777827201,1,2,1,1,True,T
 octincub_n69,Platonic,octincub,69,3.7711207973141,3.7711207973141,1,2,1,1,True,True,octincub/octincub_n69.json
 octincub_n75,Platonic,octincub,75,3.8728922272031,3.8728922272031,0,2,1,1,True,True,octincub/octincub_n75.json
 octincub_n76,Platonic,octincub,76,3.8728922477414,3.8728922477414,0,1,1,1,True,True,octincub/octincub_n76.json
-octincub_n85,Platonic,octincub,85,4.0824840844346,4.0824840844346,0,3,1,1,True,True,octincub/octincub_n85.json
-octincub_n86,Platonic,octincub,86,4.0824840844346,4.0824840844346,0,2,1,1,True,True,octincub/octincub_n86.json
-octincub_n87,Platonic,octincub,87,4.0824840844346,4.0824840844346,0,1,1,1,True,True,octincub/octincub_n87.json
-octincub_n88,Platonic,octincub,88,4.0824840844346,4.0824840844346,0,2,1,1,True,True,octincub/octincub_n88.json
-octincub_n89,Platonic,octincub,89,4.0824840844346,4.0824840844346,0,2,1,1,True,True,octincub/octincub_n89.json
-octincub_n90,Platonic,octincub,90,4.0824840844346,4.0824840844346,0,1,1,1,True,True,octincub/octincub_n90.json
-octincub_n91,Platonic,octincub,91,4.0824840844346,4.0824840844346,0,1,1,1,True,True,octincub/octincub_n91.json
+octincub_n85,Platonic,octincub,85,4.0824835246387,4.0824835246387,0,1,1,1,True,True,octincub/octincub_n85.json
+octincub_n86,Platonic,octincub,86,4.0824835246387,4.0824835246387,0,1,1,1,True,True,octincub/octincub_n86.json
+octincub_n87,Platonic,octincub,87,4.0824835246387,4.0824835246387,0,1,1,1,True,True,octincub/octincub_n87.json
+octincub_n88,Platonic,octincub,88,4.0824835246387,4.0824835246387,0,2,1,1,True,True,octincub/octincub_n88.json
+octincub_n89,Platonic,octincub,89,4.0824835246387,4.0824835246387,0,2,1,1,True,True,octincub/octincub_n89.json
+octincub_n90,Platonic,octincub,90,4.0824835246387,4.0824835246387,0,1,1,1,True,True,octincub/octincub_n90.json
+octincub_n91,Platonic,octincub,91,4.0824835246387,4.0824835246387,0,1,1,1,True,True,octincub/octincub_n91.json
 octincub_n92,Platonic,octincub,92,4.1009420799855,4.1009420799855,0,1,1,1,True,True,octincub/octincub_n92.json
 octincub_n96,Platonic,octincub,96,4.1140150281657,4.1140150281657,0,2,1,1,True,True,octincub/octincub_n96.json
 octincub_n97,Platonic,octincub,97,4.1150545502504,4.1150545502504,0,3,1,1,True,True,octincub/octincub_n97.json
@@ -1523,8 +1513,8 @@ pitinpit_n71,Catalan,pitinpit,71,5.0494620757065,5.0494620757065,1,2,1,1,True,Tr
 pkdinpkd_n13,Catalan,pkdinpkd,13,2.9572032292265,2.9572032292265,3,5,1,1,True,True,pkdinpkd/pkdinpkd_n13.json
 pkdinpkd_n14,Catalan,pkdinpkd,14,3.0515222679059,3.0515222679059,0,1,1,1,True,True,pkdinpkd/pkdinpkd_n14.json
 pkdinpkd_n15,Catalan,pkdinpkd,15,3.101354635091,3.101354635091,0,1,1,1,True,True,pkdinpkd/pkdinpkd_n15.json
-pkdinpkd_n16,Catalan,pkdinpkd,16,3.1582201158773,3.1582201158773,6,7,1,1,True,True,pkdinpkd/pkdinpkd_n16.json
-pkdinpkd_n17,Catalan,pkdinpkd,17,3.2280032194138,3.2280032194138,3,4,1,1,True,True,pkdinpkd/pkdinpkd_n17.json
+pkdinpkd_n16,Catalan,pkdinpkd,16,3.1582158460303,3.1582158460303,6,7,1,1,True,True,pkdinpkd/pkdinpkd_n16.json
+pkdinpkd_n17,Catalan,pkdinpkd,17,3.2279988115044,3.2279988115044,3,4,1,1,True,True,pkdinpkd/pkdinpkd_n17.json
 pkdinpkd_n18,Catalan,pkdinpkd,18,3.2790247947831,3.2790247947831,0,1,1,1,True,True,pkdinpkd/pkdinpkd_n18.json
 pkdinpkd_n19,Catalan,pkdinpkd,19,3.3618844684594,3.3618844684594,0,1,1,1,True,True,pkdinpkd/pkdinpkd_n19.json
 pkdinpkd_n20,Catalan,pkdinpkd,20,3.4308255761631,3.4308255761631,0,1,1,1,True,True,pkdinpkd/pkdinpkd_n20.json
@@ -2482,13 +2472,13 @@ pr8l3incub_n81,prisms and antiprisms,pr8l3incub,81,12.0000006033259,12.000000603
 pr8l3incub_n82,prisms and antiprisms,pr8l3incub,82,12.0000006033259,12.0000006033259,0,8,1,1,True,True,pr8l3incub/pr8l3incub_n82.json
 pr8l3incub_n83,prisms and antiprisms,pr8l3incub,83,12.0000006033259,12.0000006033259,0,8,1,1,True,True,pr8l3incub/pr8l3incub_n83.json
 pr8l3incub_n84,prisms and antiprisms,pr8l3incub,84,12.0000006078411,12.0000006078411,0,8,1,1,True,True,pr8l3incub/pr8l3incub_n84.json
-rcoinrco_n100,Archimedean,rcoinrco,100,5.5162853228639,5.5162853228639,5,9,1,1,True,True,rcoinrco/rcoinrco_n100.json
+rcoinrco_n100,Archimedean,rcoinrco,100,5.5162764731864,5.5162764731864,5,9,1,1,True,True,rcoinrco/rcoinrco_n100.json
 rcoinrco_n14,Archimedean,rcoinrco,14,3.0045268150516,3.0045268150516,1,2,1,1,True,True,rcoinrco/rcoinrco_n14.json
-rcoinrco_n15,Archimedean,rcoinrco,15,3.0236934069142,3.0236934069142,0,3,1,1,True,True,rcoinrco/rcoinrco_n15.json
-rcoinrco_n16,Archimedean,rcoinrco,16,3.1213246754073,3.1213246754073,16,16,6,2,True,True,rcoinrco/rcoinrco_n16.json
-rcoinrco_n17,Archimedean,rcoinrco,17,3.1213246754073,3.1213246754073,17,17,2,4,True,True,rcoinrco/rcoinrco_n17.json
-rcoinrco_n18,Archimedean,rcoinrco,18,3.2485327240685,3.2485327240685,1,2,1,1,True,True,rcoinrco/rcoinrco_n18.json
-rcoinrco_n19,Archimedean,rcoinrco,19,3.2630527119517,3.2630527119517,1,1,1,1,True,True,rcoinrco/rcoinrco_n19.json
+rcoinrco_n15,Archimedean,rcoinrco,15,3.0236894414797,3.0236894414797,0,3,1,1,True,True,rcoinrco/rcoinrco_n15.json
+rcoinrco_n16,Archimedean,rcoinrco,16,3.1213205186638,3.1213205186638,16,16,6,2,True,True,rcoinrco/rcoinrco_n16.json
+rcoinrco_n17,Archimedean,rcoinrco,17,3.1213205186638,3.1213205186638,17,17,2,4,True,True,rcoinrco/rcoinrco_n17.json
+rcoinrco_n18,Archimedean,rcoinrco,18,3.2485283180606,3.2485283180606,1,2,1,1,True,True,rcoinrco/rcoinrco_n18.json
+rcoinrco_n19,Archimedean,rcoinrco,19,3.2630482774915,3.2630482774915,1,1,1,1,True,True,rcoinrco/rcoinrco_n19.json
 rcoinrco_n20,Archimedean,rcoinrco,20,3.3627665353086,3.3627665353086,0,1,1,1,True,True,rcoinrco/rcoinrco_n20.json
 rcoinrco_n21,Archimedean,rcoinrco,21,3.387225361203,3.387225361203,0,2,1,1,True,True,rcoinrco/rcoinrco_n21.json
 rcoinrco_n25,Archimedean,rcoinrco,25,3.5589057732265,3.5589057732265,0,1,1,1,True,True,rcoinrco/rcoinrco_n25.json
@@ -2507,15 +2497,15 @@ rcoinrco_n66,Archimedean,rcoinrco,66,4.9015008113185,4.9015008113185,0,1,1,1,Tru
 rcoinrco_n70,Archimedean,rcoinrco,70,4.9938186538219,4.9938186538219,0,1,1,1,True,True,rcoinrco/rcoinrco_n70.json
 rcoinrco_n71,Archimedean,rcoinrco,71,5.0000002485316,5.0000002485316,27,29,1,1,True,True,rcoinrco/rcoinrco_n71.json
 rcoinrco_n76,Archimedean,rcoinrco,76,5.0507019162799,5.0507019162799,1,2,1,1,True,True,rcoinrco/rcoinrco_n76.json
-rcoinrco_n79,Archimedean,rcoinrco,79,5.1249000260289,5.1249000260289,17,18,1,1,True,True,rcoinrco/rcoinrco_n79.json
-rcoinrco_n80,Archimedean,rcoinrco,80,5.1249000260289,5.1249000260289,17,18,1,1,True,True,rcoinrco/rcoinrco_n80.json
+rcoinrco_n79,Archimedean,rcoinrco,79,5.1248919432722,5.1248919432722,17,18,1,1,True,True,rcoinrco/rcoinrco_n79.json
+rcoinrco_n80,Archimedean,rcoinrco,80,5.1248919432722,5.1248919432722,17,18,1,1,True,True,rcoinrco/rcoinrco_n80.json
 rcoinrco_n82,Archimedean,rcoinrco,82,5.18432755718,5.18432755718,1,2,1,1,True,True,rcoinrco/rcoinrco_n82.json
 rcoinrco_n83,Archimedean,rcoinrco,83,5.2147849498504,5.2147849498504,1,2,1,1,True,True,rcoinrco/rcoinrco_n83.json
 rcoinrco_n84,Archimedean,rcoinrco,84,5.2282005698422,5.2282005698422,0,1,1,1,True,True,rcoinrco/rcoinrco_n84.json
 rcoinrco_n85,Archimedean,rcoinrco,85,5.2420943114085,5.2420943114085,0,1,1,1,True,True,rcoinrco/rcoinrco_n85.json
 rcoinrco_n93,Archimedean,rcoinrco,93,5.3161495110407,5.3161495110407,0,12,1,1,True,True,rcoinrco/rcoinrco_n93.json
 rcoinrco_n94,Archimedean,rcoinrco,94,5.366847455773,5.366847455773,1,3,1,1,True,True,rcoinrco/rcoinrco_n94.json
-rcoinrco_n95,Archimedean,rcoinrco,95,5.4100658653431,5.4100658653431,2,4,1,1,True,True,rcoinrco/rcoinrco_n95.json
+rcoinrco_n95,Archimedean,rcoinrco,95,5.4100572238027,5.4100572238027,2,4,1,1,True,True,rcoinrco/rcoinrco_n95.json
 rcoinrco_n96,Archimedean,rcoinrco,96,5.4776215660741,5.4776215660741,2,3,1,1,True,True,rcoinrco/rcoinrco_n96.json
 rcoinrco_n99,Archimedean,rcoinrco,99,5.5000002692441,5.5000002692441,2,11,1,1,True,True,rcoinrco/rcoinrco_n99.json
 rdoinrdo_n100,Catalan,rdoinrdo,100,5.5000004333351,5.5000004333351,19,24,1,1,True,True,rdoinrdo/rdoinrdo_n100.json
@@ -2550,7 +2540,7 @@ rdoinrdo_n94,Catalan,rdoinrdo,94,5.2857147047643,5.2857147047643,13,21,1,1,True,
 rdoinrdo_n95,Catalan,rdoinrdo,95,5.3333337555574,5.3333337555574,14,17,1,1,True,True,rdoinrdo/rdoinrdo_n95.json
 rdoinrdo_n96,Catalan,rdoinrdo,96,5.3333337555574,5.3333337555574,20,25,1,1,True,True,rdoinrdo/rdoinrdo_n96.json
 rdoinrdo_n97,Catalan,rdoinrdo,97,5.4000005733334,5.4000005733334,35,39,1,1,True,True,rdoinrdo/rdoinrdo_n97.json
-ridinrid_n03,Archimedean,ridinrid,3,2.1135680602717,2.1135680602717,1,2,1,1,True,True,ridinrid/ridinrid_n03.json
+ridinrid_n03,Archimedean,ridinrid,3,2.1135658581164,2.1135658581164,1,2,1,1,True,True,ridinrid/ridinrid_n03.json
 ridinrid_n14,Archimedean,ridinrid,14,3.0338807671397,3.0338807671397,0,1,1,1,True,True,ridinrid/ridinrid_n14.json
 ridinrid_n15,Archimedean,ridinrid,15,3.0975102997136,3.0975102997136,0,1,1,1,True,True,ridinrid/ridinrid_n15.json
 ridinrid_n16,Archimedean,ridinrid,16,3.1456491188617,3.1456491188617,0,1,1,1,True,True,ridinrid/ridinrid_n16.json
@@ -2562,7 +2552,7 @@ ridinrid_n21,Archimedean,ridinrid,21,3.4570828895406,3.4570828895406,0,1,1,1,Tru
 ridinrid_n22,Archimedean,ridinrid,22,3.5335797167911,3.5335797167911,0,1,1,1,True,True,ridinrid/ridinrid_n22.json
 ridinrid_n34,Archimedean,ridinrid,34,4.0100227356596,4.0100227356596,3,7,1,1,True,True,ridinrid/ridinrid_n34.json
 ridinrid_n35,Archimedean,ridinrid,35,4.0223516628764,4.0223516628764,2,4,1,1,True,True,ridinrid/ridinrid_n35.json
-ridinrid_n38,Archimedean,ridinrid,38,4.0435045340637,4.0435045340637,0,4,1,1,True,True,ridinrid/ridinrid_n38.json
+ridinrid_n38,Archimedean,ridinrid,38,4.0434985153292,4.0434985153292,0,4,1,1,True,True,ridinrid/ridinrid_n38.json
 ridinrid_n39,Archimedean,ridinrid,39,4.1624018467559,4.1624018467559,1,2,1,1,True,True,ridinrid/ridinrid_n39.json
 ridinrid_n41,Archimedean,ridinrid,41,4.2668363227939,4.2668363227939,1,2,1,1,True,True,ridinrid/ridinrid_n41.json
 ridinrid_n43,Archimedean,ridinrid,43,4.3283117928407,4.3283117928407,4,5,1,1,True,True,ridinrid/ridinrid_n43.json
@@ -2599,22 +2589,22 @@ ridinrid_n97,Archimedean,ridinrid,97,5.5431263176675,5.5431263176675,0,1,1,1,Tru
 ridinrid_n98,Archimedean,ridinrid,98,5.5477022452674,5.5477022452674,0,1,1,1,True,True,ridinrid/ridinrid_n98.json
 rtcinrtc_n12,Catalan,rtcinrtc,12,2.7127097997396,2.7127097997396,3,4,1,1,True,True,rtcinrtc/rtcinrtc_n12.json
 rtcinrtc_n15,Catalan,rtcinrtc,15,3.0862863494867,3.0862863494867,0,1,1,1,True,True,rtcinrtc/rtcinrtc_n15.json
-rtcinrtc_n16,Catalan,rtcinrtc,16,3.1114604723007,3.1114604723007,10,11,1,1,True,True,rtcinrtc/rtcinrtc_n16.json
+rtcinrtc_n16,Catalan,rtcinrtc,16,3.1114563240726,3.1114563240726,10,11,1,1,True,True,rtcinrtc/rtcinrtc_n16.json
 rtcinrtc_n17,Catalan,rtcinrtc,17,3.2260901102057,3.2260901102057,1,2,1,1,True,True,rtcinrtc/rtcinrtc_n17.json
 rtcinrtc_n18,Catalan,rtcinrtc,18,3.2778087028701,3.2778087028701,0,1,1,1,True,True,rtcinrtc/rtcinrtc_n18.json
 rtcinrtc_n19,Catalan,rtcinrtc,19,3.3442963954893,3.3442963954893,2,3,1,1,True,True,rtcinrtc/rtcinrtc_n19.json
 rtcinrtc_n20,Catalan,rtcinrtc,20,3.4065529907878,3.4065529907878,0,1,1,1,True,True,rtcinrtc/rtcinrtc_n20.json
 rtcinrtc_n21,Catalan,rtcinrtc,21,3.4657894316602,3.4657894316602,0,1,1,1,True,True,rtcinrtc/rtcinrtc_n21.json
-rtcinrtc_n22,Catalan,rtcinrtc,22,3.5088611070687,3.5088611070687,5,6,1,1,True,True,rtcinrtc/rtcinrtc_n22.json
+rtcinrtc_n22,Catalan,rtcinrtc,22,3.5088561780949,3.5088561780949,5,6,1,1,True,True,rtcinrtc/rtcinrtc_n22.json
 rtcinrtc_n38,Catalan,rtcinrtc,38,4.0273549536321,4.0273549536321,2,4,1,1,True,True,rtcinrtc/rtcinrtc_n38.json
 rtcinrtc_n39,Catalan,rtcinrtc,39,4.1585931067154,4.1585931067154,1,4,1,1,True,True,rtcinrtc/rtcinrtc_n39.json
-rtcinrtc_n41,Catalan,rtcinrtc,41,4.2360745195867,4.2360745195867,33,34,1,1,True,True,rtcinrtc/rtcinrtc_n41.json
-rtcinrtc_n43,Catalan,rtcinrtc,43,4.2939257293224,4.2939257293224,8,9,1,1,True,True,rtcinrtc/rtcinrtc_n43.json
-rtcinrtc_n44,Catalan,rtcinrtc,44,4.3276050542142,4.3276050542142,12,14,1,1,True,True,rtcinrtc/rtcinrtc_n44.json
+rtcinrtc_n41,Catalan,rtcinrtc,41,4.2360681619131,4.2360681619131,33,33,1,1,True,True,rtcinrtc/rtcinrtc_n41.json
+rtcinrtc_n43,Catalan,rtcinrtc,43,4.2939192579945,4.2939192579945,8,9,1,1,True,True,rtcinrtc/rtcinrtc_n43.json
+rtcinrtc_n44,Catalan,rtcinrtc,44,4.3275985167185,4.3275985167185,12,14,1,1,True,True,rtcinrtc/rtcinrtc_n44.json
 rtcinrtc_n46,Catalan,rtcinrtc,46,4.3911233618596,4.3911233618596,6,7,1,1,True,True,rtcinrtc/rtcinrtc_n46.json
 rtcinrtc_n47,Catalan,rtcinrtc,47,4.4063105215865,4.4063105215865,5,6,1,1,True,True,rtcinrtc/rtcinrtc_n47.json
-rtcinrtc_n48,Catalan,rtcinrtc,48,4.430406410304,4.430406410304,3,4,1,1,True,True,rtcinrtc/rtcinrtc_n48.json
-rtcinrtc_n49,Catalan,rtcinrtc,49,4.4514284934384,4.4514284934384,5,6,1,1,True,True,rtcinrtc/rtcinrtc_n49.json
+rtcinrtc_n48,Catalan,rtcinrtc,48,4.4303996708401,4.4303996708401,3,4,1,1,True,True,rtcinrtc/rtcinrtc_n48.json
+rtcinrtc_n49,Catalan,rtcinrtc,49,4.4514217126765,4.4514217126765,5,6,1,1,True,True,rtcinrtc/rtcinrtc_n49.json
 rtcinrtc_n50,Catalan,rtcinrtc,50,4.5179981844486,4.5179981844486,6,7,1,1,True,True,rtcinrtc/rtcinrtc_n50.json
 rtcinrtc_n51,Catalan,rtcinrtc,51,4.5203891931282,4.5203891931282,2,3,1,1,True,True,rtcinrtc/rtcinrtc_n51.json
 rtcinrtc_n53,Catalan,rtcinrtc,53,4.5430281628186,4.5430281628186,3,4,1,1,True,True,rtcinrtc/rtcinrtc_n53.json
@@ -2805,7 +2795,6 @@ tetintet_n72,Platonic,tetintet,72,5.0776759303467,5.0776759303467,7,8,1,1,True,T
 tetintet_n73,Platonic,tetintet,73,5.1095807521373,5.1095807521373,8,9,1,1,True,True,tetintet/tetintet_n73.json
 tetintet_n86,Platonic,tetintet,86,5.40581710691,5.40581710691,13,14,1,1,True,True,tetintet/tetintet_n86.json
 tetintet_n94,Platonic,tetintet,94,5.6037777381962,5.6037777381962,7,8,1,1,True,True,tetintet/tetintet_n94.json
-ticintic_n05,Archimedean,ticintic,5,2.3416439906077,2.3416439906077,0,1,1,1,True,True,ticintic/ticintic_n05.json
 ticintic_n06,Archimedean,ticintic,6,2.3416624016727,2.3416624016727,2,4,1,1,True,True,ticintic/ticintic_n06.json
 ticintic_n14,Archimedean,ticintic,14,3.0624827975193,3.0624827975193,0,1,1,1,True,True,ticintic/ticintic_n14.json
 ticintic_n15,Archimedean,ticintic,15,3.1067385113724,3.1067385113724,0,1,1,1,True,True,ticintic/ticintic_n15.json
@@ -2864,10 +2853,10 @@ tidintid_n85,Archimedean,tidintid,85,5.2926634354632,5.2926634354632,0,1,1,1,Tru
 tidintid_n92,Archimedean,tidintid,92,5.4114306363725,5.4114306363725,0,1,1,1,True,True,tidintid/tidintid_n92.json
 tocintoc_n07,Archimedean,tocintoc,7,2.5000001428871,2.5000001428871,1,2,1,1,True,True,tocintoc/tocintoc_n07.json
 tocintoc_n09,Archimedean,tocintoc,9,2.6156873046363,2.6156873046363,3,4,1,1,True,True,tocintoc/tocintoc_n09.json
-tocintoc_n100,Archimedean,tocintoc,100,5.4000088816497,5.4000088816497,26,33,1,1,True,True,tocintoc/tocintoc_n100.json
+tocintoc_n100,Archimedean,tocintoc,100,5.4000002702604,5.4000002702604,26,33,1,1,True,True,tocintoc/tocintoc_n100.json
 tocintoc_n12,Archimedean,tocintoc,12,2.8944273431842,2.8944273431842,2,5,1,1,True,True,tocintoc/tocintoc_n12.json
 tocintoc_n16,Archimedean,tocintoc,16,3.0615677801427,3.0615677801427,4,5,1,1,True,True,tocintoc/tocintoc_n16.json
-tocintoc_n17,Archimedean,tocintoc,17,3.1428615102211,3.1428615102211,6,6,1,1,True,True,tocintoc/tocintoc_n17.json
+tocintoc_n17,Archimedean,tocintoc,17,3.1428573163627,3.1428573163627,6,6,1,1,True,True,tocintoc/tocintoc_n17.json
 tocintoc_n18,Archimedean,tocintoc,18,3.2631582027023,3.2631582027023,7,7,1,1,True,True,tocintoc/tocintoc_n18.json
 tocintoc_n19,Archimedean,tocintoc,19,3.300749598,3.300749598,1,2,1,1,True,True,tocintoc/tocintoc_n19.json
 tocintoc_n20,Archimedean,tocintoc,20,3.3818316265117,3.3818316265117,0,1,1,1,True,True,tocintoc/tocintoc_n20.json
@@ -2875,7 +2864,7 @@ tocintoc_n29,Archimedean,tocintoc,29,3.7512838427134,3.7512838427134,4,5,1,1,Tru
 tocintoc_n41,Archimedean,tocintoc,41,4.1580738618449,4.1580738618449,0,1,1,1,True,True,tocintoc/tocintoc_n41.json
 tocintoc_n44,Archimedean,tocintoc,44,4.2978753115217,4.2978753115217,3,4,1,1,True,True,tocintoc/tocintoc_n44.json
 tocintoc_n48,Archimedean,tocintoc,48,4.3333335514394,4.3333335514394,7,9,1,1,True,True,tocintoc/tocintoc_n48.json
-tocintoc_n52,Archimedean,tocintoc,52,4.5000070816497,4.5000070816497,7,9,1,1,True,True,tocintoc/tocintoc_n52.json
+tocintoc_n52,Archimedean,tocintoc,52,4.500000231681,4.500000231681,7,9,1,1,True,True,tocintoc/tocintoc_n52.json
 tocintoc_n59,Archimedean,tocintoc,59,4.6538463846638,4.6538463846638,4,5,1,1,True,True,tocintoc/tocintoc_n59.json
 tocintoc_n60,Archimedean,tocintoc,60,4.6538463846638,4.6538463846638,5,6,1,1,True,True,tocintoc/tocintoc_n60.json
 tocintoc_n61,Archimedean,tocintoc,61,4.6551726446861,4.6551726446861,10,12,1,1,True,True,tocintoc/tocintoc_n61.json
@@ -2889,10 +2878,10 @@ tocintoc_n91,Archimedean,tocintoc,91,5.2222227260942,5.2222227260942,22,30,1,1,T
 tocintoc_n92,Archimedean,tocintoc,92,5.2817828547447,5.2817828547447,1,28,1,1,True,True,tocintoc/tocintoc_n92.json
 tocintoc_n93,Archimedean,tocintoc,93,5.2857145423279,5.2857145423279,1,33,1,1,True,True,tocintoc/tocintoc_n93.json
 tocintoc_n94,Archimedean,tocintoc,94,5.333333591894,5.333333591894,3,19,1,1,True,True,tocintoc/tocintoc_n94.json
-tocintoc_n95,Archimedean,tocintoc,95,5.3333336081736,5.3333336081736,4,16,1,1,True,True,tocintoc/tocintoc_n95.json
-tocintoc_n97,Archimedean,tocintoc,97,5.3750088316497,5.3750088316497,10,12,1,1,True,True,tocintoc/tocintoc_n97.json
-tocintoc_n98,Archimedean,tocintoc,98,5.4000088816497,5.4000088816497,20,30,1,1,True,True,tocintoc/tocintoc_n98.json
-tocintoc_n99,Archimedean,tocintoc,99,5.4000088816497,5.4000088816497,16,31,1,1,True,True,tocintoc/tocintoc_n99.json
+tocintoc_n95,Archimedean,tocintoc,95,5.3333336081736,5.333333600736,4,16,1,1,True,True,tocintoc/tocintoc_n95.json
+tocintoc_n97,Archimedean,tocintoc,97,5.3750002691888,5.3750002691888,10,12,1,1,True,True,tocintoc/tocintoc_n97.json
+tocintoc_n98,Archimedean,tocintoc,98,5.4000002702604,5.4000002702604,16,31,1,1,True,True,tocintoc/tocintoc_n98.json
+tocintoc_n99,Archimedean,tocintoc,99,5.4000002702604,5.4000002702604,25,32,1,1,True,True,tocintoc/tocintoc_n99.json
 tteintte_n03,Archimedean,tteintte,3,2.0000002245367,2.0000002245367,2,3,1,1,True,True,tteintte/tteintte_n03.json
 tteintte_n04,Archimedean,tteintte,4,2.0000002449492,2.0000002449492,2,3,1,1,True,True,tteintte/tteintte_n04.json
 tteintte_n12,Archimedean,tteintte,12,2.7172171452236,2.7172171452236,7,9,1,1,True,True,tteintte/tteintte_n12.json
