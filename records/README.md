@@ -61,7 +61,7 @@ Smallest container found for n unit-edge pieces; entry = s = container edge / pi
 | 54 | [4.59872+](tetintet/tetintet_n54.json) | [4.37499+](octinoct/octinoct_n54.json) | [4.46650+](icoinico/icoinico_n54.json) | [4.58195+](dodindod/dodindod_n54.json) | [4.00000+](cubincub/cubincub_n54.json) |  |
 | 55 | [4.60738+](tetintet/tetintet_n55.json) | [4.41617+](octinoct/octinoct_n55.json) | [4.47567+](icoinico/icoinico_n55.json) | [4.60857+](dodindod/dodindod_n55.json) | [4.00000+](cubincub/cubincub_n55.json) |  |
 | 56 | [4.62839+](tetintet/tetintet_n56.json) | [4.46124+](octinoct/octinoct_n56.json) | [4.52036+](icoinico/icoinico_n56.json) | [4.62072+](dodindod/dodindod_n56.json) | [4.00000+](cubincub/cubincub_n56.json) |  |
-| 57 | [4.68094+](tetintet/tetintet_n57.json) | [4.49088+](octinoct/octinoct_n57.json) | [4.59487+](icoinico/icoinico_n57.json) | [4.71358+](dodindod/dodindod_n57.json) | [4.00000+](cubincub/cubincub_n57.json) |  |
+| 57 | [4.68094+](tetintet/tetintet_n57.json) | [4.49088+](octinoct/octinoct_n57.json) | [4.59487+](icoinico/icoinico_n57.json) | [4.69385+](dodindod/dodindod_n57.json) | [4.00000+](cubincub/cubincub_n57.json) |  |
 | 58 | [4.68094+](tetintet/tetintet_n58.json) | [4.49821+](octinoct/octinoct_n58.json) | [4.61748+](icoinico/icoinico_n58.json) | [4.71488+](dodindod/dodindod_n58.json) | [4.00000+](cubincub/cubincub_n58.json) |  |
 | 59 | [4.69008+](tetintet/tetintet_n59.json) | [4.49932+](octinoct/octinoct_n59.json) | [4.67600+](icoinico/icoinico_n59.json) | [4.71510+](dodindod/dodindod_n59.json) | [4.00000+](cubincub/cubincub_n59.json) |  |
 | 60 | [4.72183+](tetintet/tetintet_n60.json) | [4.50000+](octinoct/octinoct_n60.json) ≈ 9/2 | [4.71183+](icoinico/icoinico_n60.json) | [4.72419+](dodindod/dodindod_n60.json) | [4.00000+](cubincub/cubincub_n60.json) |  |
@@ -99,8 +99,8 @@ Smallest container found for n unit-edge pieces; entry = s = container edge / pi
 | 92 | [5.54536+](tetintet/tetintet_n92.json) | [5.17290+](octinoct/octinoct_n92.json) | [5.47950+](icoinico/icoinico_n92.json) | [5.47213+](dodindod/dodindod_n92.json) ≈ 1 + 2√5 | [5.00000+](cubincub/cubincub_n92.json) ≈ 5 |  |
 | 93 | [5.56052+](tetintet/tetintet_n93.json) | [5.21682+](octinoct/octinoct_n93.json) | [5.49320+](icoinico/icoinico_n93.json) | [5.47817+](dodindod/dodindod_n93.json) | [5.00000+](cubincub/cubincub_n93.json) ≈ 5 |  |
 | 94 | [5.60377+](tetintet/tetintet_n94.json) | [5.27412+](octinoct/octinoct_n94.json) | [5.49955+](icoinico/icoinico_n94.json) | [5.54753+](dodindod/dodindod_n94.json) | [5.00000+](cubincub/cubincub_n94.json) ≈ 5 |  |
-| 95 | [5.60964+](tetintet/tetintet_n95.json) | [5.33333+](octinoct/octinoct_n95.json) ≈ 16/3 | [5.61540+](icoinico/icoinico_n95.json) | [5.56736+](dodindod/dodindod_n95.json) | [5.00000+](cubincub/cubincub_n95.json) ≈ 5 |  |
-| 96 | [5.61830+](tetintet/tetintet_n96.json) | [5.33333+](octinoct/octinoct_n96.json) ≈ 16/3 | [5.61798+](icoinico/icoinico_n96.json) | [5.56828+](dodindod/dodindod_n96.json) | [5.00000+](cubincub/cubincub_n96.json) ≈ 5 |  |
+| 95 | [5.60964+](tetintet/tetintet_n95.json) | [5.33333+](octinoct/octinoct_n95.json) ≈ 16/3 | [5.54290+](icoinico/icoinico_n95.json) | [5.56736+](dodindod/dodindod_n95.json) | [5.00000+](cubincub/cubincub_n95.json) ≈ 5 |  |
+| 96 | [5.61830+](tetintet/tetintet_n96.json) | [5.33333+](octinoct/octinoct_n96.json) ≈ 16/3 | [5.55025+](icoinico/icoinico_n96.json) | [5.56828+](dodindod/dodindod_n96.json) | [5.00000+](cubincub/cubincub_n96.json) ≈ 5 |  |
 | 97 | [5.62733+](tetintet/tetintet_n97.json) | [5.33333+](octinoct/octinoct_n97.json) ≈ 16/3 | [5.61803+](icoinico/icoinico_n97.json) ≈ (9 + √5)/2 | [5.57860+](dodindod/dodindod_n97.json) | [5.00000+](cubincub/cubincub_n97.json) ≈ 5 |  |
 | 98 | [5.63280+](tetintet/tetintet_n98.json) | [5.33333+](octinoct/octinoct_n98.json) ≈ 16/3 | [5.61803+](icoinico/icoinico_n98.json) ≈ (9 + √5)/2 | [5.58441+](dodindod/dodindod_n98.json) | [5.00000+](cubincub/cubincub_n98.json) ≈ 5 |  |
 | 99 | [5.63816+](tetintet/tetintet_n99.json) | [5.33333+](octinoct/octinoct_n99.json) ≈ 16/3 | [5.61803+](icoinico/icoinico_n99.json) ≈ (9 + √5)/2 | [5.60539+](dodindod/dodindod_n99.json) | [5.00000+](cubincub/cubincub_n99.json) ≈ 5 |  |
@@ -169,20 +169,20 @@ Smallest container found for n unit-edge pieces; entry = s = container edge / pi
 | 58 | [5.91421+](cubinoct/cubinoct_n58.json) ≈ √2 + 9/2 | [3.48816+](octincub/octincub_n58.json) |  | [7.08980+](dodinico/dodinico_n58.json) | [3.07123+](icoindod/icoindod_n58.json) |
 | 59 | [5.91421+](cubinoct/cubinoct_n59.json) ≈ √2 + 9/2 | [3.48816+](octincub/octincub_n59.json) |  | [7.14427+](dodinico/dodinico_n59.json) | [3.09611+](icoindod/icoindod_n59.json) |
 | 60 | [6.03545+](cubinoct/cubinoct_n60.json) | [3.48839+](octincub/octincub_n60.json) ≈ 37√2/15 |  | [7.16995+](dodinico/dodinico_n60.json) | [3.09731+](icoindod/icoindod_n60.json) |
-| 61 | [6.10750+](cubinoct/cubinoct_n61.json) | [3.48839+](octincub/octincub_n61.json) ≈ 37√2/15 |  | [7.25164+](dodinico/dodinico_n61.json) | [3.16285+](icoindod/icoindod_n61.json) |
-| 62 | [6.10750+](cubinoct/cubinoct_n62.json) | [3.48839+](octincub/octincub_n62.json) ≈ 37√2/15 |  | [7.28362+](dodinico/dodinico_n62.json) | [3.18154+](icoindod/icoindod_n62.json) |
+| 61 | [6.10750+](cubinoct/cubinoct_n61.json) | [3.48839+](octincub/octincub_n61.json) ≈ 37√2/15 |  | [7.25164+](dodinico/dodinico_n61.json) | [3.15411+](icoindod/icoindod_n61.json) |
+| 62 | [6.10750+](cubinoct/cubinoct_n62.json) | [3.48839+](octincub/octincub_n62.json) ≈ 37√2/15 |  | [7.28362+](dodinico/dodinico_n62.json) | [3.15411+](icoindod/icoindod_n62.json) |
 | 63 | [6.12132+](cubinoct/cubinoct_n63.json) ≈ 3√2/2 + 4 | [3.48839+](octincub/octincub_n63.json) ≈ 37√2/15 |  | [7.32425+](dodinico/dodinico_n63.json) | [3.18304+](icoindod/icoindod_n63.json) |
 | 64 | [6.12132+](cubinoct/cubinoct_n64.json) ≈ 3√2/2 + 4 | [3.48839+](octincub/octincub_n64.json) ≈ 37√2/15 |  | [7.36278+](dodinico/dodinico_n64.json) | [3.19209+](icoindod/icoindod_n64.json) |
 | 65 | [6.12132+](cubinoct/cubinoct_n65.json) ≈ 3√2/2 + 4 | [3.75596+](octincub/octincub_n65.json) |  | [7.39775+](dodinico/dodinico_n65.json) | [3.23114+](icoindod/icoindod_n65.json) |
 | 66 | [6.12132+](cubinoct/cubinoct_n66.json) ≈ 3√2/2 + 4 | [3.76881+](octincub/octincub_n66.json) |  | [7.46254+](dodinico/dodinico_n66.json) | [3.24689+](icoindod/icoindod_n66.json) |
-| 67 | [6.12132+](cubinoct/cubinoct_n67.json) ≈ 3√2/2 + 4 | [3.76927+](octincub/octincub_n67.json) |  | [7.48504+](dodinico/dodinico_n67.json) | [3.27906+](icoindod/icoindod_n67.json) |
-| 68 | [6.18147+](cubinoct/cubinoct_n68.json) | [3.76927+](octincub/octincub_n68.json) |  | [7.48827+](dodinico/dodinico_n68.json) | [3.29500+](icoindod/icoindod_n68.json) |
-| 69 | [6.18147+](cubinoct/cubinoct_n69.json) | [3.77112+](octincub/octincub_n69.json) |  | [7.57595+](dodinico/dodinico_n69.json) | [3.32327+](icoindod/icoindod_n69.json) |
+| 67 | [6.12132+](cubinoct/cubinoct_n67.json) ≈ 3√2/2 + 4 | [3.76927+](octincub/octincub_n67.json) |  | [7.48504+](dodinico/dodinico_n67.json) | [3.27006+](icoindod/icoindod_n67.json) |
+| 68 | [6.18147+](cubinoct/cubinoct_n68.json) | [3.76927+](octincub/octincub_n68.json) |  | [7.48827+](dodinico/dodinico_n68.json) | [3.27006+](icoindod/icoindod_n68.json) |
+| 69 | [6.18147+](cubinoct/cubinoct_n69.json) | [3.77112+](octincub/octincub_n69.json) |  | [7.57595+](dodinico/dodinico_n69.json) | [3.27006+](icoindod/icoindod_n69.json) |
 | 70 | [6.18148+](cubinoct/cubinoct_n70.json) | [3.77123+](octincub/octincub_n70.json) ≈ (8√2)/3 |  | [7.59604+](dodinico/dodinico_n70.json) | [3.32574+](icoindod/icoindod_n70.json) |
 | 71 | [6.19692+](cubinoct/cubinoct_n71.json) | [3.77123+](octincub/octincub_n71.json) ≈ (8√2)/3 |  | [7.59879+](dodinico/dodinico_n71.json) | [3.33337+](icoindod/icoindod_n71.json) |
 | 72 | [6.22320+](cubinoct/cubinoct_n72.json) | [3.77123+](octincub/octincub_n72.json) ≈ (8√2)/3 |  | [7.64844+](dodinico/dodinico_n72.json) | [3.35359+](icoindod/icoindod_n72.json) |
 | 73 | [6.22530+](cubinoct/cubinoct_n73.json) | [3.77123+](octincub/octincub_n73.json) ≈ (8√2)/3 |  | [7.67081+](dodinico/dodinico_n73.json) | [3.35359+](icoindod/icoindod_n73.json) |
-| 74 | [6.24651+](cubinoct/cubinoct_n74.json) | [3.82483+](octincub/octincub_n74.json) |  | [7.68093+](dodinico/dodinico_n74.json) | [3.42654+](icoindod/icoindod_n74.json) |
+| 74 | [6.24651+](cubinoct/cubinoct_n74.json) | [3.82483+](octincub/octincub_n74.json) |  | [7.68093+](dodinico/dodinico_n74.json) | [3.35721+](icoindod/icoindod_n74.json) |
 | 75 | [6.26690+](cubinoct/cubinoct_n75.json) | [3.87289+](octincub/octincub_n75.json) |  | [7.74860+](dodinico/dodinico_n75.json) | [3.43178+](icoindod/icoindod_n75.json) |
 | 76 | [6.27286+](cubinoct/cubinoct_n76.json) | [3.87289+](octincub/octincub_n76.json) |  | [7.78874+](dodinico/dodinico_n76.json) | [3.43521+](icoindod/icoindod_n76.json) |
 | 77 | [6.28612+](cubinoct/cubinoct_n77.json) | [3.90958+](octincub/octincub_n77.json) |  | [7.86491+](dodinico/dodinico_n77.json) | [3.46393+](icoindod/icoindod_n77.json) |

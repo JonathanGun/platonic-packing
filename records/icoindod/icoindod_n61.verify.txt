@@ -1,4 +1,4 @@
-61 unit icosahedra in a dodecahedron of edge s = 3.1628558046747002
-min wall gap = 1.000000344753e-07
-min pair gap = 4.534292244729e-07
+61 unit icosahedra in a dodecahedron of edge s = 3.1541153404814999
+min wall gap = 1.000000420248e-07
+min pair gap = 9.999999983634e-08
 VALID

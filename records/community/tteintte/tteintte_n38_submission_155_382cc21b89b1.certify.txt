@@ -1,0 +1,4 @@
+solid check: truncated_tetrahedron: V=12 E=18 F=8, faces planar and supporting, closed surface, all edges exactly 1
+containment: 3648 vertex/face inequalities, smallest slack >= 3.460e-08 (times |normal|)
+disjointness: 154 near pairs separated by explicit rational planes (smallest gap >= 3.902e-08 along the plane normal), 549 pairs farther apart than twice the circumradius
+CERTIFIED: 38 truncated_tetrahedron in s = 3.88162020791464 x truncated_tetrahedron  (0.1s)

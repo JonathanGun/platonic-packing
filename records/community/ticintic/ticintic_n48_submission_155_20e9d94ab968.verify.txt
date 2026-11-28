@@ -1,0 +1,2 @@
+ticintic_n48.json: 48 pieces, 117 near pairs tested; min wall gap 7.999997e-08, min pair separation 7.999997e-08
+VALID

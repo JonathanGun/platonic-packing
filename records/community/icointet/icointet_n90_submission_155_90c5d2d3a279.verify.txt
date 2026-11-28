@@ -1,0 +1,2 @@
+icointet_n90.json: 90 pieces, 304 near pairs tested; min wall gap 1.999999e-08, min pair separation 1.999999e-08
+VALID

@@ -15,7 +15,7 @@
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
  "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
- "date": "2026-11-06",
+ "date": "2026-11-29",
  "pieces": [
   [
    -0.77809729400041,
@@ -138,10 +138,10 @@
    -0.6553990722443426,
    -0.4014985282564565,
    -0.09266722826121955,
-   0.4390711132054013,
-   -0.4907868960402746,
-   0.6598575103491442,
-   0.3618464401642655
+   0.4390711132054014,
+   -0.49078689604027464,
+   0.6598575103491443,
+   0.36184644016426554
   ],
   [
    -0.2888284715715085,
@@ -365,7 +365,7 @@
  "source": {
   "hash": "fcf7f6016a4ba175",
   "clear": 1e-07,
-  "cap": 2.1065988933485
+  "cap": 2.1047621695038
  },
  "s_tight": 2.058232513427,
  "closed_form_conjecture": null,

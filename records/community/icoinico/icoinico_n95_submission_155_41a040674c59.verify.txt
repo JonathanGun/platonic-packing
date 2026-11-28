@@ -1,0 +1,2 @@
+icoinico_n95.json: 95 pieces, 377 near pairs tested; min wall gap 2.000000e-08, min pair separation 1.999999e-08
+VALID

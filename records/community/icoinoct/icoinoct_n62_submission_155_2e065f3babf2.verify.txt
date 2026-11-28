@@ -1,0 +1,2 @@
+icoinoct_n62.json: 62 pieces, 213 near pairs tested; min wall gap 1.999977e-08, min pair separation 1.999981e-08
+VALID

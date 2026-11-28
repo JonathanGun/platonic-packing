@@ -290,8 +290,8 @@ icoinico_n91,icoinico,icosahedron,icosahedron,91,5.46105+,5.4610573114722,5.4610
 icoinico_n92,icoinico,icosahedron,icosahedron,92,5.47950+,5.4795092919276,5.479509159611,,4.51436,0.5592,,,True,True,False,records/icoinico/icoinico_n92.json
 icoinico_n93,icoinico,icosahedron,icosahedron,93,5.49320+,5.4932015366959,5.493201404765,,4.53065,0.5611,,,True,True,False,records/icoinico/icoinico_n93.json
 icoinico_n94,icoinico,icosahedron,icosahedron,94,5.49955+,5.4995540722093,5.499553939892,,4.54684,0.5651,,,True,True,False,records/icoinico/icoinico_n94.json
-icoinico_n95,icoinico,icosahedron,icosahedron,95,5.61540+,5.6154095007743,5.615409369020,,4.56290,0.5365,,,True,True,False,records/icoinico/icoinico_n95.json
-icoinico_n96,icoinico,icosahedron,icosahedron,96,5.61798+,5.617986470377,5.617986338000,,4.57886,0.5414,,,True,True,False,records/icoinico/icoinico_n96.json
+icoinico_n95,icoinico,icosahedron,icosahedron,95,5.54290+,5.5429082613288,5.542907881576,,4.56290,0.5578,,,True,True,False,records/icoinico/icoinico_n95.json
+icoinico_n96,icoinico,icosahedron,icosahedron,96,5.55025+,5.5502545521613,5.550254178307,,4.57886,0.5615,,,True,True,False,records/icoinico/icoinico_n96.json
 icoinico_n97,icoinico,icosahedron,icosahedron,97,5.61803+,5.6180355064771,5.618035374160,(9 + √5)/2,4.59470,0.5470,,,True,True,False,records/icoinico/icoinico_n97.json
 icoinico_n98,icoinico,icosahedron,icosahedron,98,5.61803+,5.6180355064771,5.618035374160,(9 + √5)/2,4.61044,0.5527,,,True,True,False,records/icoinico/icoinico_n98.json
 icoinico_n99,icoinico,icosahedron,icosahedron,99,5.61803+,5.6180355064771,5.618035374160,(9 + √5)/2,4.62607,0.5583,,,True,True,False,records/icoinico/icoinico_n99.json
@@ -351,7 +351,7 @@ dodindod_n53,dodindod,dodecahedron,dodecahedron,53,4.56601+,4.5660120000703,4.56
 dodindod_n54,dodindod,dodecahedron,dodecahedron,54,4.58195+,4.5819568951189,4.581956805313,,3.77976,0.5614,,,True,True,False,records/dodindod/dodindod_n54.json
 dodindod_n55,dodindod,dodecahedron,dodecahedron,55,4.60857+,4.608574872361,4.608574782555,,3.80295,0.5619,,,True,True,False,records/dodindod/dodindod_n55.json
 dodindod_n56,dodindod,dodecahedron,dodecahedron,56,4.62072+,4.6207229530841,4.620722863278,,3.82586,0.5676,,,True,True,False,records/dodindod/dodindod_n56.json
-dodindod_n57,dodindod,dodecahedron,dodecahedron,57,4.71358+,4.713584683693,4.713584593887,,3.84850,0.5443,,,True,True,False,records/dodindod/dodindod_n57.json
+dodindod_n57,dodindod,dodecahedron,dodecahedron,57,4.69385+,4.6938582218764,4.693858032552,,3.84850,0.5512,,,True,True,False,records/dodindod/dodindod_n57.json
 dodindod_n58,dodindod,dodecahedron,dodecahedron,58,4.71488+,4.7148857615089,4.714885676809,,3.87088,0.5534,,,True,True,False,records/dodindod/dodindod_n58.json
 dodindod_n59,dodindod,dodecahedron,dodecahedron,59,4.71510+,4.7151038056555,4.715103722957,,3.89300,0.5628,,,True,True,False,records/dodindod/dodindod_n59.json
 dodindod_n60,dodindod,dodecahedron,dodecahedron,60,4.72419+,4.7241998028542,4.724199710207,,3.91487,0.5691,,,True,True,False,records/dodindod/dodindod_n60.json
@@ -850,20 +850,20 @@ icoindod_n57,icoindod,icosahedron,dodecahedron,57,3.04325+,3.0432588151347,3.043
 icoindod_n58,icoindod,icosahedron,dodecahedron,58,3.07123+,3.0712301680435,3.071230075892,,2.54647,0.5700,,,True,True,False,records/icoindod/icoindod_n58.json
 icoindod_n59,icoindod,icosahedron,dodecahedron,59,3.09611+,3.0961125301574,3.096112439062,,2.56102,0.5660,,,True,True,False,records/icoindod/icoindod_n59.json
 icoindod_n60,icoindod,icosahedron,dodecahedron,60,3.09731+,3.0973132475729,3.097313165148,,2.57541,0.5749,,,True,True,False,records/icoindod/icoindod_n60.json
-icoindod_n61,icoindod,icosahedron,dodecahedron,61,3.16285+,3.1628558046747,3.162855713123,,2.58964,0.5489,,,True,True,False,records/icoindod/icoindod_n61.json
-icoindod_n62,icoindod,icosahedron,dodecahedron,62,3.18154+,3.181545474745,3.181545383842,,2.60371,0.5481,,,True,True,False,records/icoindod/icoindod_n62.json
+icoindod_n61,icoindod,icosahedron,dodecahedron,61,3.15411+,3.1541153404815,3.154115117557,,2.58964,0.5535,,,True,True,False,records/icoindod/icoindod_n61.json
+icoindod_n62,icoindod,icosahedron,dodecahedron,62,3.15411+,3.1541153404815,3.154115117557,,2.60371,0.5625,,,True,True,False,records/icoindod/icoindod_n62.json
 icoindod_n63,icoindod,icosahedron,dodecahedron,63,3.18304+,3.1830499608844,3.183049871834,,2.61764,0.5562,,,True,True,False,records/icoindod/icoindod_n63.json
 icoindod_n64,icoindod,icosahedron,dodecahedron,64,3.19209+,3.1920907058793,3.192090623692,,2.63142,0.5602,,,True,True,False,records/icoindod/icoindod_n64.json
 icoindod_n65,icoindod,icosahedron,dodecahedron,65,3.23114+,3.2311410561823,3.231140965274,,2.64505,0.5486,,,True,True,False,records/icoindod/icoindod_n65.json
 icoindod_n66,icoindod,icosahedron,dodecahedron,66,3.24689+,3.2468924608965,3.246892372148,,2.65855,0.5489,,,True,True,False,records/icoindod/icoindod_n66.json
-icoindod_n67,icoindod,icosahedron,dodecahedron,67,3.27906+,3.2790678161986,3.279067731130,,2.67191,0.5410,,,True,True,False,records/icoindod/icoindod_n67.json
-icoindod_n68,icoindod,icosahedron,dodecahedron,68,3.29500+,3.2950002882009,3.295000191216,,2.68513,0.5412,,,True,True,False,records/icoindod/icoindod_n68.json
-icoindod_n69,icoindod,icosahedron,dodecahedron,69,3.32327+,3.3232754595792,3.323275366565,,2.69823,0.5352,,,True,True,False,records/icoindod/icoindod_n69.json
+icoindod_n67,icoindod,icosahedron,dodecahedron,67,3.27006+,3.2700649738614,3.270064746545,,2.67191,0.5455,,,True,True,False,records/icoindod/icoindod_n67.json
+icoindod_n68,icoindod,icosahedron,dodecahedron,68,3.27006+,3.2700649738615,3.270064746545,,2.68513,0.5536,,,True,True,False,records/icoindod/icoindod_n68.json
+icoindod_n69,icoindod,icosahedron,dodecahedron,69,3.27006+,3.2700649738615,3.270064746545,,2.69823,0.5618,,,True,True,False,records/icoindod/icoindod_n69.json
 icoindod_n70,icoindod,icosahedron,dodecahedron,70,3.32574+,3.3257488013671,3.325748708584,,2.71120,0.5418,,,True,True,False,records/icoindod/icoindod_n70.json
 icoindod_n71,icoindod,icosahedron,dodecahedron,71,3.33337+,3.3333708328496,3.333370740661,,2.72405,0.5458,,,True,True,False,records/icoindod/icoindod_n71.json
 icoindod_n72,icoindod,icosahedron,dodecahedron,72,3.35359+,3.3535931557108,3.353593062932,,2.73678,0.5435,,,True,True,False,records/icoindod/icoindod_n72.json
 icoindod_n73,icoindod,icosahedron,dodecahedron,73,3.35359+,3.3535931557108,3.353593063500,,2.74939,0.5510,,,True,True,False,records/icoindod/icoindod_n73.json
-icoindod_n74,icoindod,icosahedron,dodecahedron,74,3.42654+,3.426541550763,3.426541459022,,2.76189,0.5237,,,True,True,False,records/icoindod/icoindod_n74.json
+icoindod_n74,icoindod,icosahedron,dodecahedron,74,3.35721+,3.3572107877141,3.357210556144,,2.76189,0.5568,,,True,True,False,records/icoindod/icoindod_n74.json
 icoindod_n75,icoindod,icosahedron,dodecahedron,75,3.43178+,3.4317875245903,3.431787437980,,2.77428,0.5283,,,True,True,False,records/icoindod/icoindod_n75.json
 icoindod_n76,icoindod,icosahedron,dodecahedron,76,3.43521+,3.4352180580927,3.435217965320,,2.78655,0.5338,,,True,True,False,records/icoindod/icoindod_n76.json
 icoindod_n77,icoindod,icosahedron,dodecahedron,77,3.46393+,3.463931993328,3.463931902521,,2.79872,0.5274,,,True,True,False,records/icoindod/icoindod_n77.json
@@ -927,7 +927,7 @@ tetincub_n35,tetincub,tetrahedron,cube,35,2.02559+,2.0255911038697,2.02559090387
 tetincub_n36,tetincub,tetrahedron,cube,36,2.04958+,2.0495858068666,2.049585606867,,1.61887,0.4928,,,True,True,False,records/tetincub/tetincub_n36.json
 tetincub_n37,tetincub,tetrahedron,cube,37,2.04958+,2.0495858094303,2.049585609430,,1.63372,0.5065,,,True,True,False,records/tetincub/tetincub_n37.json
 tetincub_n38,tetincub,tetrahedron,cube,38,2.05823+,2.0582327134275,2.058232513427,,1.64831,0.5136,,,True,True,False,records/tetincub/tetincub_n38.json
-tetincub_n39,tetincub,tetrahedron,cube,39,2.10659+,2.1065988933485,2.106598693348,,1.66264,0.4916,,,True,True,False,records/tetincub/tetincub_n39.json
+tetincub_n39,tetincub,tetrahedron,cube,39,2.10476+,2.1047621695038,2.104761637056,,1.66264,0.4929,,,True,True,False,records/tetincub/tetincub_n39.json
 tetincub_n40,tetincub,tetrahedron,cube,40,2.10973+,2.1097358006635,2.109735600663,,1.67674,0.5020,,,True,True,False,records/tetincub/tetincub_n40.json
 tetincub_n41,tetincub,tetrahedron,cube,41,2.10973+,2.1097358006635,2.109735600663,,1.69059,0.5146,,,True,True,False,records/tetincub/tetincub_n41.json
 tetincub_n42,tetincub,tetrahedron,cube,42,2.12474+,2.1247405326534,2.124740332653,,1.70423,0.5160,,,True,True,False,records/tetincub/tetincub_n42.json
@@ -953,9 +953,9 @@ tetincub_n61,tetincub,tetrahedron,cube,61,2.41112+,2.4111220958327,2.41112189583
 tetincub_n62,tetincub,tetrahedron,cube,62,2.43714+,2.4371458108649,2.437145610865,,1.94048,0.5048,,,True,True,False,records/tetincub/tetincub_n62.json
 tetincub_n63,tetincub,tetrahedron,cube,63,2.44563+,2.4456347761399,2.445634576140,,1.95085,0.5076,,,True,True,False,records/tetincub/tetincub_n63.json
 tetincub_n64,tetincub,tetrahedron,cube,64,2.44563+,2.4456347761399,2.445634576140,,1.96112,0.5156,,,True,True,False,records/tetincub/tetincub_n64.json
-tetincub_n65,tetincub,tetrahedron,cube,65,2.47395+,2.4739597684574,2.473959568457,,1.97128,0.5059,,,True,True,False,records/tetincub/tetincub_n65.json
-tetincub_n66,tetincub,tetrahedron,cube,66,2.50121+,2.5012197746794,2.501219574679,,1.98134,0.4971,,,True,True,False,records/tetincub/tetincub_n66.json
-tetincub_n67,tetincub,tetrahedron,cube,67,2.51114+,2.5111413174712,2.511141117471,,1.99130,0.4986,,,True,True,False,records/tetincub/tetincub_n67.json
+tetincub_n65,tetincub,tetrahedron,cube,65,2.45410+,2.4541081500777,2.454107549173,,1.97128,0.5183,,,True,True,False,records/tetincub/tetincub_n65.json
+tetincub_n66,tetincub,tetrahedron,cube,66,2.45410+,2.4541081500777,2.454107549842,,1.98134,0.5263,,,True,True,False,records/tetincub/tetincub_n66.json
+tetincub_n67,tetincub,tetrahedron,cube,67,2.48758+,2.4875860945637,2.487585487098,,1.99130,0.5129,,,True,True,False,records/tetincub/tetincub_n67.json
 tetincub_n68,tetincub,tetrahedron,cube,68,2.51114+,2.5111413174712,2.511141117471,,2.00116,0.5061,,,True,True,False,records/tetincub/tetincub_n68.json
 tetincub_n69,tetincub,tetrahedron,cube,69,2.51114+,2.5111413174712,2.511141117471,,2.01092,0.5135,,,True,True,False,records/tetincub/tetincub_n69.json
 tetincub_n70,tetincub,tetrahedron,cube,70,2.53316+,2.5331601193264,2.533159919326,,2.02059,0.5075,,,True,True,False,records/tetincub/tetincub_n70.json
@@ -1021,7 +1021,7 @@ tetinoct_n30,tetinoct,tetrahedron,octahedron,30,2.43867+,2.4386779361713,2.43867
 tetinoct_n31,tetinoct,tetrahedron,octahedron,31,2.51939+,2.5193908286427,2.519390597158,,1.97895,0.4846,,,True,True,False,records/tetinoct/tetinoct_n31.json
 tetinoct_n32,tetinoct,tetrahedron,octahedron,32,2.53692+,2.5369228979758,2.536922654061,,2.00000,0.4900,,,True,True,False,records/tetinoct/tetinoct_n32.json
 tetinoct_n33,tetinoct,tetrahedron,octahedron,33,2.55086+,2.5508644663972,2.550864215458,,2.02062,0.4970,,,True,True,False,records/tetinoct/tetinoct_n33.json
-tetinoct_n34,tetinoct,tetrahedron,octahedron,34,2.60495+,2.6049568087612,2.604956551650,,2.04083,0.4809,,,True,True,True,records/tetinoct/tetinoct_n34.json
+tetinoct_n34,tetinoct,tetrahedron,octahedron,34,2.56486+,2.5648676819733,2.564867023881,,2.04083,0.5038,,,True,True,False,records/tetinoct/tetinoct_n34.json
 tetinoct_n35,tetinoct,tetrahedron,octahedron,35,2.60495+,2.6049568087612,2.604956559697,,2.06064,0.4950,,,True,True,False,records/tetinoct/tetinoct_n35.json
 tetinoct_n36,tetinoct,tetrahedron,octahedron,36,2.60495+,2.6049568097107,2.604956560829,,2.08008,0.5091,,,True,True,False,records/tetinoct/tetinoct_n36.json
 tetinoct_n37,tetinoct,tetrahedron,octahedron,37,2.63905+,2.6390564986641,2.639056251544,,2.09917,0.5033,,,True,True,False,records/tetinoct/tetinoct_n37.json
@@ -1123,9 +1123,9 @@ tetindod_n33,tetindod,tetrahedron,dodecahedron,33,1.00703+,1.007032205317,1.0070
 tetindod_n34,tetindod,tetrahedron,dodecahedron,34,1.01873+,1.0187307625254,1.018730686655,,0.80563,0.4946,,,True,True,False,records/tetindod/tetindod_n34.json
 tetindod_n35,tetindod,tetrahedron,dodecahedron,35,1.03203+,1.0320345680884,1.032034484168,,0.81345,0.4897,,,True,True,False,records/tetindod/tetindod_n35.json
 tetindod_n36,tetindod,tetrahedron,dodecahedron,36,1.03451+,1.0345107248165,1.034510632520,,0.82113,0.5001,,,True,True,False,records/tetindod/tetindod_n36.json
-tetindod_n37,tetindod,tetrahedron,dodecahedron,37,1.06143+,1.0614336769326,1.061433574867,,0.82866,0.4758,,,True,True,False,records/tetindod/tetindod_n37.json
-tetindod_n38,tetindod,tetrahedron,dodecahedron,38,1.06816+,1.0681615029606,1.068161397974,,0.83606,0.4795,,,True,True,False,records/tetindod/tetindod_n38.json
-tetindod_n39,tetindod,tetrahedron,dodecahedron,39,1.07274+,1.07274143077,1.072741334719,,0.84333,0.4859,,,True,True,False,records/tetindod/tetindod_n39.json
+tetindod_n37,tetindod,tetrahedron,dodecahedron,37,1.05373+,1.0537314864224,1.053731219049,,0.82866,0.4863,,,True,True,False,records/tetindod/tetindod_n37.json
+tetindod_n38,tetindod,tetrahedron,dodecahedron,38,1.05373+,1.0537314864224,1.053731219049,,0.83606,0.4995,,,True,True,False,records/tetindod/tetindod_n38.json
+tetindod_n39,tetindod,tetrahedron,dodecahedron,39,1.07089+,1.0708936918771,1.070893420035,,0.84333,0.4884,,,True,True,False,records/tetindod/tetindod_n39.json
 tetindod_n40,tetindod,tetrahedron,dodecahedron,40,1.07825+,1.0782580102625,1.078257922233,,0.85048,0.4907,,,True,True,False,records/tetindod/tetindod_n40.json
 tetindod_n41,tetindod,tetrahedron,dodecahedron,41,1.07858+,1.0785868483625,1.078586756590,,0.85751,0.5025,,,True,True,True,records/tetindod/tetindod_n41.json
 tetindod_n42,tetindod,tetrahedron,dodecahedron,42,1.07858+,1.0785868483625,1.078586756590,,0.86442,0.5148,,,True,True,True,records/tetindod/tetindod_n42.json
@@ -1251,8 +1251,8 @@ tetinico_n62,tetinico,tetrahedron,icosahedron,62,1.87833+,1.8783341121541,1.8783
 tetinico_n63,tetinico,tetrahedron,icosahedron,63,1.87978+,1.8797829905442,1.879782863030,,1.50416,0.5123,,,True,True,False,records/tetinico/tetinico_n63.json
 tetinico_n64,tetinico,tetrahedron,icosahedron,64,1.88012+,1.8801232614326,1.880123133662,,1.51207,0.5202,,,True,True,False,records/tetinico/tetinico_n64.json
 tetinico_n65,tetinico,tetrahedron,icosahedron,65,1.91048+,1.9104885466433,1.910488413841,,1.51991,0.5035,,,True,True,False,records/tetinico/tetinico_n65.json
-tetinico_n66,tetinico,tetrahedron,icosahedron,66,1.92683+,1.9268369979145,1.926836865208,,1.52766,0.4984,,,True,True,False,records/tetinico/tetinico_n66.json
-tetinico_n67,tetinico,tetrahedron,icosahedron,67,1.94363+,1.9436382689727,1.943638136656,,1.53534,0.4929,,,True,True,False,records/tetinico/tetinico_n67.json
+tetinico_n66,tetinico,tetrahedron,icosahedron,66,1.91508+,1.9150847428965,1.915084282124,,1.52766,0.5076,,,True,True,False,records/tetinico/tetinico_n66.json
+tetinico_n67,tetinico,tetrahedron,icosahedron,67,1.91508+,1.9150847428965,1.915084282124,,1.53534,0.5153,,,True,True,False,records/tetinico/tetinico_n67.json
 tetinico_n68,tetinico,tetrahedron,icosahedron,68,1.94530+,1.9453073564546,1.945307229722,,1.54294,0.4990,,,True,True,False,records/tetinico/tetinico_n68.json
 tetinico_n69,tetinico,tetrahedron,icosahedron,69,1.94749+,1.9474920722989,1.947491952100,,1.55047,0.5046,,,True,True,False,records/tetinico/tetinico_n69.json
 tetinico_n70,tetinico,tetrahedron,icosahedron,70,1.95480+,1.9548031000603,1.954802953945,,1.55792,0.5062,,,True,True,False,records/tetinico/tetinico_n70.json
@@ -1916,15 +1916,15 @@ dodintet_n34,dodintet,dodecahedron,tetrahedron,34,16.01772+,16.0177215993903,16.
 dodintet_n35,dodintet,dodecahedron,tetrahedron,35,16.01772+,16.0177215993903,16.017721109492,7·(√2 + √10)/2,13.15366,0.5538,,,True,True,False,records/dodintet/dodintet_n35.json
 dodintet_n36,dodintet,dodecahedron,tetrahedron,36,16.80638+,16.8063816479316,16.806381158034,,13.27776,0.4931,,,True,True,False,records/dodintet/dodintet_n36.json
 dodintet_n37,dodintet,dodecahedron,tetrahedron,37,16.98364+,16.9836431438566,16.983642653959,,13.39958,0.4911,,,True,True,False,records/dodintet/dodintet_n37.json
-dodintet_n38,dodintet,dodecahedron,tetrahedron,38,17.29048+,17.290482221561,17.290481731663,,13.51923,0.4780,,,True,True,False,records/dodintet/dodintet_n38.json
-dodintet_n39,dodintet,dodecahedron,tetrahedron,39,18.12557+,18.1255796683793,18.125579178481,,13.63679,0.4259,,,True,True,False,records/dodintet/dodintet_n39.json
-dodintet_n40,dodintet,dodecahedron,tetrahedron,40,18.12557+,18.1255796738715,18.125579183973,,13.75236,0.4368,,,True,True,False,records/dodintet/dodintet_n40.json
-dodintet_n41,dodintet,dodecahedron,tetrahedron,41,18.12557+,18.1255796798954,18.125579189997,,13.86602,0.4477,,,True,True,False,records/dodintet/dodintet_n41.json
-dodintet_n42,dodintet,dodecahedron,tetrahedron,42,18.12557+,18.1255797312027,18.125579241305,,13.97785,0.4586,,,True,True,False,records/dodintet/dodintet_n42.json
-dodintet_n43,dodintet,dodecahedron,tetrahedron,43,18.23888+,18.2388840103158,18.238883520418,,14.08792,0.4608,,,True,True,False,records/dodintet/dodintet_n43.json
+dodintet_n38,dodintet,dodecahedron,tetrahedron,38,17.26251+,17.2625176288859,17.262516822596,,13.51923,0.4803,,,True,True,False,records/dodintet/dodintet_n38.json
+dodintet_n39,dodintet,dodecahedron,tetrahedron,39,17.36823+,17.3682329786538,17.368232167796,,13.63679,0.4840,,,True,True,False,records/dodintet/dodintet_n39.json
+dodintet_n40,dodintet,dodecahedron,tetrahedron,40,17.57158+,17.5715888127578,17.571587996421,,13.75236,0.4794,,,True,True,False,records/dodintet/dodintet_n40.json
+dodintet_n41,dodintet,dodecahedron,tetrahedron,41,17.97433+,17.974339743437,17.974338918513,,13.86602,0.4591,,,True,True,False,records/dodintet/dodintet_n41.json
+dodintet_n42,dodintet,dodecahedron,tetrahedron,42,18.06686+,18.066865604728,18.066864775048,,13.97785,0.4631,,,True,True,False,records/dodintet/dodintet_n42.json
+dodintet_n43,dodintet,dodecahedron,tetrahedron,43,18.06686+,18.066865604728,18.066864775303,,14.08792,0.4741,,,True,True,False,records/dodintet/dodintet_n43.json
 dodintet_n44,dodintet,dodecahedron,tetrahedron,44,18.24056+,18.2405606668621,18.240560176964,,14.19629,0.4714,,,True,True,False,records/dodintet/dodintet_n44.json
 dodintet_n45,dodintet,dodecahedron,tetrahedron,45,18.26338+,18.2633847711436,18.263384281246,,14.30303,0.4803,,,True,True,False,records/dodintet/dodintet_n45.json
-dodintet_n46,dodintet,dodecahedron,tetrahedron,46,18.29250+,18.2925080977225,18.292507607825,,14.40821,0.4887,,,True,True,False,records/dodintet/dodintet_n46.json
+dodintet_n46,dodintet,dodecahedron,tetrahedron,46,18.26387+,18.2638783911753,18.263877564584,,14.40821,0.4910,,,True,True,False,records/dodintet/dodintet_n46.json
 dodintet_n47,dodintet,dodecahedron,tetrahedron,47,18.30315+,18.3031560195381,18.303155529640,,14.51186,0.4984,,,True,True,False,records/dodintet/dodintet_n47.json
 dodintet_n48,dodintet,dodecahedron,tetrahedron,48,18.30396+,18.3039676518119,18.303967161914,,14.61406,0.5090,,,True,True,False,records/dodintet/dodintet_n48.json
 dodintet_n49,dodintet,dodecahedron,tetrahedron,49,18.30564+,18.3056490229567,18.305648533059,,14.71485,0.5194,,,True,True,False,records/dodintet/dodintet_n49.json
@@ -1935,14 +1935,14 @@ dodintet_n53,dodintet,dodecahedron,tetrahedron,53,18.30596+,18.3059676683101,18.
 dodintet_n54,dodintet,dodecahedron,tetrahedron,54,18.30596+,18.3059676683101,18.305967178412,4·(√2 + √10),15.19924,0.5724,,,True,True,False,records/dodintet/dodintet_n54.json
 dodintet_n55,dodintet,dodecahedron,tetrahedron,55,18.30596+,18.3059676683101,18.305967178412,4·(√2 + √10),15.29249,0.5830,,,True,True,False,records/dodintet/dodintet_n55.json
 dodintet_n56,dodintet,dodecahedron,tetrahedron,56,18.30596+,18.3059676683103,18.305967178412,4·(√2 + √10),15.38461,0.5936,,,True,True,False,records/dodintet/dodintet_n56.json
-dodintet_n57,dodintet,dodecahedron,tetrahedron,57,20.38516+,20.3851680713544,20.385167581456,,15.47565,0.4375,,,True,True,False,records/dodintet/dodintet_n57.json
-dodintet_n58,dodintet,dodecahedron,tetrahedron,58,20.38516+,20.3851680908485,20.385167600951,,15.56563,0.4452,,,True,True,False,records/dodintet/dodintet_n58.json
-dodintet_n59,dodintet,dodecahedron,tetrahedron,59,20.38590+,20.3859024855496,20.385901995652,,15.65457,0.4528,,,True,True,False,records/dodintet/dodintet_n59.json
-dodintet_n60,dodintet,dodecahedron,tetrahedron,60,20.38590+,20.3859025153238,20.385902025426,,15.74252,0.4605,,,True,True,False,records/dodintet/dodintet_n60.json
-dodintet_n61,dodintet,dodecahedron,tetrahedron,61,20.39729+,20.3972927451371,20.397292255239,,15.82950,0.4674,,,True,True,False,records/dodintet/dodintet_n61.json
-dodintet_n62,dodintet,dodecahedron,tetrahedron,62,20.40656+,20.4065643639824,20.406563874084,,15.91553,0.4744,,,True,True,False,records/dodintet/dodintet_n62.json
-dodintet_n63,dodintet,dodecahedron,tetrahedron,63,20.40675+,20.4067533506205,20.406752860722,,16.00064,0.4820,,,True,True,False,records/dodintet/dodintet_n63.json
-dodintet_n64,dodintet,dodecahedron,tetrahedron,64,20.55493+,20.5549336085841,20.554933118686,,16.08486,0.4792,,,True,True,False,records/dodintet/dodintet_n64.json
+dodintet_n57,dodintet,dodecahedron,tetrahedron,57,19.21810+,19.2181007314849,19.218099871081,,15.47565,0.5222,,,True,True,False,records/dodintet/dodintet_n57.json
+dodintet_n58,dodintet,dodecahedron,tetrahedron,58,19.38519+,19.3851983127703,19.385197447572,,15.56563,0.5177,,,True,True,False,records/dodintet/dodintet_n58.json
+dodintet_n59,dodintet,dodecahedron,tetrahedron,59,19.69681+,19.6968197394805,19.696818865886,,15.65457,0.5020,,,True,True,False,records/dodintet/dodintet_n59.json
+dodintet_n60,dodintet,dodecahedron,tetrahedron,60,19.97677+,19.9767712226742,19.976770341538,,15.74252,0.4894,,,True,True,False,records/dodintet/dodintet_n60.json
+dodintet_n61,dodintet,dodecahedron,tetrahedron,61,19.97677+,19.9767712226742,19.976770341538,,15.82950,0.4975,,,True,True,False,records/dodintet/dodintet_n61.json
+dodintet_n62,dodintet,dodecahedron,tetrahedron,62,20.23406+,20.234067757105,20.234066869868,,15.91553,0.4866,,,True,True,False,records/dodintet/dodintet_n62.json
+dodintet_n63,dodintet,dodecahedron,tetrahedron,63,20.23406+,20.234067757105,20.234066869868,,16.00064,0.4945,,,True,True,False,records/dodintet/dodintet_n63.json
+dodintet_n64,dodintet,dodecahedron,tetrahedron,64,20.23406+,20.234067757105,20.234066869868,,16.08486,0.5023,,,True,True,False,records/dodintet/dodintet_n64.json
 dodintet_n65,dodintet,dodecahedron,tetrahedron,65,20.59421+,20.59421373723,20.594213247332,9·(√2 + √10)/2,16.16820,0.4839,,,True,True,False,records/dodintet/dodintet_n65.json
 dodintet_n66,dodintet,dodecahedron,tetrahedron,66,20.59421+,20.59421373723,20.594213247332,9·(√2 + √10)/2,16.25069,0.4913,,,True,True,False,records/dodintet/dodintet_n66.json
 dodintet_n67,dodintet,dodecahedron,tetrahedron,67,20.59421+,20.59421373723,20.594213247332,9·(√2 + √10)/2,16.33236,0.4988,,,True,True,False,records/dodintet/dodintet_n67.json
@@ -1966,10 +1966,10 @@ dodintet_n84,dodintet,dodecahedron,tetrahedron,84,20.59421+,20.59421373723,20.59
 dodintet_n85,dodintet,dodecahedron,tetrahedron,85,21.55291+,21.5529130752087,21.552912585311,,17.68060,0.5520,,,True,True,False,records/dodintet/dodintet_n85.json
 dodintet_n86,dodintet,dodecahedron,tetrahedron,86,21.75283+,21.7528382409599,21.752837751062,,17.74966,0.5433,,,True,True,False,records/dodintet/dodintet_n86.json
 dodintet_n87,dodintet,dodecahedron,tetrahedron,87,21.98520+,21.9852089752618,21.985208485364,,17.81819,0.5324,,,True,True,False,records/dodintet/dodintet_n87.json
-dodintet_n88,dodintet,dodecahedron,tetrahedron,88,22.68586+,22.6858617453487,22.685861255451,,17.88620,0.4901,,,True,True,False,records/dodintet/dodintet_n88.json
-dodintet_n89,dodintet,dodecahedron,tetrahedron,89,22.70910+,22.709105836188,22.709105346290,,17.95370,0.4942,,,True,True,False,records/dodintet/dodintet_n89.json
-dodintet_n90,dodintet,dodecahedron,tetrahedron,90,22.70910+,22.7091058494048,22.709105359507,,18.02069,0.4997,,,True,True,False,records/dodintet/dodintet_n90.json
-dodintet_n91,dodintet,dodecahedron,tetrahedron,91,22.70910+,22.7091058516241,22.709105361726,,18.08719,0.5053,,,True,True,False,records/dodintet/dodintet_n91.json
+dodintet_n88,dodintet,dodecahedron,tetrahedron,88,22.41346+,22.4134630098027,22.413462071187,,17.88620,0.5082,,,True,True,False,records/dodintet/dodintet_n88.json
+dodintet_n89,dodintet,dodecahedron,tetrahedron,89,22.41346+,22.4134630098027,22.413462071187,,17.95370,0.5140,,,True,True,False,records/dodintet/dodintet_n89.json
+dodintet_n90,dodintet,dodecahedron,tetrahedron,90,22.60233+,22.6023313394157,22.602330403853,,18.02069,0.5068,,,True,True,False,records/dodintet/dodintet_n90.json
+dodintet_n91,dodintet,dodecahedron,tetrahedron,91,22.60233+,22.6023313394157,22.602330404512,,18.08719,0.5125,,,True,True,False,records/dodintet/dodintet_n91.json
 dodintet_n92,dodintet,dodecahedron,tetrahedron,92,22.70911+,22.7091141799852,22.709113690087,,18.15320,0.5108,,,True,True,False,records/dodintet/dodintet_n92.json
 dodintet_n93,dodintet,dodecahedron,tetrahedron,93,22.73639+,22.7363966186802,22.736396128782,,18.21874,0.5145,,,True,True,False,records/dodintet/dodintet_n93.json
 dodintet_n94,dodintet,dodecahedron,tetrahedron,94,22.73639+,22.7363966575102,22.736396167612,,18.28380,0.5200,,,True,True,False,records/dodintet/dodintet_n94.json
@@ -2014,7 +2014,7 @@ dodincub_n33,dodincub,dodecahedron,cube,33,7.87118+,7.8711822493146,7.8711820493
 dodincub_n34,dodincub,dodecahedron,cube,34,8.08419+,8.0841991947253,8.084198994725,,6.38697,0.4931,,,True,True,False,records/dodincub/dodincub_n34.json
 dodincub_n35,dodincub,dodecahedron,cube,35,8.11393+,8.1139321842495,8.113931984249,,6.44898,0.5021,,,True,True,False,records/dodincub/dodincub_n35.json
 dodincub_n36,dodincub,dodecahedron,cube,36,8.17562+,8.1756229587357,8.175622758736,,6.50983,0.5048,,,True,True,False,records/dodincub/dodincub_n36.json
-dodincub_n37,dodincub,dodecahedron,cube,37,8.34314+,8.3431448135197,8.343144728023,,6.56955,0.4882,,,True,True,False,records/dodincub/dodincub_n37.json
+dodincub_n37,dodincub,dodecahedron,cube,37,8.32196+,8.321969966984,8.321969591146,,6.56955,0.4920,,,True,True,False,records/dodincub/dodincub_n37.json
 dodincub_n38,dodincub,dodecahedron,cube,38,8.37965+,8.379653539382,8.379653459384,,6.62821,0.4949,,,True,True,False,records/dodincub/dodincub_n38.json
 dodincub_n39,dodincub,dodecahedron,cube,39,8.40146+,8.4014616495211,8.401461587651,,6.68585,0.5040,,,True,True,False,records/dodincub/dodincub_n39.json
 dodincub_n40,dodincub,dodecahedron,cube,40,8.43521+,8.4352115636734,8.435211502232,,6.74251,0.5107,,,True,True,False,records/dodincub/dodincub_n40.json
@@ -2044,7 +2044,7 @@ dodincub_n63,dodincub,dodecahedron,cube,63,9.09017+,9.0901714381767,9.0901712381
 dodincub_n64,dodincub,dodecahedron,cube,64,9.42184+,9.4218430602866,9.421842860287,,7.88609,0.5864,,,True,True,False,records/dodincub/dodincub_n64.json
 dodincub_n65,dodincub,dodecahedron,cube,65,9.42184+,9.4218430602866,9.421842860287,,7.92695,0.5955,,,True,True,False,records/dodincub/dodincub_n65.json
 dodincub_n66,dodincub,dodecahedron,cube,66,9.42184+,9.4218430603345,9.421842860334,,7.96740,0.6047,,,True,True,False,records/dodincub/dodincub_n66.json
-dodincub_n67,dodincub,dodecahedron,cube,67,9.95618+,9.9561868503424,9.956186650342,,8.00744,0.5202,,,True,True,False,records/dodincub/dodincub_n67.json
+dodincub_n67,dodincub,dodecahedron,cube,67,9.76422+,9.7642234045676,9.764223001503,,8.00744,0.5515,,,True,True,False,records/dodincub/dodincub_n67.json
 dodincub_n68,dodincub,dodecahedron,cube,68,9.95618+,9.956186933686,9.956186733686,,8.04708,0.5280,,,True,True,False,records/dodincub/dodincub_n68.json
 dodincub_n69,dodincub,dodecahedron,cube,69,9.95713+,9.9571319710468,9.957131771047,,8.08633,0.5356,,,True,True,False,records/dodincub/dodincub_n69.json
 dodincub_n70,dodincub,dodecahedron,cube,70,9.96062+,9.9606273313295,9.960627131329,,8.12521,0.5428,,,True,True,False,records/dodincub/dodincub_n70.json
@@ -2058,8 +2058,8 @@ dodincub_n77,dodincub,dodecahedron,cube,77,10.24027+,10.2402740437437,10.2402738
 dodincub_n78,dodincub,dodecahedron,cube,78,10.25773+,10.2577370409213,10.257736944597,,8.42365,0.5538,,,True,True,False,records/dodincub/dodincub_n78.json
 dodincub_n79,dodincub,dodecahedron,cube,79,10.25884+,10.2588424829706,10.258842282971,,8.45949,0.5607,,,True,True,False,records/dodincub/dodincub_n79.json
 dodincub_n80,dodincub,dodecahedron,cube,80,10.25996+,10.2599612537726,10.259961159950,,8.49504,0.5676,,,True,True,False,records/dodincub/dodincub_n80.json
-dodincub_n81,dodincub,dodecahedron,cube,81,10.43363+,10.4336317234274,10.433631557919,,8.53028,0.5465,,,True,True,True,records/dodincub/dodincub_n81.json
-dodincub_n82,dodincub,dodecahedron,cube,82,10.43363+,10.4336317234274,10.433631634731,,8.56525,0.5532,,,True,True,False,records/dodincub/dodincub_n82.json
+dodincub_n81,dodincub,dodecahedron,cube,81,10.42362+,10.423627931717,10.423627504078,,8.53028,0.5481,,,True,True,False,records/dodincub/dodincub_n81.json
+dodincub_n82,dodincub,dodecahedron,cube,82,10.42362+,10.423627931717,10.423627504078,,8.56525,0.5548,,,True,True,False,records/dodincub/dodincub_n82.json
 dodincub_n83,dodincub,dodecahedron,cube,83,10.45199+,10.4519974606662,10.451997260666,,8.59992,0.5570,,,True,True,False,records/dodincub/dodincub_n83.json
 dodincub_n84,dodincub,dodecahedron,cube,84,10.45748+,10.4574872248602,10.457487024860,,8.63432,0.5629,,,True,True,False,records/dodincub/dodincub_n84.json
 dodincub_n85,dodincub,dodecahedron,cube,85,10.45944+,10.4594433515048,10.459443151505,,8.66845,0.5692,,,True,True,False,records/dodincub/dodincub_n85.json
@@ -2212,9 +2212,9 @@ icointet_n33,icointet,icosahedron,tetrahedron,33,10.32562+,10.3256213051221,10.3
 icointet_n34,icointet,icosahedron,tetrahedron,34,10.32562+,10.3256213051221,10.325620815224,7√2/2 + 17√10/10,8.56998,0.5717,,,True,True,False,records/icointet/icointet_n34.json
 icointet_n35,icointet,icosahedron,tetrahedron,35,10.32562+,10.3256213051221,10.325620815224,7√2/2 + 17√10/10,8.65319,0.5885,,,True,True,False,records/icointet/icointet_n35.json
 icointet_n36,icointet,icosahedron,tetrahedron,36,11.06816+,11.0681695475091,11.068169057611,,8.73483,0.4915,,,True,True,False,records/icointet/icointet_n36.json
-icointet_n37,icointet,icosahedron,tetrahedron,37,11.27671+,11.276714246683,11.276713756785,,8.81497,0.4777,,,True,True,False,records/icointet/icointet_n37.json
-icointet_n38,icointet,icosahedron,tetrahedron,38,11.53251+,11.5325146492037,11.532514159306,,8.89368,0.4586,,,True,True,False,records/icointet/icointet_n38.json
-icointet_n39,icointet,icosahedron,tetrahedron,39,11.53258+,11.5325839467365,11.532583456839,,8.97102,0.4707,,,True,True,False,records/icointet/icointet_n39.json
+icointet_n37,icointet,icosahedron,tetrahedron,37,11.20604+,11.2060471355409,11.206046248502,,8.81497,0.4867,,,True,True,False,records/icointet/icointet_n37.json
+icointet_n38,icointet,icosahedron,tetrahedron,38,11.20604+,11.2060471355411,11.206046248502,,8.89368,0.4999,,,True,True,False,records/icointet/icointet_n38.json
+icointet_n39,icointet,icosahedron,tetrahedron,39,11.32534+,11.3253442219486,11.325343328596,,8.97102,0.4970,,,True,True,False,records/icointet/icointet_n39.json
 icointet_n40,icointet,icosahedron,tetrahedron,40,11.54246+,11.5424676707192,11.542467180821,,9.04705,0.4815,,,True,True,False,records/icointet/icointet_n40.json
 icointet_n41,icointet,icosahedron,tetrahedron,41,11.55388+,11.5538878151605,11.553887325263,,9.12182,0.4921,,,True,True,False,records/icointet/icointet_n41.json
 icointet_n42,icointet,icosahedron,tetrahedron,42,11.57114+,11.5711498147482,11.571149324850,,9.19538,0.5019,,,True,True,False,records/icointet/icointet_n42.json
@@ -2235,14 +2235,14 @@ icointet_n56,icointet,icosahedron,tetrahedron,56,11.98141+,11.9814117155172,11.9
 icointet_n57,icointet,icosahedron,tetrahedron,57,12.47080+,12.4708081489947,12.470807659097,,10.18072,0.5441,,,True,True,False,records/icointet/icointet_n57.json
 icointet_n58,icointet,icosahedron,tetrahedron,58,12.65196+,12.6519698944682,12.651969404570,,10.23991,0.5302,,,True,True,False,records/icointet/icointet_n58.json
 icointet_n59,icointet,icosahedron,tetrahedron,59,12.69337+,12.6933739834551,12.693373493557,,10.29842,0.5340,,,True,True,False,records/icointet/icointet_n59.json
-icointet_n60,icointet,icosahedron,tetrahedron,60,12.84461+,12.8446199057488,12.844619415851,,10.35628,0.5241,,,True,True,False,records/icointet/icointet_n60.json
+icointet_n60,icointet,icosahedron,tetrahedron,60,12.82555+,12.8255555048863,12.825554532426,,10.35628,0.5265,,,True,True,False,records/icointet/icointet_n60.json
 icointet_n61,icointet,icosahedron,tetrahedron,61,12.87464+,12.8746406308646,12.874639535821,,10.41350,0.5292,,,True,True,False,records/icointet/icointet_n61.json
 icointet_n62,icointet,icosahedron,tetrahedron,62,12.95311+,12.9531118739324,12.953111384034,,10.47010,0.5281,,,True,True,False,records/icointet/icointet_n62.json
 icointet_n63,icointet,icosahedron,tetrahedron,63,13.03766+,13.0376679478682,13.037667457970,,10.52609,0.5263,,,True,True,False,records/icointet/icointet_n63.json
 icointet_n64,icointet,icosahedron,tetrahedron,64,13.13165+,13.1316534968665,13.131653006968,,10.58149,0.5232,,,True,True,False,records/icointet/icointet_n64.json
-icointet_n65,icointet,icosahedron,tetrahedron,65,13.40261+,13.4026120784658,13.402611588568,,10.63632,0.4998,,,True,True,False,records/icointet/icointet_n65.json
-icointet_n66,icointet,icosahedron,tetrahedron,66,13.40533+,13.40533894225,13.405338452352,,10.69058,0.5072,,,True,True,False,records/icointet/icointet_n66.json
-icointet_n67,icointet,icosahedron,tetrahedron,67,13.43531+,13.4353139331776,13.435313443280,,10.74431,0.5114,,,True,True,False,records/icointet/icointet_n67.json
+icointet_n65,icointet,icosahedron,tetrahedron,65,13.27074+,13.2707436549176,13.270742659043,,10.63632,0.5149,,,True,True,False,records/icointet/icointet_n65.json
+icointet_n66,icointet,icosahedron,tetrahedron,66,13.27074+,13.2707436549176,13.270742659048,,10.69058,0.5228,,,True,True,False,records/icointet/icointet_n66.json
+icointet_n67,icointet,icosahedron,tetrahedron,67,13.32077+,13.3207703279079,13.320769328944,,10.74431,0.5247,,,True,True,False,records/icointet/icointet_n67.json
 icointet_n68,icointet,icosahedron,tetrahedron,68,13.46297+,13.4629732629352,13.462972133363,,10.79750,0.5159,,,True,True,False,records/icointet/icointet_n68.json
 icointet_n69,icointet,icosahedron,tetrahedron,69,13.48445+,13.484452837279,13.484452347381,,10.85017,0.5210,,,True,True,False,records/icointet/icointet_n69.json
 icointet_n70,icointet,icosahedron,tetrahedron,70,13.49044+,13.4904443601896,13.490443870292,,10.90233,0.5278,,,True,True,False,records/icointet/icointet_n70.json
@@ -2263,17 +2263,17 @@ icointet_n84,icointet,icosahedron,tetrahedron,84,13.63720+,13.6372021259123,13.6
 icointet_n85,icointet,icosahedron,tetrahedron,85,14.10143+,14.1014327960161,14.101432306118,,11.63125,0.5612,,,True,True,False,records/icointet/icointet_n85.json
 icointet_n86,icointet,icosahedron,tetrahedron,86,14.20780+,14.207806609574,14.207805433176,,11.67669,0.5551,,,True,True,False,records/icointet/icointet_n86.json
 icointet_n87,icointet,icosahedron,tetrahedron,87,14.29567+,14.2956763669218,14.295675877024,,11.72177,0.5513,,,True,True,False,records/icointet/icointet_n87.json
-icointet_n88,icointet,icosahedron,tetrahedron,88,14.65851+,14.658514769993,14.658514280095,,11.76651,0.5172,,,True,True,False,records/icointet/icointet_n88.json
-icointet_n89,icointet,icosahedron,tetrahedron,89,14.71485+,14.7148556616961,14.714855171798,,11.81091,0.5171,,,True,True,False,records/icointet/icointet_n89.json
-icointet_n90,icointet,icosahedron,tetrahedron,90,14.71667+,14.7166775649062,14.716677075008,,11.85498,0.5227,,,True,True,False,records/icointet/icointet_n90.json
-icointet_n91,icointet,icosahedron,tetrahedron,91,14.72998+,14.7299825212873,14.729981301829,,11.89873,0.5271,,,True,True,False,records/icointet/icointet_n91.json
-icointet_n92,icointet,icosahedron,tetrahedron,92,14.79454+,14.7945430135911,14.794542523693,,11.94215,0.5259,,,True,True,False,records/icointet/icointet_n92.json
+icointet_n88,icointet,icosahedron,tetrahedron,88,14.58055+,14.5805571601548,14.580556094586,,11.76651,0.5256,,,True,True,False,records/icointet/icointet_n88.json
+icointet_n89,icointet,icosahedron,tetrahedron,89,14.58055+,14.5805571602259,14.580556094586,,11.81091,0.5315,,,True,True,False,records/icointet/icointet_n89.json
+icointet_n90,icointet,icosahedron,tetrahedron,90,14.68479+,14.6847982637907,14.684797192648,,11.85498,0.5261,,,True,True,True,records/icointet/icointet_n90.json
+icointet_n91,icointet,icosahedron,tetrahedron,91,14.68479+,14.6847982637907,14.684797192648,,11.89873,0.5320,,,True,True,False,records/icointet/icointet_n91.json
+icointet_n92,icointet,icosahedron,tetrahedron,92,14.68479+,14.6847982637908,14.684797192648,,11.94215,0.5378,,,True,True,False,records/icointet/icointet_n92.json
 icointet_n93,icointet,icosahedron,tetrahedron,93,14.79454+,14.7945430135911,14.794542523693,,11.98527,0.5317,,,True,True,False,records/icointet/icointet_n93.json
 icointet_n94,icointet,icosahedron,tetrahedron,94,14.80316+,14.8031644236703,14.803163933772,,12.02807,0.5364,,,True,True,False,records/icointet/icointet_n94.json
-icointet_n95,icointet,icosahedron,tetrahedron,95,15.08052+,15.0805205461656,15.080520056268,,12.07058,0.5128,,,True,True,False,records/icointet/icointet_n95.json
-icointet_n96,icointet,icosahedron,tetrahedron,96,15.08507+,15.0850750798879,15.085074589990,,12.11278,0.5177,,,True,True,False,records/icointet/icointet_n96.json
-icointet_n97,icointet,icosahedron,tetrahedron,97,15.20509+,15.205096000534,15.205095510636,,12.15469,0.5108,,,True,True,False,records/icointet/icointet_n97.json
-icointet_n98,icointet,icosahedron,tetrahedron,98,15.20509+,15.205096000534,15.205095510636,,12.19632,0.5161,,,True,True,False,records/icointet/icointet_n98.json
+icointet_n95,icointet,icosahedron,tetrahedron,95,14.92031+,14.9203198604486,14.920318776826,,12.07058,0.5295,,,True,True,False,records/icointet/icointet_n95.json
+icointet_n96,icointet,icosahedron,tetrahedron,96,14.92031+,14.9203198604486,14.920318776826,,12.11278,0.5351,,,True,True,False,records/icointet/icointet_n96.json
+icointet_n97,icointet,icosahedron,tetrahedron,97,14.92031+,14.9203198604486,14.920318776826,,12.15469,0.5406,,,True,True,False,records/icointet/icointet_n97.json
+icointet_n98,icointet,icosahedron,tetrahedron,98,14.92031+,14.9203198604486,14.920318776826,,12.19632,0.5462,,,True,True,False,records/icointet/icointet_n98.json
 icointet_n99,icointet,icosahedron,tetrahedron,99,15.22384+,15.2238451674207,15.223844677523,,12.23766,0.5194,,,True,True,False,records/icointet/icointet_n99.json
 icointet_n100,icointet,icosahedron,tetrahedron,100,15.22384+,15.2238451674207,15.223844677523,,12.27873,0.5247,,,True,True,False,records/icointet/icointet_n100.json
 icoincub_n02,icoincub,icosahedron,cube,2,2.49071+,2.4907122427351,2.490712042735,1 + 2√5/3,1.63409,0.2824,,,True,True,False,records/icoincub/icoincub_n02.json
@@ -2310,14 +2310,14 @@ icoincub_n32,icoincub,icosahedron,cube,32,5.10874+,5.1087468718922,5.10874667189
 icoincub_n33,icoincub,icosahedron,cube,33,5.10874+,5.1087468718922,5.108746671892,5/2 + 7√5/6,4.16009,0.5400,,,True,True,False,records/icoincub/icoincub_n33.json
 icoincub_n34,icoincub,icosahedron,cube,34,5.10874+,5.1087468718922,5.108746671892,5/2 + 7√5/6,4.20169,0.5563,,,True,True,False,records/icoincub/icoincub_n34.json
 icoincub_n35,icoincub,icosahedron,cube,35,5.10874+,5.1087468718922,5.108746671892,5/2 + 7√5/6,4.24249,0.5727,,,True,True,False,records/icoincub/icoincub_n35.json
-icoincub_n36,icoincub,icosahedron,cube,36,5.39949+,5.3994969300368,5.399496730037,(-153 - 57√5 + 76√10 + 204√2)/46,4.28251,0.4989,,,True,True,False,records/icoincub/icoincub_n36.json
+icoincub_n36,icoincub,icosahedron,cube,36,5.36568+,5.3656894519487,5.365689050011,,4.28251,0.5084,,,True,True,False,records/icoincub/icoincub_n36.json
 icoincub_n37,icoincub,icosahedron,cube,37,5.39949+,5.3994969300368,5.399496730037,(-153 - 57√5 + 76√10 + 204√2)/46,4.32181,0.5128,,,True,True,False,records/icoincub/icoincub_n37.json
 icoincub_n38,icoincub,icosahedron,cube,38,5.39949+,5.3994969300368,5.399496730037,(-153 - 57√5 + 76√10 + 204√2)/46,4.36040,0.5266,,,True,True,False,records/icoincub/icoincub_n38.json
 icoincub_n39,icoincub,icosahedron,cube,39,5.39949+,5.3994969300368,5.399496730037,(-153 - 57√5 + 76√10 + 204√2)/46,4.39831,0.5405,,,True,True,False,records/icoincub/icoincub_n39.json
 icoincub_n40,icoincub,icosahedron,cube,40,5.39949+,5.3994969300368,5.399496730037,(-153 - 57√5 + 76√10 + 204√2)/46,4.43559,0.5544,,,True,True,False,records/icoincub/icoincub_n40.json
-icoincub_n41,icoincub,icosahedron,cube,41,5.64966+,5.649661557608,5.649661357608,,4.47225,0.4960,,,True,True,False,records/icoincub/icoincub_n41.json
-icoincub_n42,icoincub,icosahedron,cube,42,5.65144+,5.6514474623452,5.651447262345,,4.50832,0.5076,,,True,True,False,records/icoincub/icoincub_n42.json
-icoincub_n43,icoincub,icosahedron,cube,43,5.65208+,5.6520857197673,5.652085519767,,4.54382,0.5196,,,True,True,False,records/icoincub/icoincub_n43.json
+icoincub_n41,icoincub,icosahedron,cube,41,5.57954+,5.5795477449321,5.579547324584,,4.47225,0.5150,,,True,True,False,records/icoincub/icoincub_n41.json
+icoincub_n42,icoincub,icosahedron,cube,42,5.59135+,5.5913578211892,5.591357408036,,4.50832,0.5242,,,True,True,False,records/icoincub/icoincub_n42.json
+icoincub_n43,icoincub,icosahedron,cube,43,5.63166+,5.6316641462665,5.631663728201,,4.54382,0.5252,,,True,True,False,records/icoincub/icoincub_n43.json
 icoincub_n44,icoincub,icosahedron,cube,44,5.65269+,5.6526928322614,5.652692632261,,4.57877,0.5315,,,True,True,False,records/icoincub/icoincub_n44.json
 icoincub_n45,icoincub,icosahedron,cube,45,5.65270+,5.6527068953021,5.652706695302,,4.61320,0.5435,,,True,True,False,records/icoincub/icoincub_n45.json
 icoincub_n46,icoincub,icosahedron,cube,46,5.98142+,5.9814254790168,5.981425279017,4√5/3 + 3,4.64712,0.4690,,,True,True,False,records/icoincub/icoincub_n46.json
@@ -2329,8 +2329,8 @@ icoincub_n51,icoincub,icosahedron,cube,51,5.98142+,5.9814254790168,5.98142527901
 icoincub_n52,icoincub,icosahedron,cube,52,5.98142+,5.9814254790168,5.981425279017,4√5/3 + 3,4.84097,0.5301,,,True,True,False,records/icoincub/icoincub_n52.json
 icoincub_n53,icoincub,icosahedron,cube,53,5.98142+,5.9814254790168,5.981425279017,4√5/3 + 3,4.87181,0.5403,,,True,True,False,records/icoincub/icoincub_n53.json
 icoincub_n54,icoincub,icosahedron,cube,54,5.98142+,5.9814254790168,5.981425279017,4√5/3 + 3,4.90226,0.5505,,,True,True,False,records/icoincub/icoincub_n54.json
-icoincub_n55,icoincub,icosahedron,cube,55,6.13446+,6.1344664253277,6.134466225328,,4.93233,0.5198,,,True,True,False,records/icoincub/icoincub_n55.json
-icoincub_n56,icoincub,icosahedron,cube,56,6.16740+,6.1674089078861,6.167408707886,,4.96204,0.5208,,,True,True,False,records/icoincub/icoincub_n56.json
+icoincub_n55,icoincub,icosahedron,cube,55,6.07326+,6.0732615622849,6.073261120847,,4.93233,0.5357,,,True,True,False,records/icoincub/icoincub_n55.json
+icoincub_n56,icoincub,icosahedron,cube,56,6.07326+,6.0732615622849,6.073261120847,,4.96204,0.5454,,,True,True,False,records/icoincub/icoincub_n56.json
 icoincub_n57,icoincub,icosahedron,cube,57,6.19618+,6.1961825269424,6.196182326942,,4.99141,0.5228,,,True,True,False,records/icoincub/icoincub_n57.json
 icoincub_n58,icoincub,icosahedron,cube,58,6.20438+,6.2043852533654,6.204385053365,,5.02043,0.5298,,,True,True,False,records/icoincub/icoincub_n58.json
 icoincub_n59,icoincub,icosahedron,cube,59,6.23949+,6.2394996299663,6.239499429966,,5.04912,0.5299,,,True,True,False,records/icoincub/icoincub_n59.json
@@ -2341,7 +2341,7 @@ icoincub_n63,icoincub,icosahedron,cube,63,6.28717+,6.2871748237587,6.28717462375
 icoincub_n64,icoincub,icosahedron,cube,64,6.28767+,6.2876707752578,6.287670575258,,5.18790,0.5617,,,True,True,False,records/icoincub/icoincub_n64.json
 icoincub_n65,icoincub,icosahedron,cube,65,6.29554+,6.2955497342421,6.295549534242,,5.21478,0.5683,,,True,True,False,records/icoincub/icoincub_n65.json
 icoincub_n66,icoincub,icosahedron,cube,66,6.29591+,6.2959105918302,6.295910391830,,5.24138,0.5770,,,True,True,False,records/icoincub/icoincub_n66.json
-icoincub_n67,icoincub,icosahedron,cube,67,6.49648+,6.4964830933716,6.496482893372,(-316 - 116√5 + 145√10 + 395√2)/68,5.26772,0.5331,,,True,True,False,records/icoincub/icoincub_n67.json
+icoincub_n67,icoincub,icosahedron,cube,67,6.42200+,6.4220085167879,6.422008051815,,5.26772,0.5519,,,True,True,False,records/icoincub/icoincub_n67.json
 icoincub_n68,icoincub,icosahedron,cube,68,6.49648+,6.4964830933716,6.496482893372,(-316 - 116√5 + 145√10 + 395√2)/68,5.29380,0.5411,,,True,True,False,records/icoincub/icoincub_n68.json
 icoincub_n69,icoincub,icosahedron,cube,69,6.49648+,6.4964830933716,6.496482893372,(-316 - 116√5 + 145√10 + 395√2)/68,5.31963,0.5490,,,True,True,False,records/icoincub/icoincub_n69.json
 icoincub_n70,icoincub,icosahedron,cube,70,6.49648+,6.4964830933716,6.496482893372,(-316 - 116√5 + 145√10 + 395√2)/68,5.34520,0.5570,,,True,True,False,records/icoincub/icoincub_n70.json
@@ -2371,9 +2371,9 @@ icoincub_n93,icoincub,icosahedron,cube,93,7.10777+,7.1077703487127,7.10777014871
 icoincub_n94,icoincub,icosahedron,cube,94,7.12951+,7.1295107895802,7.129510589580,,5.89713,0.5659,,,True,True,False,records/icoincub/icoincub_n94.json
 icoincub_n95,icoincub,icosahedron,cube,95,7.12963+,7.1296336904458,7.129633490446,,5.91797,0.5719,,,True,True,False,records/icoincub/icoincub_n95.json
 icoincub_n96,icoincub,icosahedron,cube,96,7.13115+,7.1311560150827,7.131155815083,,5.93866,0.5775,,,True,True,False,records/icoincub/icoincub_n96.json
-icoincub_n97,icoincub,icosahedron,cube,97,7.25397+,7.2539731391562,7.253972939156,,5.95921,0.5544,,,True,True,False,records/icoincub/icoincub_n97.json
+icoincub_n97,icoincub,icosahedron,cube,97,7.22327+,7.2232759844872,7.223275482078,,5.95921,0.5615,,,True,True,False,records/icoincub/icoincub_n97.json
 icoincub_n98,icoincub,icosahedron,cube,98,7.27372+,7.273729947402,7.273729747402,,5.97962,0.5556,,,True,True,False,records/icoincub/icoincub_n98.json
-icoincub_n99,icoincub,icosahedron,cube,99,7.30368+,7.3036807562014,7.303680556201,,5.99989,0.5544,,,True,True,False,records/icoincub/icoincub_n99.json
+icoincub_n99,icoincub,icosahedron,cube,99,7.28147+,7.2814719357463,7.281471430367,,5.99989,0.5595,,,True,True,False,records/icoincub/icoincub_n99.json
 icoincub_n100,icoincub,icosahedron,cube,100,7.30639+,7.3063937869853,7.306393586985,,6.02002,0.5594,,,True,True,False,records/icoincub/icoincub_n100.json
 icoinoct_n02,icoinoct,icosahedron,octahedron,2,2.99535+,2.9953527081171,2.995352463168,√2 + √10/2,2.09963,0.3444,,,True,True,False,records/icoinoct/icoinoct_n02.json
 icoinoct_n03,icoinoct,icosahedron,octahedron,3,3.34890+,3.3489061273121,3.348905882363,√10/2 + 5√2/4,2.40348,0.3697,,,True,True,False,records/icoinoct/icoinoct_n03.json
@@ -2403,13 +2403,13 @@ icoinoct_n26,icoinoct,icosahedron,octahedron,26,6.18575+,6.1857552959153,6.18575
 icoinoct_n27,icoinoct,icosahedron,octahedron,27,6.26450+,6.2645060138032,6.264505768928,,4.99944,0.5083,,,True,True,False,records/icoinoct/icoinoct_n27.json
 icoinoct_n28,icoinoct,icosahedron,octahedron,28,6.31589+,6.3158919038032,6.315891658916,,5.06041,0.5143,,,True,True,False,records/icoinoct/icoinoct_n28.json
 icoinoct_n29,icoinoct,icosahedron,octahedron,29,6.38541+,6.3854137242606,6.385413479312,,5.11995,0.5155,,,True,True,False,records/icoinoct/icoinoct_n29.json
-icoinoct_n30,icoinoct,icosahedron,octahedron,30,6.46623+,6.4662389223249,6.466238677376,,5.17814,0.5135,,,True,True,False,records/icoinoct/icoinoct_n30.json
+icoinoct_n30,icoinoct,icosahedron,octahedron,30,6.46260+,6.4626092911083,6.462608802094,,5.17814,0.5144,,,True,True,False,records/icoinoct/icoinoct_n30.json
 icoinoct_n31,icoinoct,icosahedron,octahedron,31,6.52898+,6.5289847670324,6.528984522083,,5.23505,0.5155,,,True,True,False,records/icoinoct/icoinoct_n31.json
 icoinoct_n32,icoinoct,icosahedron,octahedron,32,6.52898+,6.5289847670324,6.528984522083,,5.29074,0.5321,,,True,True,False,records/icoinoct/icoinoct_n32.json
-icoinoct_n33,icoinoct,icosahedron,octahedron,33,6.78784+,6.7878435442797,6.787843299331,11·(√10 + 3√2)/12,5.34529,0.4883,,,True,True,False,records/icoinoct/icoinoct_n33.json
-icoinoct_n34,icoinoct,icosahedron,octahedron,34,6.79551+,6.7955129186421,6.795512673693,,5.39875,0.5014,,,True,True,False,records/icoinoct/icoinoct_n34.json
-icoinoct_n35,icoinoct,icosahedron,octahedron,35,6.79551+,6.7955129186421,6.795512673693,,5.45117,0.5162,,,True,True,False,records/icoinoct/icoinoct_n35.json
-icoinoct_n36,icoinoct,icosahedron,octahedron,36,6.80809+,6.8080924448207,6.808092200052,,5.50260,0.5280,,,True,True,False,records/icoinoct/icoinoct_n36.json
+icoinoct_n33,icoinoct,icosahedron,octahedron,33,6.70082+,6.7008255057113,6.700825004089,,5.34529,0.5076,,,True,True,True,records/icoinoct/icoinoct_n33.json
+icoinoct_n34,icoinoct,icosahedron,octahedron,34,6.70082+,6.7008255057113,6.700825004089,,5.39875,0.5230,,,True,True,False,records/icoinoct/icoinoct_n34.json
+icoinoct_n35,icoinoct,icosahedron,octahedron,35,6.74485+,6.7448538633969,6.744853359444,,5.45117,0.5279,,,True,True,False,records/icoinoct/icoinoct_n35.json
+icoinoct_n36,icoinoct,icosahedron,octahedron,36,6.75612+,6.7561251920377,6.756124687488,,5.50260,0.5403,,,True,True,False,records/icoinoct/icoinoct_n36.json
 icoinoct_n37,icoinoct,icosahedron,octahedron,37,6.81860+,6.8186015596932,6.818601314744,9√2/4 + 23√10/20,5.55308,0.5402,,,True,True,False,records/icoinoct/icoinoct_n37.json
 icoinoct_n38,icoinoct,icosahedron,octahedron,38,6.81860+,6.8186015596932,6.818601314744,9√2/4 + 23√10/20,5.60266,0.5548,,,True,True,False,records/icoinoct/icoinoct_n38.json
 icoinoct_n39,icoinoct,icosahedron,octahedron,39,6.81860+,6.8186015596932,6.818601314744,9√2/4 + 23√10/20,5.65139,0.5693,,,True,True,False,records/icoinoct/icoinoct_n39.json
@@ -2431,12 +2431,12 @@ icoinoct_n54,icoinoct,icosahedron,octahedron,54,7.73239+,7.7323991042847,7.73239
 icoinoct_n55,icoinoct,icosahedron,octahedron,55,7.76165+,7.7616506331409,7.761650387492,,6.33754,0.5444,,,True,True,False,records/icoinoct/icoinoct_n55.json
 icoinoct_n56,icoinoct,icosahedron,octahedron,56,7.79321+,7.7932128607047,7.793212615713,,6.37572,0.5476,,,True,True,False,records/icoinoct/icoinoct_n56.json
 icoinoct_n57,icoinoct,icosahedron,octahedron,57,7.81410+,7.8141077704467,7.814107525498,,6.41345,0.5529,,,True,True,False,records/icoinoct/icoinoct_n57.json
-icoinoct_n58,icoinoct,icosahedron,octahedron,58,7.99580+,7.9958057598048,7.995805514856,,6.45074,0.5251,,,True,True,False,records/icoinoct/icoinoct_n58.json
-icoinoct_n59,icoinoct,icosahedron,octahedron,59,7.99580+,7.9958057598048,7.995805514856,,6.48760,0.5342,,,True,True,False,records/icoinoct/icoinoct_n59.json
-icoinoct_n60,icoinoct,icosahedron,octahedron,60,7.99580+,7.9958057598048,7.995805514856,,6.52405,0.5432,,,True,True,False,records/icoinoct/icoinoct_n60.json
+icoinoct_n58,icoinoct,icosahedron,octahedron,58,7.92069+,7.9206940318871,7.920693465701,,6.45074,0.5402,,,True,True,False,records/icoinoct/icoinoct_n58.json
+icoinoct_n59,icoinoct,icosahedron,octahedron,59,7.95276+,7.9527654640883,7.952764896114,,6.48760,0.5429,,,True,True,False,records/icoinoct/icoinoct_n59.json
+icoinoct_n60,icoinoct,icosahedron,octahedron,60,7.99234+,7.9923450711196,7.992344501141,,6.52405,0.5439,,,True,True,False,records/icoinoct/icoinoct_n60.json
 icoinoct_n61,icoinoct,icosahedron,octahedron,61,8.00807+,8.0080758450087,8.008075600060,,6.56009,0.5497,,,True,True,False,records/icoinoct/icoinoct_n61.json
-icoinoct_n62,icoinoct,icosahedron,octahedron,62,8.20696+,8.2069618752046,8.206961628125,,6.59575,0.5191,,,True,True,False,records/icoinoct/icoinoct_n62.json
-icoinoct_n63,icoinoct,icosahedron,octahedron,63,8.22677+,8.2267768770479,8.226776641575,,6.63102,0.5237,,,True,True,False,records/icoinoct/icoinoct_n63.json
+icoinoct_n62,icoinoct,icosahedron,octahedron,62,8.06290+,8.0629022674376,8.062901690660,,6.59575,0.5474,,,True,True,False,records/icoinoct/icoinoct_n62.json
+icoinoct_n63,icoinoct,icosahedron,octahedron,63,8.08618+,8.0861818535826,8.086181278638,,6.63102,0.5515,,,True,True,False,records/icoinoct/icoinoct_n63.json
 icoinoct_n64,icoinoct,icosahedron,octahedron,64,8.23927+,8.2392774086826,8.239277151733,,6.66592,0.5296,,,True,True,False,records/icoinoct/icoinoct_n64.json
 icoinoct_n65,icoinoct,icosahedron,octahedron,65,8.26880+,8.268805723803,8.268805495259,,6.70046,0.5321,,,True,True,False,records/icoinoct/icoinoct_n65.json
 icoinoct_n66,icoinoct,icosahedron,octahedron,66,8.47414+,8.4741452357079,8.474144990778,,6.73465,0.5019,,,True,True,False,records/icoinoct/icoinoct_n66.json
@@ -2469,8 +2469,8 @@ icoinoct_n92,icoinoct,icosahedron,octahedron,92,9.25615+,9.2561504005341,9.25615
 icoinoct_n93,icoinoct,icosahedron,octahedron,93,9.25615+,9.2561504005341,9.256150155585,5·(√10 + 3√2)/4,7.55025,0.5427,,,True,True,False,records/icoinoct/icoinoct_n93.json
 icoinoct_n94,icoinoct,icosahedron,octahedron,94,9.25615+,9.2561504005341,9.256150155585,5·(√10 + 3√2)/4,7.57721,0.5486,,,True,True,False,records/icoinoct/icoinoct_n94.json
 icoinoct_n95,icoinoct,icosahedron,octahedron,95,9.25615+,9.2561504005341,9.256150155585,5·(√10 + 3√2)/4,7.60399,0.5544,,,True,True,False,records/icoinoct/icoinoct_n95.json
-icoinoct_n96,icoinoct,icosahedron,octahedron,96,9.32301+,9.323017703334,9.323017470217,,7.63057,0.5483,,,True,True,False,records/icoinoct/icoinoct_n96.json
+icoinoct_n96,icoinoct,icosahedron,octahedron,96,9.26426+,9.2642654184673,9.264264781170,,7.63057,0.5588,,,True,True,False,records/icoinoct/icoinoct_n96.json
 icoinoct_n97,icoinoct,icosahedron,octahedron,97,9.32753+,9.3275336437986,9.327533410018,,7.65698,0.5532,,,True,True,False,records/icoinoct/icoinoct_n97.json
 icoinoct_n98,icoinoct,icosahedron,octahedron,98,9.34470+,9.3447036671261,9.344703400064,,7.68320,0.5558,,,True,True,False,records/icoinoct/icoinoct_n98.json
-icoinoct_n99,icoinoct,icosahedron,octahedron,99,9.39246+,9.392462923481,9.392462653809,,7.70924,0.5530,,,True,True,False,records/icoinoct/icoinoct_n99.json
+icoinoct_n99,icoinoct,icosahedron,octahedron,99,9.38324+,9.3832420508083,9.383241407152,,7.70924,0.5546,,,True,True,False,records/icoinoct/icoinoct_n99.json
 icoinoct_n100,icoinoct,icosahedron,octahedron,100,9.41448+,9.4144825288725,9.414482284044,,7.73511,0.5546,,,True,True,False,records/icoinoct/icoinoct_n100.json

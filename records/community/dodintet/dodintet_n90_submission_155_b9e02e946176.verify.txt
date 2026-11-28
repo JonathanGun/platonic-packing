@@ -1,0 +1,2 @@
+dodintet_n90.json: 90 pieces, 281 near pairs tested; min wall gap 4.000001e-08, min pair separation 3.999998e-08
+VALID

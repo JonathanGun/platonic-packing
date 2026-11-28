@@ -59,7 +59,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 54 | [4.58195+](dodindod_n54.json) | 4.581956805313 |  | 3.77976 | 0.5614 | ![](dodindod_n54.png) |
 | 55 | [4.60857+](dodindod_n55.json) | 4.608574782555 |  | 3.80295 | 0.5619 | ![](dodindod_n55.png) |
 | 56 | [4.62072+](dodindod_n56.json) | 4.620722863278 |  | 3.82586 | 0.5676 | ![](dodindod_n56.png) |
-| 57 | [4.71358+](dodindod_n57.json) | 4.713584593887 |  | 3.84850 | 0.5443 | ![](dodindod_n57.png) |
+| 57 | [4.69385+](dodindod_n57.json) | 4.693858032552 |  | 3.84850 | 0.5512 | ![](dodindod_n57.png) |
 | 58 | [4.71488+](dodindod_n58.json) | 4.714885676809 |  | 3.87088 | 0.5534 | ![](dodindod_n58.png) |
 | 59 | [4.71510+](dodindod_n59.json) | 4.715103722957 |  | 3.89300 | 0.5628 | ![](dodindod_n59.png) |
 | 60 | [4.72419+](dodindod_n60.json) | 4.724199710207 |  | 3.91487 | 0.5691 | ![](dodindod_n60.png) |

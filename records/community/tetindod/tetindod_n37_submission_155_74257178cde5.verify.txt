@@ -1,0 +1,2 @@
+tetindod_n37.json: 37 pieces, 326 near pairs tested; min wall gap 2.000000e-08, min pair separation 1.904480e-08
+VALID

@@ -68,8 +68,8 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 63 | [1.87978+](tetinico_n63.json) | 1.879782863030 |  | 1.50416 | 0.5123 | ![](tetinico_n63.png) |
 | 64 | [1.88012+](tetinico_n64.json) | 1.880123133662 |  | 1.51207 | 0.5202 | ![](tetinico_n64.png) |
 | 65 | [1.91048+](tetinico_n65.json) | 1.910488413841 |  | 1.51991 | 0.5035 | ![](tetinico_n65.png) |
-| 66 | [1.92683+](tetinico_n66.json) | 1.926836865208 |  | 1.52766 | 0.4984 | ![](tetinico_n66.png) |
-| 67 | [1.94363+](tetinico_n67.json) | 1.943638136656 |  | 1.53534 | 0.4929 | ![](tetinico_n67.png) |
+| 66 | [1.91508+](tetinico_n66.json) | 1.915084282124 |  | 1.52766 | 0.5076 | ![](tetinico_n66.png) |
+| 67 | [1.91508+](tetinico_n67.json) | 1.915084282124 |  | 1.53534 | 0.5153 | ![](tetinico_n67.png) |
 | 68 | [1.94530+](tetinico_n68.json) | 1.945307229722 |  | 1.54294 | 0.4990 | ![](tetinico_n68.png) |
 | 69 | [1.94749+](tetinico_n69.json) | 1.947491952100 |  | 1.55047 | 0.5046 | ![](tetinico_n69.png) |
 | 70 | [1.95480+](tetinico_n70.json) | 1.954802953945 |  | 1.55792 | 0.5062 | ![](tetinico_n70.png) |

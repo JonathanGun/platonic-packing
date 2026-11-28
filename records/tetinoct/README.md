@@ -36,7 +36,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 31 | [2.51939+](tetinoct_n31.json) | 2.519390597158 |  | 1.97895 | 0.4846 | ![](tetinoct_n31.png) |
 | 32 | [2.53692+](tetinoct_n32.json) | 2.536922654061 |  | 2.00000 | 0.4900 | ![](tetinoct_n32.png) |
 | 33 | [2.55086+](tetinoct_n33.json) | 2.550864215458 |  | 2.02062 | 0.4970 | ![](tetinoct_n33.png) |
-| 34 | [2.60495+](tetinoct_n34.json) | 2.604956551650 |  | 2.04083 | 0.4809 | ![](tetinoct_n34.png) |
+| 34 | [2.56486+](tetinoct_n34.json) | 2.564867023881 |  | 2.04083 | 0.5038 | ![](tetinoct_n34.png) |
 | 35 | [2.60495+](tetinoct_n35.json) | 2.604956559697 |  | 2.06064 | 0.4950 | ![](tetinoct_n35.png) |
 | 36 | [2.60495+](tetinoct_n36.json) | 2.604956560829 |  | 2.08008 | 0.5091 | ![](tetinoct_n36.png) |
 | 37 | [2.63905+](tetinoct_n37.json) | 2.639056251544 |  | 2.09917 | 0.5033 | ![](tetinoct_n37.png) |

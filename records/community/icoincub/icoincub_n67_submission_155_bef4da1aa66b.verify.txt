@@ -1,0 +1,2 @@
+icoincub_n67.json: 67 pieces, 240 near pairs tested; min wall gap 1.981263e-08, min pair separation 1.901404e-08
+VALID

@@ -1,4 +1,4 @@
-96 unit icosahedra in a icosahedron of edge s = 5.6179864703769997
-min wall gap = 1.000000544593e-07
-min pair gap = 4.534427741065e-07
+96 unit icosahedra in a icosahedron of edge s = 5.5502545521612996
+min wall gap = 1.000000029450e-07
+min pair gap = 1.000000002804e-07
 VALID

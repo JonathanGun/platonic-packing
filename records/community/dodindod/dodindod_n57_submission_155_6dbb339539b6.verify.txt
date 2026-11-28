@@ -1,0 +1,2 @@
+dodindod_n57.json: 57 pieces, 184 near pairs tested; min wall gap 3.999966e-08, min pair separation 3.999998e-08
+VALID
