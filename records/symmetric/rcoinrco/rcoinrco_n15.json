@@ -3,180 +3,181 @@
  "piece": "rhombicuboctahedron",
  "container": "rhombicuboctahedron",
  "n": 15,
- "s": 3.02369,
- "s_plus": "3.02369+",
- "s_full": 3.0236934069142,
+ "s": 3.02368,
+ "s_plus": "3.02368+",
+ "s_full": 3.0236894414797,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 4.835669359104511e-06,
-  "min_wall_gap": 1.0000003225485443e-07
+  "min_pair_gap": 1.0500000005575494e-07,
+  "min_wall_gap": 1.0000001227083999e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-11-28",
  "pieces": [
   [
-   2.7072709388008982e-20,
-   -0.0011590631260988138,
+   2.7072086312416748e-20,
+   -0.0011590364503814565,
    -0.0,
    1.0,
    0.0,
    0.0,
-   1.6207457031869402e-34
+   0.0
   ],
   [
-   1.4888357537698513,
-   1.4888357537698516,
-   1.4888357537698513,
+   1.4888328363907264,
+   1.4888328363907268,
+   1.4888328363907264,
    1.0,
    -5.887846720064157e-17,
    3.1598731253258872e-18,
    -3.1598731253258865e-18
   ],
   [
-   -0.48571416002551676,
-   1.0010370099391208,
-   -2.442813934528525,
+   -0.4857128911373015,
+   1.001034691345248,
+   -2.4428091478257503,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -5.082947305185003e-133,
+   1.1856398393252451e-133,
+   1.3685420753038318e-132
   ],
   [
-   -0.9900010990047352,
-   0.9834773843872611,
-   2.442813934528525,
+   -0.989999082974864,
+   0.983475631853417,
+   2.4428091478257503,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -7.15966242456378e-134,
+   -1.0298344211211822e-132,
+   -7.710076579875561e-133
   ],
   [
-   2.442813934528525,
-   0.4595608059784534,
-   -0.9528118340237866,
+   2.4428091478257503,
+   0.4595599054674926,
+   -0.9528100266123454,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.0952398395310718e-132,
+   4.7861273428298845e-133,
+   -1.1044810373572137e-132
   ],
   [
-   0.46356790444465557,
-   -0.9771740132056339,
-   2.442813934528525,
+   0.4635667684371338,
+   -0.9771722276001046,
+   2.4428091478257503,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -2.2834101188429835e-133,
+   -1.1807435777230871e-133,
+   -4.056045192273772e-133
   ],
   [
-   -2.442813934528525,
-   0.9985144783860003,
-   -0.9856933079887472,
+   -2.4428091478257503,
+   0.9985125296644334,
+   -0.9856916936486797,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.0908813425815618e-133,
+   -4.9619496205145925e-133,
+   2.198903059761965e-133
   ],
   [
-   -0.946514378244008,
-   2.442813934528525,
-   0.4879300836270028,
+   -0.9465126582103675,
+   2.4428091478257503,
+   0.48792895293256416,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   3.3097391849960583e-133,
+   -7.76399276522137e-133,
+   -4.841629814535348e-134
   ],
   [
-   0.981986902072331,
-   -2.442813934528525,
-   -0.49675007095940216,
+   0.9819851258744187,
+   -2.4428091478257503,
+   -0.4967487306688484,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -7.170804929593184e-133,
+   3.657762074624392e-133,
+   2.0555231925664436e-133
   ],
   [
-   2.442813934528525,
-   -0.9940081974709375,
-   1.0078395635696085,
+   2.4428091478257503,
+   -0.994005962436834,
+   1.0078378163488475,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -1.1914413278430443e-132,
+   -1.3140079330990038e-133,
+   4.971254873345713e-133
   ],
   [
-   -1.4888357537698513,
-   -1.4888357537698516,
-   -1.4888357537698513,
+   -1.4888328363907264,
+   -1.4888328363907268,
+   -1.4888328363907264,
    1.0,
    -5.887846720064157e-17,
    3.1598731253258872e-18,
    -3.1598731253258865e-18
   ],
   [
-   -2.442813934528525,
-   -0.48256543213562747,
-   0.947447182532411,
+   -2.4428091478257503,
+   -0.48256419869014816,
+   0.9474452888622581,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -2.624620596926676e-133,
+   -2.4662065509179524e-133,
+   2.3565407149848286e-134
   ],
   [
-   0.9528118340237866,
-   -0.9746573970548619,
-   -2.442813934528525,
+   0.9528102742658371,
+   -0.9746558541171327,
+   -2.4428091478257503,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -4.730526332205158e-134,
+   -3.4402437103787304e-133,
+   9.752088180391887e-133
   ],
   [
-   -0.9888420358786366,
-   -2.442813934528525,
-   0.9466413921319162,
+   -0.988840386095833,
+   -2.4428091478257503,
+   0.9466394682264192,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   4.32446161394915e-133,
+   1.010345200893486e-133,
+   -7.858165771912953e-134
   ],
   [
-   1.0118466620358106,
-   2.442813934528525,
-   -0.9679292771364646,
+   1.0118446793184885,
+   2.4428091478257503,
+   -0.9679274204040991,
    1.0,
-   0.0,
-   0.0,
-   0.0
+   -8.46500919431759e-133,
+   3.791277024811404e-133,
+   4.7603338108946515e-133
   ]
  ],
  "record_id": "rcoinrco_n15",
  "title": "15 rhombicuboctahedra in a rhombicuboctahedron",
  "family": "archimedean",
  "source": {
-  "hash": "43b4224cafb920d7",
+  "hash": "728c7dba07605f9f",
   "clear": 1e-07,
-  "cap": 3.1213246754073
+  "cap": 3.1213205186638
  },
- "s_tight": 3.023693324071,
- "closed_form_conjecture": null,
+ "s_tight": 3.023689358637,
+ "closed_form_conjecture": "2/3 + 5\u221a2/3",
  "volume_lower_bound": 2.46621207433047,
- "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/20)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/151; refinement of the packing by PingYou Ltd)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Archimedean, Catalan, prism and antiprism solids, basin-hopping search and certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "community",
-  "lineage": "PingYou Ltd",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/20",
-  "submitted_by": "BuddenPing",
-  "record_file": "records/community/rcoinrco/rcoinrco_n15_submission_20_b0a754be4827.json"
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/rcoinrco/rcoinrco_n15_submission_151_727bf7cff650.json",
+  "refines": "PingYou Ltd"
  },
- "density": 0.542597764565804,
+ "density": 0.5425998993472608,
  "symmetrized": {
   "from": "records/rcoinrco/rcoinrco_n15.json",
-  "from_source_hash": "43b4224cafb920d7",
+  "from_source_hash": "728c7dba07605f9f",
   "container": "unchanged (same s_full)",
   "before": {
    "packing_group": 1,
