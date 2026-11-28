@@ -1,0 +1,2 @@
+ap5incub_n35.json: 35 pieces, 150 near pairs tested; min wall gap 2.000000e-08, min pair separation 1.999980e-08
+VALID

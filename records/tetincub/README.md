@@ -41,7 +41,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 36 | [2.04958+](tetincub_n36.json) | 2.049585606867 |  | 1.61887 | 0.4928 | ![](tetincub_n36.png) |
 | 37 | [2.04958+](tetincub_n37.json) | 2.049585609430 |  | 1.63372 | 0.5065 | ![](tetincub_n37.png) |
 | 38 | [2.05823+](tetincub_n38.json) | 2.058232513427 |  | 1.64831 | 0.5136 | ![](tetincub_n38.png) |
-| 39 | [2.10659+](tetincub_n39.json) | 2.106598693348 |  | 1.66264 | 0.4916 | ![](tetincub_n39.png) |
+| 39 | [2.10476+](tetincub_n39.json) | 2.104761637056 |  | 1.66264 | 0.4929 | ![](tetincub_n39.png) |
 | 40 | [2.10973+](tetincub_n40.json) | 2.109735600663 |  | 1.67674 | 0.5020 | ![](tetincub_n40.png) |
 | 41 | [2.10973+](tetincub_n41.json) | 2.109735600663 |  | 1.69059 | 0.5146 | ![](tetincub_n41.png) |
 | 42 | [2.12474+](tetincub_n42.json) | 2.124740332653 |  | 1.70423 | 0.5160 | ![](tetincub_n42.png) |
@@ -67,9 +67,9 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 62 | [2.43714+](tetincub_n62.json) | 2.437145610865 |  | 1.94048 | 0.5048 | ![](tetincub_n62.png) |
 | 63 | [2.44563+](tetincub_n63.json) | 2.445634576140 |  | 1.95085 | 0.5076 | ![](tetincub_n63.png) |
 | 64 | [2.44563+](tetincub_n64.json) | 2.445634576140 |  | 1.96112 | 0.5156 | ![](tetincub_n64.png) |
-| 65 | [2.47395+](tetincub_n65.json) | 2.473959568457 |  | 1.97128 | 0.5059 | ![](tetincub_n65.png) |
-| 66 | [2.50121+](tetincub_n66.json) | 2.501219574679 |  | 1.98134 | 0.4971 | ![](tetincub_n66.png) |
-| 67 | [2.51114+](tetincub_n67.json) | 2.511141117471 |  | 1.99130 | 0.4986 | ![](tetincub_n67.png) |
+| 65 | [2.45410+](tetincub_n65.json) | 2.454107549173 |  | 1.97128 | 0.5183 | ![](tetincub_n65.png) |
+| 66 | [2.45410+](tetincub_n66.json) | 2.454107549842 |  | 1.98134 | 0.5263 | ![](tetincub_n66.png) |
+| 67 | [2.48758+](tetincub_n67.json) | 2.487585487098 |  | 1.99130 | 0.5129 | ![](tetincub_n67.png) |
 | 68 | [2.51114+](tetincub_n68.json) | 2.511141117471 |  | 2.00116 | 0.5061 | ![](tetincub_n68.png) |
 | 69 | [2.51114+](tetincub_n69.json) | 2.511141117471 |  | 2.01092 | 0.5135 | ![](tetincub_n69.png) |
 | 70 | [2.53316+](tetincub_n70.json) | 2.533159919326 |  | 2.02059 | 0.5075 | ![](tetincub_n70.png) |

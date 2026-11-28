@@ -1,0 +1,2 @@
+tetincub_n65.json: 65 pieces, 671 near pairs tested; min wall gap 2.000000e-08, min pair separation 1.996930e-08
+VALID

@@ -1,4 +1,4 @@
-67 unit dodecahedra in a cube of edge s = 9.9561868503423998
-min wall gap = 1.000000198204e-07
-min pair gap = 6.681098169148e-07
+67 unit dodecahedra in a cube of edge s = 9.7642234045676002
+min wall gap = 1.000000393603e-07
+min pair gap = 9.999999983634e-08
 VALID

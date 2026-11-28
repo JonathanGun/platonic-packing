@@ -39,9 +39,9 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 34 | [1.01873+](tetindod_n34.json) | 1.018730686655 |  | 0.80563 | 0.4946 | ![](tetindod_n34.png) |
 | 35 | [1.03203+](tetindod_n35.json) | 1.032034484168 |  | 0.81345 | 0.4897 | ![](tetindod_n35.png) |
 | 36 | [1.03451+](tetindod_n36.json) | 1.034510632520 |  | 0.82113 | 0.5001 | ![](tetindod_n36.png) |
-| 37 | [1.06143+](tetindod_n37.json) | 1.061433574867 |  | 0.82866 | 0.4758 | ![](tetindod_n37.png) |
-| 38 | [1.06816+](tetindod_n38.json) | 1.068161397974 |  | 0.83606 | 0.4795 | ![](tetindod_n38.png) |
-| 39 | [1.07274+](tetindod_n39.json) | 1.072741334719 |  | 0.84333 | 0.4859 | ![](tetindod_n39.png) |
+| 37 | [1.05373+](tetindod_n37.json) | 1.053731219049 |  | 0.82866 | 0.4863 | ![](tetindod_n37.png) |
+| 38 | [1.05373+](tetindod_n38.json) | 1.053731219049 |  | 0.83606 | 0.4995 | ![](tetindod_n38.png) |
+| 39 | [1.07089+](tetindod_n39.json) | 1.070893420035 |  | 0.84333 | 0.4884 | ![](tetindod_n39.png) |
 | 40 | [1.07825+](tetindod_n40.json) | 1.078257922233 |  | 0.85048 | 0.4907 | ![](tetindod_n40.png) |
 | 41 | [1.07858+](tetindod_n41.json) | 1.078586756590 |  | 0.85751 | 0.5025 | ![](tetindod_n41.png) |
 | 42 | [1.07858+](tetindod_n42.json) | 1.078586756590 |  | 0.86442 | 0.5148 | ![](tetindod_n42.png) |

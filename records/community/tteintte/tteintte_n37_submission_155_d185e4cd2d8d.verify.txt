@@ -1,0 +1,2 @@
+tteintte_n37.json: 37 pieces, 142 near pairs tested; min wall gap 3.996881e-08, min pair separation 3.867753e-08
+VALID
