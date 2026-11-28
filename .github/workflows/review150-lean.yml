@@ -100,3 +100,36 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: 'heavy-${{ github.run_id }}-${{ matrix.shard }}', path: out, retention-days: 30}
+  next:
+    # chains the waves: starts the next wave while certificate checks remain and this wave made progress, then the
+    # assembly of the nineteen cases (review150-case); stops if a wave built nothing new
+    needs: [plan, shard]
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - name: Decide
+        env: {GH_TOKEN: '${{ github.token }}', PREP: '${{ inputs.prepare_run }}', PREV: '${{ inputs.prev_runs }}', THIS: '${{ github.run_id }}'}
+        run: |
+          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
+          : > before.txt; : > after.txt
+          for r in $PREV; do gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/a/$r || true; cat /tmp/a/$r/*/built-heavy.txt >> before.txt 2>/dev/null || true; done
+          gh run download "$THIS" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/a/$THIS || true
+          cat before.txt /tmp/a/$THIS/*/built-heavy.txt 2>/dev/null | sort -u > after.txt; sort -u before.txt -o before.txt
+          python3 pp/review/150/lean150.py plan cert/lean next.json after.txt
+          LEFT=$(python3 -c "import json; print(json.load(open('next.json'))['heavy_left'])")
+          echo "built before: $(wc -l < before.txt), after: $(wc -l < after.txt), left: $LEFT"
+          ALL="$(echo $PREV $THIS)"
+          if [ "$LEFT" = 0 ]; then
+            gh workflow run review150-case.yml -R "$GITHUB_REPOSITORY" -f prepare_run="$PREP" -f wave_runs="$ALL" && echo "started the case assembly"
+          elif [ "$(wc -l < after.txt)" -gt "$(wc -l < before.txt)" ]; then
+            gh workflow run review150-lean.yml -R "$GITHUB_REPOSITORY" -f prepare_run="$PREP" -f prev_runs="$ALL" && echo "started the next wave"
+          else
+            echo "no progress in this wave; stopping (see the shard logs)"; exit 1
+          fi
