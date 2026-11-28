@@ -1,0 +1,122 @@
+{
+ "about": "Record scales that have no expression in radicals, given exactly as an irreducible integer polynomial and a\nrational interval holding exactly one of its real roots (Alejandro's decision, #151 part 4, 28 Nov 2026).",
+ "entries": {
+  "tetintet_n02": {
+   "hash": "1b2cbefccff0595e",
+   "coeffs": [
+    "19",
+    "231",
+    "-1296",
+    "2528",
+    "-2112",
+    "576"
+   ],
+   "lo": "1.953564244561580702920",
+   "hi": "1.953564244561580702921",
+   "degree": 5,
+   "value": "1.953564244561580702920717120118231801788",
+   "radicals": false,
+   "galois": "S5",
+   "galois_checked_here": "S5 (transitive of prime degree with a transposition)",
+   "note": "also proved, with computer assistance, to be the minimal edge in #150 (Theorem 2.3)",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/community/tetintet/tetintet_n02_pingyou_20261013.json": {
+     "sha256": "23b47184c70fd3f4f1d5ff7fccec43563d1f9562a06d89d982e5ff7439f0b416",
+     "s_tight_computed": 1.9535643670360692
+    },
+    "records/external/tetintet/tetintet_n02_kamp.json": {
+     "sha256": "34e87d4a99b9e3b58a2329e233aed6ea98cf5bab55a2506cc77ec6d735cb9105",
+     "s_tight_computed": 1.9535643721080613
+    }
+   }
+  },
+  "tetinoct_n06": {
+   "hash": "7678ee97d5672a2a",
+   "coeffs": [
+    "27",
+    "6",
+    "0",
+    "4",
+    "-4",
+    "-16",
+    "8"
+   ],
+   "lo": "1.481860576332062446612",
+   "hi": "1.481860576332062446613",
+   "degree": 6,
+   "value": "1.481860576332062446612185148499494426875",
+   "radicals": false,
+   "galois": "S6",
+   "galois_checked_here": "S6 (2-transitive, hence primitive, with a transposition)",
+   "note": "",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/external/tetinoct/tetinoct_n06_kamp.json": {
+     "sha256": "e22224908782d37199acc70162a6a33705d0279e7ae2a8a2bce04caae2297bce",
+     "s_tight_computed": 1.481860775183568
+    }
+   }
+  },
+  "octinoct_n02": {
+   "hash": "3ef1dc812c8fd89c",
+   "coeffs": [
+    "318096",
+    "0",
+    "-149058216",
+    "0",
+    "-141094111",
+    "0",
+    "-64286316",
+    "0",
+    "40086230",
+    "0",
+    "-63585132",
+    "0",
+    "66450657",
+    "0",
+    "-12741864",
+    "0",
+    "-2033408",
+    "0",
+    "357888",
+    "0",
+    "36864"
+   ],
+   "lo": "1.933119581160600360970",
+   "hi": "1.933119581160600360971",
+   "degree": 20,
+   "value": "1.933119581160600360970996648451447091714",
+   "radicals": false,
+   "galois": "f(x) = g(x^2) with Gal(g) = S10",
+   "galois_checked_here": "s^2 is a root of g (degree 10, the even part of the polynomial); Gal(g) = S10 (Jordan: transitive with a prime cycle of length > n/2 and <= n - 3, odd permutations present)",
+   "note": "the enclosure of #150 (Lean) contains it",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/community/octinoct/octinoct_n02_pingyou_20261013.json": {
+     "sha256": "471cbcd84f2ee7ce79b04c6888f93594f225d1f6b8a11d56f76cf82c3f613303",
+     "s_tight_computed": 1.9331196793618697
+    },
+    "records/external/octinoct/octinoct_n02_kamp.json": {
+     "sha256": "2f35fce786ca94ff74f5a64bd46ed5d2d05fe94a67f326586aeda4b6e95a0996",
+     "s_tight_computed": 1.933119681380857
+    }
+   }
+  }
+ }
+}
