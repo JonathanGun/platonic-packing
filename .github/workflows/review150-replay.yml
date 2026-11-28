@@ -1,0 +1,75 @@
+# Review of #150: replay every stored certificate of packing-optimality-certificates v1.0.0 (tests/replay_all.py),
+# the six equality checks, and the injected-error tests, one case per job.
+name: review150-replay
+on:
+  workflow_dispatch:
+    inputs:
+      tests: {description: 'also run tests/run_python_tests.py', required: false, default: 'true'}
+permissions:
+  contents: read
+env:
+  CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      cases: ${{ steps.l.outputs.cases }}
+      tests: ${{ steps.l.outputs.tests }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', persist-credentials: false}
+      - id: l
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import ast, json, re
+          t = open('tests/replay_all.py', encoding='utf-8').read()
+          i = t.find('def main'); ns = {'__file__': 'tests/replay_all.py'}
+          import sys; sys.argv = ['x']
+          exec(compile(t[:i], 'replay_all.py', 'exec'), ns)
+          print('cases=' + json.dumps(list(ns['COMMANDS'])))
+          u = open('tests/run_python_tests.py', encoding='utf-8').read()
+          m = re.search(r'case: ([^\n]+(?:\n\s+\|[^\n]+)*)', u)
+          print('tests=' + json.dumps([c.strip() for c in m.group(1).replace('\n', ' ').split('|') if c.strip()]))
+          EOF
+          cat "$GITHUB_OUTPUT"
+  replay:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ${{ fromJSON(needs.list.outputs.cases) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - run: |
+          (cd certificates && sha256sum -c --quiet SHA256SUMS)
+          pip install -q -r requirements.txt
+      - name: replay ${{ matrix.case }}
+        run: python -X utf8 tests/replay_all.py ${{ matrix.case }} 2>&1 | tee replay.log; test "${PIPESTATUS[0]}" = 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'replay-${{ matrix.case }}', path: replay.log, retention-days: 30}
+  tests:
+    needs: list
+    if: inputs.tests == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ${{ fromJSON(needs.list.outputs.tests) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - run: pip install -q -r requirements.txt
+      - name: injected-error tests ${{ matrix.case }}
+        run: python -X utf8 tests/run_python_tests.py ${{ matrix.case }} 2>&1 | tee tests.log; test "${PIPESTATUS[0]}" = 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'tests-${{ matrix.case }}', path: tests.log, retention-days: 30}
