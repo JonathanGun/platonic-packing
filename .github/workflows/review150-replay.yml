@@ -5,10 +5,12 @@ on:
   workflow_dispatch:
     inputs:
       tests: {description: 'also run tests/run_python_tests.py', required: false, default: 'true'}
+      only: {description: 'JSON list of replay cases to run (default: all)', required: false, default: ''}
 permissions:
   contents: read
 env:
   CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
+  PYTHONINTMAXSTRDIGITS: '0'   # the records hold integers of ~6,000 digits; Python >= 3.10.7 limits str->int to 4,300
 jobs:
   list:
     runs-on: ubuntu-latest
@@ -19,6 +21,7 @@ jobs:
       - uses: actions/checkout@v4
         with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', persist-credentials: false}
       - id: l
+        env: {ONLY: '${{ inputs.only }}'}
         run: |
           python3 - <<'EOF' >> "$GITHUB_OUTPUT"
           import ast, json, re
@@ -26,7 +29,9 @@ jobs:
           i = t.find('def main'); ns = {'__file__': 'tests/replay_all.py'}
           import sys; sys.argv = ['x']
           exec(compile(t[:i], 'replay_all.py', 'exec'), ns)
-          print('cases=' + json.dumps(list(ns['COMMANDS'])))
+          import os
+          only = os.environ.get('ONLY') or ''
+          print('cases=' + json.dumps(json.loads(only) if only else list(ns['COMMANDS'])))
           u = open('tests/run_python_tests.py', encoding='utf-8').read()
           m = re.search(r'case: ([^\n]+(?:\n\s+\|[^\n]+)*)', u)
           print('tests=' + json.dumps([c.strip() for c in m.group(1).replace('\n', ' ').split('|') if c.strip()]))
