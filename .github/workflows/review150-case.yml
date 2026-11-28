@@ -1,0 +1,62 @@
+# Review of #150: assemble each of the nineteen main theorems from the compiled certificate checks of all waves,
+# check that it has exactly the type of its claim in Formal/Spec.lean, and print its axioms.
+name: review150-case
+on:
+  workflow_dispatch:
+    inputs:
+      prepare_run: {description: 'run id of review150-prepare', required: true}
+      wave_runs: {description: 'run ids of all review150-lean waves, space separated', required: true}
+      cases: {description: 'JSON list of cases', required: false,
+              default: '["cubinoct","icoincub","dodinico","icoinoct","icoindod","octindod","cubinico","icointet","cubintet","octintet","octinico","dodincub","dodinoct","tetintet","dodintet","cubindod","icoinico","dodindod","octinoct"]'}
+permissions:
+  contents: read
+  actions: read
+env:
+  CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
+jobs:
+  case:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        case: ${{ fromJSON(inputs.cases) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - name: Sources, the generated modules, and the compiled checks of all waves
+        env: {GH_TOKEN: '${{ github.token }}', PREP: '${{ inputs.prepare_run }}', WAVES: '${{ inputs.wave_runs }}'}
+        run: |
+          (cd cert/lean && sha256sum -c --quiet SHA256SUMS_sources.txt)
+          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
+          mkdir -p cert/lean/.lake/build/lib/lean
+          for r in $WAVES; do
+            gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/w/$r
+            for d in /tmp/w/$r/*/; do [ -d "$d/lib" ] && cp -r "$d/lib/." cert/lean/.lake/build/lib/lean/; done
+          done
+          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n plan-prepare -D .
+      - name: Swap space
+        run: |
+          sudo swapoff -a || true
+          sudo fallocate -l 40G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile || true
+      - name: Lean v4.36.0-rc2 and the Mathlib cache of the pinned commit
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
+          export PATH=$HOME/.elan/bin:$PATH
+          cd cert/lean && lake exe cache get
+      - name: Assemble the case and check it
+        run: |
+          cd cert/lean
+          timeout 19500 python3 ../../pp/review/150/lean150.py build . ../../plan.json case:${{ matrix.case }} --procs 3 --deadline 18000
+      - name: Report
+        if: always()
+        run: |
+          mkdir -p out && cp cert/lean/build_log.jsonl out/ 2>/dev/null || true
+          f=cert/lean/.lake/build/lib/lean/PackLean/Review150/${{ matrix.case }}.out; cp "$f" out/ 2>/dev/null || true
+          echo "== ${{ matrix.case }}"; cat "$f" 2>/dev/null || echo "no check output"
+          test -s cert/lean/.lake/build/lib/lean/PackLean/Review150/${{ matrix.case }}.olean
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'case-${{ matrix.case }}', path: out, retention-days: 30}

@@ -1,0 +1,102 @@
+# Review of #150: one wave of the Lean build. Each shard compiles its `decide +kernel` certificate modules (and the
+# data they import) with the pinned Lean, using the compiled checks of earlier waves; the next wave starts from them.
+name: review150-lean
+on:
+  workflow_dispatch:
+    inputs:
+      prepare_run: {description: 'run id of review150-prepare', required: true}
+      prev_runs: {description: 'run ids of earlier waves, space separated', required: false, default: ''}
+permissions:
+  contents: read
+  actions: read
+env:
+  CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      shards: ${{ steps.p.outputs.shards }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - name: Sources, the generated modules, and the checks built so far
+        env: {GH_TOKEN: '${{ github.token }}', PREP: '${{ inputs.prepare_run }}', PREV: '${{ inputs.prev_runs }}'}
+        run: |
+          (cd cert/lean && sha256sum -c --quiet SHA256SUMS_sources.txt)
+          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
+          : > built.txt
+          for r in $PREV; do
+            gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/prev/$r || true
+            cat /tmp/prev/$r/*/built-heavy.txt >> built.txt 2>/dev/null || true
+          done
+          sort -u built.txt -o built.txt; echo "checks built in earlier waves: $(wc -l < built.txt)"
+      - id: p
+        run: |
+          python3 pp/review/150/lean150.py plan cert/lean plan.json built.txt
+          echo "shards=$(python3 -c "import json; print(json.dumps([s['id'] for s in json.load(open('plan.json'))['shards']]))")" >> "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: {name: plan, path: plan.json, retention-days: 30}
+  shard:
+    needs: plan
+    if: needs.plan.outputs.shards != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(needs.plan.outputs.shards) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - uses: actions/download-artifact@v4
+        with: {name: plan, path: .}
+      - name: Sources, the generated modules, and the checks of earlier waves
+        env: {GH_TOKEN: '${{ github.token }}', PREP: '${{ inputs.prepare_run }}', PREV: '${{ inputs.prev_runs }}'}
+        run: |
+          (cd cert/lean && sha256sum -c --quiet SHA256SUMS_sources.txt)
+          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
+          mkdir -p cert/lean/.lake/build/lib/lean
+          for r in $PREV; do
+            gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/prev/$r || true
+            for d in /tmp/prev/$r/*/; do [ -d "$d/lib" ] && cp -r "$d/lib/." cert/lean/.lake/build/lib/lean/; done
+          done
+      - name: Swap space (the largest module needs about 22 GB)
+        run: |
+          df -h / /mnt; free -g
+          sudo swapoff -a || true
+          sudo fallocate -l 40G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile || true
+          free -g
+      - name: Lean v4.36.0-rc2
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
+          ~/.elan/bin/lean --version
+      - name: Build (stops starting new modules after 5 h)
+        run: |
+          cd cert/lean
+          timeout 19500 python3 ../../pp/review/150/lean150.py build . ../../plan.json ${{ matrix.shard }} --deadline 17400 || echo "build incomplete"
+      - name: Keep the compiled checks
+        if: always()
+        run: |
+          mkdir -p out/lib
+          python3 - <<'EOF'
+          import json, os, shutil
+          P = json.load(open('plan.json')); mods = P['shards'][${{ matrix.shard }}]['mods']
+          lib = 'cert/lean/.lake/build/lib/lean'; ok = []
+          for m in mods:
+              base = os.path.join(lib, *m.split('.'))
+              if os.path.exists(base + '.olean'):
+                  for ext in ('.olean', '.ilean', '.out'):
+                      if os.path.exists(base + ext):
+                          dst = os.path.join('out/lib', *m.split('.')) + ext; os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(base + ext, dst)
+                  ok.append(m)
+          open('out/built-heavy.txt', 'w').write('\n'.join(ok) + ('\n' if ok else ''))
+          print(len(ok), 'of', len(mods), 'built')
+          EOF
+          cp cert/lean/build_log.jsonl out/ 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'heavy-${{ github.run_id }}-${{ matrix.shard }}', path: out, retention-days: 30}

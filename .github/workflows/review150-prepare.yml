@@ -1,0 +1,40 @@
+# Review of journal submission #150: prepare the independent check of packing-optimality-certificates v1.0.0.
+# Read-only token; nothing in the submission is given any credential. See review/150/README.md.
+name: review150-prepare
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read
+env:
+  CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
+  E3I_SHA: 0db161a90cc6dae049800490c371cb43ba1f23731d5c1363b338839a6202bc45
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - name: The reviewed commit and its stored SHA-256 sums
+        run: |
+          cd cert && test "$(git rev-parse HEAD)" = "$CERT_COMMIT"
+          (cd lean && sha256sum -c --quiet SHA256SUMS_sources.txt) && echo "lean sources: all $(wc -l < lean/SHA256SUMS_sources.txt) match"
+          (cd certificates && sha256sum -c --quiet SHA256SUMS) && echo "certificates: all $(wc -l < certificates/SHA256SUMS) match"
+      - name: The generated dodintet modules (release v1.0.0), checked against the sums stored in git
+        env: {GH_TOKEN: '${{ github.token }}'}
+        run: |
+          gh release download v1.0.0 -R konoha-ily2/packing-optimality-certificates -p 'dodintet_e3i_generated_lean_v1.0.0.tar.gz' -D /tmp
+          echo "$E3I_SHA  /tmp/dodintet_e3i_generated_lean_v1.0.0.tar.gz" | sha256sum -c
+          mkdir -p /tmp/e3i && tar -xzf /tmp/dodintet_e3i_generated_lean_v1.0.0.tar.gz -C /tmp/e3i
+          python3 pp/review/150/prepare150.py e3i cert/lean /tmp/e3i
+      - name: Audit for code that runs while Lean compiles
+        run: python3 pp/review/150/prepare150.py audit cert/lean
+      - name: Import graph and the first wave
+        run: python3 pp/review/150/lean150.py plan cert/lean plan.json
+      - name: Keep the generated modules for the build jobs
+        run: tar -czf e3i-src.tar.gz -C cert/lean PackLean/E3i && ls -la e3i-src.tar.gz
+      - uses: actions/upload-artifact@v4
+        with: {name: e3i-src, path: e3i-src.tar.gz, retention-days: 30}
+      - uses: actions/upload-artifact@v4
+        with: {name: plan-prepare, path: plan.json, retention-days: 30}
