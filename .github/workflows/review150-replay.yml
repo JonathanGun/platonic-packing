@@ -43,6 +43,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
+      max-parallel: 14   # leaves runners free for the site, the tests and the submission bot (20 at a time)
       matrix:
         case: ${{ fromJSON(needs.list.outputs.cases) }}
     steps:
@@ -65,6 +66,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
+      max-parallel: 14   # leaves runners free for the site, the tests and the submission bot (20 at a time)
       matrix:
         case: ${{ fromJSON(needs.list.outputs.tests) }}
     steps:
