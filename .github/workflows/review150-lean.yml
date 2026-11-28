@@ -45,6 +45,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
+      max-parallel: 14   # leaves runners free for the site, the tests and the submission bot (20 at a time)
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
@@ -104,7 +105,7 @@ jobs:
     # chains the waves: starts the next wave while certificate checks remain and this wave made progress, then the
     # assembly of the nineteen cases (review150-case); stops if a wave built nothing new
     needs: [plan, shard]
-    if: always()
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
