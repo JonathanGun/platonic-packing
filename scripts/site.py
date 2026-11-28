@@ -23,6 +23,8 @@ COMMUNITY_PATH = Path(ROOT, 'docs', 'community_records.json')
 COMMUNITY = json.loads(COMMUNITY_PATH.read_text(encoding='utf-8')) if COMMUNITY_PATH.exists() else {'entries': []}
 # 28 Nov 2026 (#151, part 2): closed forms for rows shown from a community or published file with the record's scale,
 # each bound to that file by SHA-256 and checked against its own tight scale (docs/closed_forms_shown.json)
+ALG_PATH = Path(ROOT, 'docs', 'algebraic_values.json')           # 28 Nov: values with no radical form (#151 part 4)
+ALG = json.loads(ALG_PATH.read_text(encoding='utf-8')).get('entries', {}) if ALG_PATH.exists() else {}
 SHOWN_CF_PATH = Path(ROOT, 'docs', 'closed_forms_shown.json')
 SHOWN_CF = json.loads(SHOWN_CF_PATH.read_text(encoding='utf-8')).get('files', {}) if SHOWN_CF_PATH.exists() else {}
 WEB = os.path.join(ROOT, 'web')
@@ -108,6 +110,21 @@ def symmetric_version(f, r, nd=False):
     return s, os.path.relpath(sf, ROOT).replace(os.sep, '/'), cert, vtxt
 
 
+def alg_of(r):
+    """an algebraic value (minimal polynomial and an isolating interval) bound to this record's packing"""
+    if r.get('closed_form_conjecture'): return None
+    e = ALG.get(r.get('record_id'))
+    src = r.get('source') if isinstance(r.get('source'), dict) else {}
+    if not (e and e.get('hash') == src.get('hash')):
+        # a community or published file shown for the record, checked against its own tight scale (shown_files)
+        rel = os.path.relpath(r['_file'], ROOT).replace(os.sep, '/') if r.get('_file') else None
+        e = next((x for x in ALG.values() if rel and rel in (x.get('shown_files') or {})
+                  and hashlib.sha256(Path(r['_file']).read_bytes()).hexdigest() == x['shown_files'][rel]['sha256']), None)
+        if not e: return None
+    return {'deg': e['degree'], 'coeffs': e['coeffs'], 'lo': e['lo'], 'hi': e['hi'], 'value': e['value'][:24],
+            'galois': e.get('galois_checked_here'), 'by': (e.get('provenance') or {}).get('name'), 'issue': (e.get('provenance') or {}).get('issue')}
+
+
 def display_credit(r):
     """28 Nov 2026: every row names who refined the packing AND who found it. A contributed file keeps the found_by it
     was submitted with (the seed record's credit for a refinement), so the contributor is added when the file is a
@@ -153,6 +170,7 @@ def load():
                           'refcode': src_code(ref[1]) if ref else None, 'cmp': compare(r['s_full'], ref[0]) if ref else None,
                           'sf': r['s_full'], 'st': r.get('s_tight'), 'cf': r.get('closed_form_conjecture'),
                           'cfby': (r.get('closed_form_source') or {}).get('name') if isinstance(r.get('closed_form_source'), dict) else None,
+                          'alg': alg_of(dict(r, _file=f)),
                           'den': round(r['density'], 4), 'vlb': round(r['volume_lower_bound'], 5),
                           'move': (r.get('search') or {}).get('move'), 'derived': r.get('derived_from'), 'who': display_credit(r),
                           'issue': contribution.get('issue') or src.get('issue'), 'file': os.path.relpath(f, ROOT).replace(os.sep, '/'),
