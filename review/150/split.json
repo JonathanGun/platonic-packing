@@ -1,6 +1,5 @@
 {
- "about": "Review of #150: certificate modules split into parts so that each fits a 6-hour runner job (lean150.py split). hours_per_theorem and procs are measured on runners with review150-probe.",
- "rules": [
-  {"prefix": "PackLean.D44.Dodindod.KR.Far", "per_part": 5, "hours_per_theorem": 0.15, "procs": 1}
- ]
+ "about": "Review of #150 (lean150.py). rules: certificate modules split into parts (lean150.py split), with runner-measured hours per theorem. defer: modules left out of the waves, here the dodindod far segments, whose kernel check needs more memory than a 16 GB runner has (review150-probe).",
+ "rules": [],
+ "defer": ["PackLean.D44.Dodindod.KR.Far"]
 }

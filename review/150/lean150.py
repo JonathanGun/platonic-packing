@@ -25,6 +25,7 @@ CASE_HOURS = {'D44.Dodindod': 140, 'D44.Cubindod': 83, 'D44.Icoinico': 40, 'D44.
               'D16.IcoCub': 0.8, 'D16.IcoOct': 0.8, 'D16.IcoDod': 0.8, 'D16.CubOct': 0.5, 'D30S3': 3, 'DODINTET': 24}
 CAP_HOURS = 6.5          # authors' CPU hours per shard (about 4.5 h on a 4-vCPU runner at 3 processes)
 WALL_HOURS = 4.4         # runner hours a shard may take (the build stops starting modules after 4.8 h)
+D44_WALL = 4.0           # one-process hours in a D44 shard
 CHECK = 'PackLean.Review150.Check'
 # the nineteen main theorems (Formal/N2All.lean): case -> (module, theorem)
 CASES = {'cubinoct': ('PackLean.Formal.CubinoctUpper', 'PackLean.Formal.Up.cubinoct_n02_proof')}
@@ -127,6 +128,9 @@ def plan(lean_dir, out, built_file=None):
     # this wave: heavy modules whose heavy dependencies are all built already (earlier waves)
     hs = set(m for m in need if mods[m]['heavy'] and m not in ml)
     ready = [m for m in heavy if not ((closure(mods, mods[m]['imps']) & hs) - built)]
+    spec = json.load(open(sf)) if os.path.exists(sf) else {}
+    deferred = [m for m in ready if any(m.startswith(d) for d in spec.get('defer', []))]
+    ready = [m for m in ready if m not in deferred]
     items = sorted(([m] for m in ready), key=lambda g: -cost[g[0]])
     pools = {}
     for g in items:
@@ -136,9 +140,10 @@ def plan(lean_dir, out, built_file=None):
     shards = []
     for (kind, mp), gs in sorted(pools.items(), key=lambda kv: str(kv[0])):
         # measured costs are runner hours of one process: a runner does WALL_HOURS x procs of them
-        cap = WALL_HOURS * mp if kind == 'measured' else CAP_HOURS * (0.8 if kind == 'big' else 1.0)
-        procs = mp if kind == 'measured' else (2 if kind == 'big' else 3)
-        c_of = (lambda m: measured[m][0]) if kind == 'measured' else (lambda m: cost[m])
+        # D44 modules run about one at a time (memory): their authors' hours, x 1.3, are one process's hours
+        cap = WALL_HOURS * mp if kind == 'measured' else (D44_WALL if kind == 'big' else CAP_HOURS)
+        procs = mp if kind == 'measured' else 3
+        c_of = (lambda m: measured[m][0]) if kind == 'measured' else ((lambda m: 1.3 * cost[m]) if kind == 'big' else (lambda m: cost[m]))
         heap = []
         for g in sorted(gs, key=lambda g: -sum(c_of(m) for m in g)):
             c = sum(c_of(m) for m in g)
@@ -152,11 +157,11 @@ def plan(lean_dir, out, built_file=None):
     for i, s in enumerate(shards): s['id'] = i; s['hours'] = round(s['hours'], 2)
     res = {'modules': {m: mods[m] for m in need}, 'mathlib': sorted(ml), 'missing': missing, 'shards': shards,
            'heavy_left': len(heavy), 'wave_modules': len(ready), 'hours_left': round(sum(cost.values()), 1),
-           'hours_wave': round(sum(cost[m] for m in ready), 1), 'built_before': len(built)}
+           'hours_wave': round(sum(cost[m] for m in ready), 1), 'built_before': len(built), 'deferred': deferred}
     json.dump(res, open(out, 'w'))
     print(json.dumps({'modules': len(need), 'mathlib': len(ml), 'missing': missing[:5], 'heavy_left': len(heavy),
                       'wave_modules': len(ready), 'shards': len(shards), 'hours_wave': res['hours_wave'],
-                      'largest_shard_h': max((s['hours'] for s in shards), default=0)}))
+                      'largest_shard_h': max((s['hours'] for s in shards), default=0), 'deferred': len(deferred)}))
 
 
 def lean_bin():
@@ -164,6 +169,20 @@ def lean_bin():
               '/opt/lean436/bin/lean']:
         if c and os.path.exists(c): return c
     return 'lean'
+
+
+def mem_need(m):
+    """memory to reserve for compiling m, in MB (from the runners' max_rss: D44 far segments up to 13.4 GB, other D44
+    certificate modules up to 9.4 GB, the rest below 3.5 GB)"""
+    if m.startswith('PackLean.D44.') and '.KR.Far' in m: return 14000
+    if m.startswith('PackLean.D44.'): return 9500
+    return 3500
+
+
+try:
+    MEM_BUDGET = int(next(l for l in open('/proc/meminfo') if l.startswith('MemTotal')).split()[1]) // 1024 - 1200
+except Exception:
+    MEM_BUDGET = 14800
 
 
 def build(lean_dir, plan_file, which, procs=3, deadline=None):
@@ -205,7 +224,11 @@ def build(lean_dir, plan_file, which, procs=3, deadline=None):
         blocked = [m for m in todo - done - present - failed - set(running.values()) if deps[m] & failed]
         for m in blocked: failed.add(m); log.write(json.dumps({'module': m, 'status': 'skipped (a dependency failed)'}) + '\n')
         while ready and len(running) < procs and not (t_end and time.time() > t_end):
-            m = ready.pop(0); o = olean(m); os.makedirs(os.path.dirname(o), exist_ok=True)
+            # memory gate: start a module only if the memory reserved by the running ones leaves room for it
+            used = sum(mem_need(x) for x in running.values())
+            fit = [x for x in ready if not running or used + mem_need(x) <= MEM_BUDGET]
+            if not fit: break
+            m = fit[0]; ready.remove(m); o = olean(m); os.makedirs(os.path.dirname(o), exist_ok=True)
             err = open(o[:-6] + '.out', 'w')
             p = subprocess.Popen([lean, '-R', lean_dir, '-o', o + '.tmp', '-i', o[:-6] + '.ilean', os.path.join(lean_dir, mods[m]['path'])],
                                  env=env, stdout=err, stderr=subprocess.STDOUT, cwd=lean_dir)
