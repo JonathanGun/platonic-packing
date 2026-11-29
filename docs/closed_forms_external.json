@@ -26267,6 +26267,22 @@
     "method": "s is a root of an irreducible degree-8 polynomial derived by elimination from the contact equations; over Q(sqrt D) (D = 2 or 3) it splits into two conjugate quartics, solved by Cardano with a real cube root and Ferrari with real square roots",
     "checked_here": "the value is real and agrees with the submitted 117 digits; it is a root of the stated irreducible polynomial (|P(value)| < 1e-140); value rule against s_tight and s_full; same source hash as the submission"
    }
+  },
+  "dodintet_n02": {
+   "hash": "cd84b4394c399d92",
+   "closed_form": "sqrt(2)/4*(55247105/8961058 + 11907671*sqrt(5)/4480529 + (48351675 + 21592475*sqrt(5))/17922116*sqrt(3*(13 + sqrt(5))/2) - (20942793/17922116 + 54619007*sqrt(5)/89610580)*sqrt((35 + 9*sqrt(5))/2) - (3949581/17922116 - 1345863*sqrt(5)/89610580)*sqrt((15 + 3*sqrt(5))/2))",
+   "already_in_catalogue": false,
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/150",
+    "work": "the minimal polynomial of the proved optimum s* = s0 (degree 16, #150, Theorem 2.3); written in square roots in the editor's review of #150 (review/150/dodintet_radicals.py)",
+    "method": "P_w (w = sqrt2 s0) has a Galois group of order 16; over Q(sqrt5) its quartic factor has a resolvent cubic that splits, so w0 = -a3/4 + (sqrt u1 - sqrt u2 - sqrt u3)/2 with u_i in Q(sqrt5)",
+    "checked_here": "the minimal polynomial of the expression is the degree-16 s0_minpoly of the certificate (sympy minimal_polynomial, exact), and its value lies in the isolating interval [8.4777, 8.4778]; value rule against s_tight and s_full",
+    "proved_optimal": "yes: s*(dodecahedron, tetrahedron, 2) = s0 (#150; Lean-checked enclosure, equality in exact Python arithmetic)",
+    "digits": "60",
+    "via": "review of #150",
+    "exact_touching_check": false
+   }
   }
  }
 }

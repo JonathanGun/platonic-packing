@@ -44,7 +44,7 @@
   "cap": 8.5214525084501
  },
  "s_tight": 8.477789848827,
- "closed_form_conjecture": null,
+ "closed_form_conjecture": "sqrt(2)/4\u00b7(55247105/8961058 + 11907671\u00b7sqrt(5)/4480529 + (48351675 + 21592475\u00b7sqrt(5))/17922116\u00b7sqrt(3\u00b7(13 + sqrt(5))/2) - (20942793/17922116 + 54619007\u00b7sqrt(5)/89610580)\u00b7sqrt((35 + 9\u00b7sqrt(5))/2) - (3949581/17922116 - 1345863\u00b7sqrt(5)/89610580)\u00b7sqrt((15 + 3\u00b7sqrt(5))/2))",
  "volume_lower_bound": 5.066413168102826,
  "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -57,5 +57,16 @@
   "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
   "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l1/m5/n2/platonic_n2_m5_l1.html"
  },
- "density": 0.21342917981885004
+ "density": 0.21342917981885004,
+ "closed_form_source": {
+  "name": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/150",
+  "work": "the minimal polynomial of the proved optimum s* = s0 (degree 16, #150, Theorem 2.3); written in square roots in the editor's review of #150 (review/150/dodintet_radicals.py)",
+  "method": "P_w (w = sqrt2 s0) has a Galois group of order 16; over Q(sqrt5) its quartic factor has a resolvent cubic that splits, so w0 = -a3/4 + (sqrt u1 - sqrt u2 - sqrt u3)/2 with u_i in Q(sqrt5)",
+  "checked_here": "the minimal polynomial of the expression is the degree-16 s0_minpoly of the certificate (sympy minimal_polynomial, exact), and its value lies in the isolating interval [8.4777, 8.4778]; value rule against s_tight and s_full",
+  "proved_optimal": "yes: s*(dodecahedron, tetrahedron, 2) = s0 (#150; Lean-checked enclosure, equality in exact Python arithmetic)",
+  "digits": "60",
+  "via": "review of #150",
+  "exact_touching_check": false
+ }
 }

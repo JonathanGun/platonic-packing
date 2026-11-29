@@ -4,7 +4,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 
 | n | s | touching limit | closed form (conj.) | volume bound | density | picture |
 |---|---|---|---|---|---|---|
-| 2 | [8.47779+](dodintet_n02.json) | 8.477789848827 |  | 5.06641 | 0.2134 | ![](dodintet_n02.png) |
+| 2 | [8.47779+](dodintet_n02.json) | 8.477789848827 | sqrt(2)/4·(55247105/8961058 + 11907671·sqrt(5)/4480529 + (48351675 + 21592475·sqrt(5))/17922116·sqrt(3·(13 + sqrt(5))/2) - (20942793/17922116 + 54619007·sqrt(5)/89610580)·sqrt((35 + 9·sqrt(5))/2) - (3949581/17922116 - 1345863·sqrt(5)/89610580)·sqrt((15 + 3·sqrt(5))/2)) | 5.06641 | 0.2134 | ![](dodintet_n02.png) |
 | 3 | [8.52145+](dodintet_n03.json) | 8.521452018552 |  | 5.79960 | 0.3152 | ![](dodintet_n03.png) |
 | 4 | [8.57017+](dodintet_n04.json) | 8.570171444196 |  | 6.38328 | 0.4132 | ![](dodintet_n04.png) |
 | 5 | [9.85861+](dodintet_n05.json) | 9.858618831355 |  | 6.87618 | 0.3393 | ![](dodintet_n05.png) |

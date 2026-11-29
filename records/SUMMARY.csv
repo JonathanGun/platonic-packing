@@ -1880,7 +1880,7 @@ octinico_n97,octinico,octahedron,icosahedron,97,3.34875+,3.348751327218,3.348751
 octinico_n98,octinico,octahedron,icosahedron,98,3.37191+,3.3719112267215,3.371911103294,,2.76657,0.5523,,,True,True,False,records/octinico/octinico_n98.json
 octinico_n99,octinico,octahedron,icosahedron,99,3.37941+,3.3794167463651,3.379416602494,,2.77595,0.5543,,,True,True,False,records/octinico/octinico_n99.json
 octinico_n100,octinico,octahedron,icosahedron,100,3.38046+,3.3804657468084,3.380465602868,,2.78527,0.5593,,,True,True,False,records/octinico/octinico_n100.json
-dodintet_n02,dodintet,dodecahedron,tetrahedron,2,8.47779+,8.4777903387249,8.477789848827,,5.06641,0.2134,,,True,True,False,records/dodintet/dodintet_n02.json
+dodintet_n02,dodintet,dodecahedron,tetrahedron,2,8.47779+,8.4777903387249,8.477789848827,sqrt(2)/4·(55247105/8961058 + 11907671·sqrt(5)/4480529 + (48351675 + 21592475·sqrt(5))/17922116·sqrt(3·(13 + sqrt(5))/2) - (20942793/17922116 + 54619007·sqrt(5)/89610580)·sqrt((35 + 9·sqrt(5))/2) - (3949581/17922116 - 1345863·sqrt(5)/89610580)·sqrt((15 + 3·sqrt(5))/2)),5.06641,0.2134,,,True,True,False,records/dodintet/dodintet_n02.json
 dodintet_n03,dodintet,dodecahedron,tetrahedron,3,8.52145+,8.5214525084501,8.521452018552,,5.79960,0.3152,,,True,True,False,records/dodintet/dodintet_n03.json
 dodintet_n04,dodintet,dodecahedron,tetrahedron,4,8.57017+,8.5701719340945,8.570171444196,,6.38328,0.4132,,,True,True,False,records/dodintet/dodintet_n04.json
 dodintet_n05,dodintet,dodecahedron,tetrahedron,5,9.85861+,9.8586193212528,9.858618831355,,6.87618,0.3393,,,True,True,False,records/dodintet/dodintet_n05.json
