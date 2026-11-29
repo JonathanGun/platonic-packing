@@ -7,16 +7,10 @@ doi:10.5281/zenodo.24529459. Submitted in [#150](https://github.com/alejandrozu/
 **Prepared by** Claude (Anthropic), working for the editor, Alejandro Zarzuelo. This review is AI-produced, like the
 manuscript itself (its Section C). The decision is the editor's.
 
-**State (29 November, 09:30 UTC).** Everything listed below is done, except the Lean build, which is still running on
-GitHub runners (16 GB, at most 18 jobs at a time). The far-segment certificates of the four D44 cases need memory that
-grows with the step index: about 3 GB at the start, 9.4 GB at step 57,620 for icoinico, 13.4 GB at step 45,542 for
-cubindod, and about 22 GB for the last dodindod segments (the paper's figure). Two at a time, they swapped past the
-6-hour job limit. The review therefore:
-* runs them one at a time, with a memory gate in the builder;
-* splits each far-segment module into parts of 10 theorems (6 for dodindod), so that each part fits a job
-  (`lean150.py split`; see 2.1).
-
-Section 2 will be completed when the build finishes.
+**State (29 November, 14:00 UTC).** Everything listed below is done, except the Lean build, which is still running on
+GitHub runners (16 GB, at most 18 jobs at a time). Section 2 will be completed when it finishes. About 2,200
+certificate modules have been accepted by the kernel so far, and none has failed. The far segments of the four D44
+cases are now proved in a way that fits the runners (2.1).
 
 ## 1. Summary of the claims
 
@@ -51,15 +45,41 @@ files. They do not import or run its code.
 | Code behind Section 6.7 | read the acceptance test of `f6_local_cubindod.py` and the premise checks of `f6_chain_cubindod.py` | correct; one wording point (3.3) |
 | **Lean build** | the pinned Lean v4.36.0-rc2 compiles every module of the 19 main theorems' import closure. Each `decide +kernel` certificate is checked by the kernel when its module compiles. Then, for each case, a file written for this review states `theorem : PackLean.Formal.<case>_n02 := <main theorem>` and prints its axioms. | **in progress.** First wave: 22 of 73 jobs finished. All 3,100 modules compiled so far are accepted by the kernel, and none failed. One job was lost when its runner stopped responding; its five modules return in the next wave. Determinism: 273 modules were compiled independently on different runners, and their `.olean` files are identical. |
 
-### 2.1 How the review compiles the far segments
+### 2.1 The far segments of D44: same statements, a proof that fits in 16 GB
 
-Each far-segment module of D44 is a list of independent theorems `r_i_j : stEq (runR … i j) s_j = true := by decide
-+kernel`, followed by one theorem that chains them. To fit the runners, `lean150.py split` moves these theorems,
-unchanged and in order, into part files that keep the module's own imports, namespace and `open` lines. The module
-itself then imports its parts and keeps the chaining theorem. The declarations (names, statements, proofs) are
-identical, and the kernel checks the same terms. Only the files they are compiled in change, so this is not a change
-to the proof. The final check is unaffected: each main theorem is checked against its claim in `Formal/Spec.lean`, and
-its axioms are printed.
+The far region of each D44 case (dodindod, cubindod, icoinico, octinoct) is checked as about 9,600 segment theorems
+`r_i_j : stEq (runR P sbR toks s_i i j) s_j = true`, each proved by `decide +kernel`.
+
+**The problem.** `runR` starts with `toks.drop i`, so the kernel walks the whole token list up to step i, and the
+memory grows with i:
+* 3 GB near the start;
+* 13.4 GB at step 45,542 for cubindod;
+* about 22 GB at the end of dodindod, in agreement with the paper's Table 8.
+
+On the 16 GB runners these swap. A dodindod segment at step 100,032 took 69 minutes per theorem, with 15 GB of
+memory and 19 GB of swap, and four jobs lost contact with their runner.
+
+**What the review did** (`review/150/lean150.py split`, `review/150/lean/SegChunk.lean`). Every segment theorem keeps
+its statement word for word, and gets a different proof:
+1. The lemma `runR_in2` shows that the run from step i equals the run over the one or two chunks `toksNNN` of the
+   token list (the list is a concatenation of chunks of 3,000) that hold steps i to j. It is proved from the
+   definitions with `List.drop_drop`, `List.drop_append_of_le_length` and `List.take_append_of_le_length`.
+2. A generated module per case, `Review150.Chunks.<case>`, gives the chunks' lengths (`by decide`) and the suffixes
+   `toks.drop o_c`.
+3. `decide +kernel` then evaluates the segment inside those chunks only.
+
+**Result.** The kernel checks all of it, and the axioms are `propext`, `Classical.choice` and `Quot.sound`. Measured
+locally: six dodindod theorems at step 100,032 took 220 s in all, at 4.4 GB.
+
+**What is and is not changed.** The theorems are also moved, in order, into part files named `_q<k>`. Their module
+imports the parts and keeps the theorem that chains the segments. Nothing else of the submission changes. The final
+check is the same: each main theorem is checked against its claim in `Formal/Spec.lean`, and its axioms are printed.
+
+**What this means.** For these segments the review checks a proof of the same lemmas, not the submitted one. The
+submitted proofs are correct exactly when the kernel can evaluate them, and they would need about 22 GB.
+
+**Suggestion for the revision (optional).** Prove the segments through the chunks in this way. That would let anyone
+check the far region on an ordinary 16 GB machine.
 
 ## 3. Findings
 
