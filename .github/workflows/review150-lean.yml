@@ -32,6 +32,7 @@ jobs:
             cat /tmp/prev/$r/*/built-heavy.txt >> built.txt 2>/dev/null || true
           done
           sort -u built.txt -o built.txt; echo "checks built in earlier waves: $(wc -l < built.txt)"
+          python3 pp/review/150/lean150.py split cert/lean pp/review/150/split.json built.txt
       - id: p
         run: |
           python3 pp/review/150/lean150.py plan cert/lean plan.json built.txt
@@ -61,10 +62,14 @@ jobs:
           (cd cert/lean && sha256sum -c --quiet SHA256SUMS_sources.txt)
           gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
           mkdir -p cert/lean/.lake/build/lib/lean
+          : > built.txt
           for r in $PREV; do
             gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/prev/$r || true
             for d in /tmp/prev/$r/*/; do [ -d "$d/lib" ] && cp -r "$d/lib/." cert/lean/.lake/build/lib/lean/; done
+            cat /tmp/prev/$r/*/built-heavy.txt >> built.txt 2>/dev/null || true
           done
+          sort -u built.txt -o built.txt
+          python3 pp/review/150/lean150.py split cert/lean pp/review/150/split.json built.txt
       - name: Swap space (the largest module needs about 22 GB)
         run: |
           df -h / /mnt; free -g
@@ -123,6 +128,7 @@ jobs:
           for r in $PREV; do gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/a/$r || true; cat /tmp/a/$r/*/built-heavy.txt >> before.txt 2>/dev/null || true; done
           gh run download "$THIS" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/a/$THIS || true
           cat before.txt /tmp/a/$THIS/*/built-heavy.txt 2>/dev/null | sort -u > after.txt; sort -u before.txt -o before.txt
+          python3 pp/review/150/lean150.py split cert/lean pp/review/150/split.json after.txt
           python3 pp/review/150/lean150.py plan cert/lean next.json after.txt
           LEFT=$(python3 -c "import json; print(json.load(open('next.json'))['heavy_left'])")
           echo "built before: $(wc -l < before.txt), after: $(wc -l < after.txt), left: $LEFT"
