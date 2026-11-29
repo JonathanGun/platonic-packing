@@ -1,0 +1,183 @@
+{
+ "problem": "min/dodecahedra_in_icosahedron",
+ "piece": "dodecahedron",
+ "container": "icosahedron",
+ "n": 11,
+ "s": 4.06524,
+ "s_plus": "4.06524+",
+ "s_full": 4.065247821713,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000000671972487e-07,
+  "min_wall_gap": 1.0000000427723421e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-10",
+ "pieces": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.5720614028176843,
+   -0.13504537836886324,
+   -0.5720614028176844,
+   0.5720614028176844
+  ],
+  [
+   -1.1708204458230536,
+   -1.8944272760650045,
+   1.7479063526607303e-16,
+   0.4156269377774539,
+   -0.18587401723009214,
+   0.7873749722376379,
+   -0.4156269377774532
+  ],
+  [
+   -1.8944272760650056,
+   -9.688144302373105e-16,
+   -1.1708204458230524,
+   0.37174803446018484,
+   0.3717480344601843,
+   0.6015009550075461,
+   -0.6015009550075453
+  ],
+  [
+   1.8944272760650034,
+   1.2431709262113763e-15,
+   -1.1708204458230522,
+   0.07099755695641155,
+   -0.9022514325113183,
+   0.30075047750377304,
+   0.30075047750377315
+  ],
+  [
+   -1.1351443727017572e-15,
+   1.1708204458230527,
+   -1.8944272760650034,
+   0.18587401723009242,
+   0.787374972237638,
+   0.1858740172300919,
+   -0.5576220516902769
+  ],
+  [
+   1.1708204458230524,
+   -1.8944272760650056,
+   1.2516316190130026e-15,
+   0.3007504775037728,
+   -0.6724985119639572,
+   0.6724985119639577,
+   -0.07099755695641098
+  ],
+  [
+   -1.1351443727017572e-15,
+   -1.1708204458230527,
+   1.8944272760650034,
+   0.787374972237638,
+   -0.18587401723009236,
+   -0.5576220516902768,
+   -0.18587401723009184
+  ],
+  [
+   -1.1708204458230536,
+   1.8944272760650045,
+   -1.7479063526607303e-16,
+   0.18587401723009214,
+   0.4156269377774539,
+   0.4156269377774532,
+   0.7873749722376379
+  ],
+  [
+   -1.8944272760650034,
+   -1.2431709262113763e-15,
+   1.1708204458230522,
+   0.37174803446018434,
+   -0.3717480344601848,
+   -0.6015009550075454,
+   -0.6015009550075459
+  ],
+  [
+   1.1708204458230524,
+   1.8944272760650056,
+   -1.2516316190130026e-15,
+   0.6724985119639573,
+   0.30075047750377326,
+   0.07099755695641113,
+   0.6724985119639574
+  ],
+  [
+   1.8944272760650034,
+   -1.2431709262113763e-15,
+   1.1708204458230522,
+   0.9022514325113185,
+   0.07099755695641156,
+   -0.3007504775037732,
+   0.3007504775037731
+  ]
+ ],
+ "record_id": "dodinico_n11",
+ "title": "11 unit dodecahedra in an icosahedron",
+ "source": {
+  "hash": "fb46fcde578b01a5",
+  "clear": 1e-07,
+  "cap": 4.065247821713
+ },
+ "s_tight": 4.06524758425,
+ "closed_form_conjecture": "(25 + 7\u221a5)/10",
+ "volume_lower_bound": 3.3806593072501183,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "monotone",
+  "from_n": 12,
+  "removed": 0
+ },
+ "density": 0.5750996997710969,
+ "symmetrized": {
+  "from": "records/dodinico/dodinico_n11.json",
+  "from_source_hash": "fb46fcde578b01a5",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 4,
+   "symmetric_pieces": 11,
+   "stabilizer_sum": 209,
+   "stabilizers": [
+    120,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "after": {
+   "packing_group": 20,
+   "symmetric_pieces": 11,
+   "stabilizer_sum": 209,
+   "stabilizers": [
+    120,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10,
+    10
+   ]
+  },
+  "method": "P2m: S10-symmetric packing (order 20) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/dodinico_n11.json"
+ }
+}

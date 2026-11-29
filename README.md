@@ -51,8 +51,8 @@ from PR #2; the frozen inputs are commit `e15b496ae7`).
 
 ## More symmetric packings in the same container
 
-[docs/SYMMETRY.md](docs/SYMMETRY.md): 2,923 packings in which pieces were moved onto symmetric placements (nested in a
-corner, centred on a face or an edge, or on a mirror plane) without enlarging the container: 595 Platonic, 1,990
+[docs/SYMMETRY.md](docs/SYMMETRY.md): 2,992 packings in which pieces were moved onto symmetric placements (nested in a
+corner, centred on a face or an edge, or on a mirror plane) without enlarging the container: 664 Platonic, 1,990
 prism, Archimedean and Catalan, and 338 in 4D–6D. Each one is certified exactly. They are kept in
 [records/symmetric/](records/symmetric/README.md), and the records themselves are unchanged.
 
@@ -74,7 +74,7 @@ published one (cubes in a cube: Friedman's catalogue and later records; octahedr
 non-decreasing in n by construction. The search is still running and this table is regenerated automatically.
 
 <!-- RESULTS:START -->
-_Auto-generated 2026-11-29 00:50 CET from the running search; see [PROGRESS.md](PROGRESS.md) for search statistics._
+_Auto-generated 2026-11-29 05:38 CET from the running search; see [PROGRESS.md](PROGRESS.md) for search statistics._
 
 ### Same solid
 
@@ -110,8 +110,8 @@ _Auto-generated 2026-11-29 00:50 CET from the running search; see [PROGRESS.md](
 | 29 | [3.71166+](records/tetintet/tetintet_n29.json) | [3.50000+](records/octinoct/octinoct_n29.json) ≈ 7/2 | [3.77348+](records/icoinico/icoinico_n29.json) | [3.74709+](records/dodindod/dodindod_n29.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n29.json) ≈ √2/2 + 3 | 3.70711 F |
 | 30 | [3.75412+](records/tetintet/tetintet_n30.json) | [3.60000+](records/octinoct/octinoct_n30.json) ≈ 18/5 | [3.82215+](records/icoinico/icoinico_n30.json) | [3.74709+](records/dodindod/dodindod_n30.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n30.json) ≈ √2/2 + 3 | 3.70711 F |
 | 31 | [3.82327+](records/tetintet/tetintet_n31.json) | [3.66666+](records/octinoct/octinoct_n31.json) ≈ 11/3 | [3.85695+](records/icoinico/icoinico_n31.json) | [3.74709+](records/dodindod/dodindod_n31.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n31.json) ≈ √2/2 + 3 | 3.70711 F |
-| 32 | [3.85384+](records/tetintet/tetintet_n32.json) | [3.69230+](records/octinoct/octinoct_n32.json) ≈ 48/13 | [3.87928+](records/icoinico/icoinico_n32.json) | [3.74709+](records/dodindod/dodindod_n32.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n32.json) ≈ √2/2 + 3 | 3.70711 F |
-| 33 | [3.89213+](records/tetintet/tetintet_n33.json) | [3.73684+](records/octinoct/octinoct_n33.json) ≈ 71/19 | [3.89699+](records/icoinico/icoinico_n33.json) | [3.74709+](records/dodindod/dodindod_n33.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n33.json) ≈ √2/2 + 3 | 3.70711 F |
+| 32 | [3.85384+](records/tetintet/tetintet_n32.json) | [3.69230+](records/octinoct/octinoct_n32.json) ≈ 48/13 | [3.87762+](records/icoinico/icoinico_n32.json) | [3.74709+](records/dodindod/dodindod_n32.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n32.json) ≈ √2/2 + 3 | 3.70711 F |
+| 33 | [3.89213+](records/tetintet/tetintet_n33.json) | [3.73684+](records/octinoct/octinoct_n33.json) ≈ 71/19 | [3.87762+](records/icoinico/icoinico_n33.json) | [3.74709+](records/dodindod/dodindod_n33.json) ≈ (55 + 24√5)/29 | [3.70710+](records/cubincub/cubincub_n33.json) ≈ √2/2 + 3 | 3.70711 F |
 | 34 | [3.92757+](records/tetintet/tetintet_n34.json) | [3.78844+](records/octinoct/octinoct_n34.json) | [3.90016+](records/icoinico/icoinico_n34.json) | [3.91148+](records/dodindod/dodindod_n34.json) | [3.82287+](records/cubincub/cubincub_n34.json) ≈ √7/2 + 5/2 |  |
 | 35 | [3.95251+](records/tetintet/tetintet_n35.json) | [3.80000+](records/octinoct/octinoct_n35.json) ≈ 19/5 | [3.93597+](records/icoinico/icoinico_n35.json) | [3.98565+](records/dodindod/dodindod_n35.json) | [3.86068+](records/cubincub/cubincub_n35.json) |  |
 | 36 | [3.97133+](records/tetintet/tetintet_n36.json) | [3.85000+](records/octinoct/octinoct_n36.json) ≈ 77/20 | [4.01231+](records/icoinico/icoinico_n36.json) | [4.02142+](records/dodindod/dodindod_n36.json) | [3.89442+](records/cubincub/cubincub_n36.json) |  |
@@ -231,13 +231,13 @@ _Auto-generated 2026-11-29 00:50 CET from the running search; see [PROGRESS.md](
 | 46 | [5.62132+](records/cubinoct/cubinoct_n46.json) ≈ 3√2/2 + 7/2 | [3.38464+](records/octincub/octincub_n46.json) |  | [6.56306+](records/dodinico/dodinico_n46.json) | [2.88399+](records/icoindod/icoindod_n46.json) |
 | 47 | [5.62132+](records/cubinoct/cubinoct_n47.json) ≈ 3√2/2 + 7/2 | [3.39126+](records/octincub/octincub_n47.json) |  | [6.60564+](records/dodinico/dodinico_n47.json) | [2.89596+](records/icoindod/icoindod_n47.json) |
 | 48 | [5.67244+](records/cubinoct/cubinoct_n48.json) | [3.41384+](records/octincub/octincub_n48.json) |  | [6.61802+](records/dodinico/dodinico_n48.json) | [2.91933+](records/icoindod/icoindod_n48.json) |
-| 49 | [5.70710+](records/cubinoct/cubinoct_n49.json) ≈ √2/2 + 5 | [3.43040+](records/octincub/octincub_n49.json) |  | [6.62060+](records/dodinico/dodinico_n49.json) | [2.94017+](records/icoindod/icoindod_n49.json) |
-| 50 | [5.70710+](records/cubinoct/cubinoct_n50.json) ≈ √2/2 + 5 | [3.43064+](records/octincub/octincub_n50.json) |  | [6.64468+](records/dodinico/dodinico_n50.json) | [2.94823+](records/icoindod/icoindod_n50.json) |
+| 49 | [5.70710+](records/cubinoct/cubinoct_n49.json) ≈ √2/2 + 5 | [3.41755+](records/octincub/octincub_n49.json) |  | [6.62060+](records/dodinico/dodinico_n49.json) | [2.94017+](records/icoindod/icoindod_n49.json) |
+| 50 | [5.70710+](records/cubinoct/cubinoct_n50.json) ≈ √2/2 + 5 | [3.41755+](records/octincub/octincub_n50.json) |  | [6.64468+](records/dodinico/dodinico_n50.json) | [2.94823+](records/icoindod/icoindod_n50.json) |
 | 51 | [5.70710+](records/cubinoct/cubinoct_n51.json) ≈ √2/2 + 5 | [3.44000+](records/octincub/octincub_n51.json) |  | [6.64773+](records/dodinico/dodinico_n51.json) | [2.97205+](records/icoindod/icoindod_n51.json) |
-| 52 | [5.82842+](records/cubinoct/cubinoct_n52.json) ≈ 2√2 + 3 | [3.44999+](records/octincub/octincub_n52.json) |  | [6.66374+](records/dodinico/dodinico_n52.json) | [2.99333+](records/icoindod/icoindod_n52.json) |
-| 53 | [5.82842+](records/cubinoct/cubinoct_n53.json) ≈ 2√2 + 3 | [3.47436+](records/octincub/octincub_n53.json) |  | [6.66812+](records/dodinico/dodinico_n53.json) | [2.99714+](records/icoindod/icoindod_n53.json) |
-| 54 | [5.82842+](records/cubinoct/cubinoct_n54.json) ≈ 2√2 + 3 | [3.47436+](records/octincub/octincub_n54.json) |  | [6.67170+](records/dodinico/dodinico_n54.json) | [3.01841+](records/icoindod/icoindod_n54.json) |
-| 55 | [5.91421+](records/cubinoct/cubinoct_n55.json) ≈ √2 + 9/2 | [3.47436+](records/octincub/octincub_n55.json) |  | [6.72759+](records/dodinico/dodinico_n55.json) | [3.03097+](records/icoindod/icoindod_n55.json) |
+| 52 | [5.82842+](records/cubinoct/cubinoct_n52.json) ≈ 2√2 + 3 | [3.44999+](records/octincub/octincub_n52.json) |  | [6.66329+](records/dodinico/dodinico_n52.json) | [2.99333+](records/icoindod/icoindod_n52.json) |
+| 53 | [5.82842+](records/cubinoct/cubinoct_n53.json) ≈ 2√2 + 3 | [3.47436+](records/octincub/octincub_n53.json) |  | [6.66329+](records/dodinico/dodinico_n53.json) | [2.99714+](records/icoindod/icoindod_n53.json) |
+| 54 | [5.82842+](records/cubinoct/cubinoct_n54.json) ≈ 2√2 + 3 | [3.47436+](records/octincub/octincub_n54.json) |  | [6.66329+](records/dodinico/dodinico_n54.json) | [3.01841+](records/icoindod/icoindod_n54.json) |
+| 55 | [5.91421+](records/cubinoct/cubinoct_n55.json) ≈ √2 + 9/2 | [3.47436+](records/octincub/octincub_n55.json) |  | [6.66329+](records/dodinico/dodinico_n55.json) | [3.03097+](records/icoindod/icoindod_n55.json) |
 | 56 | [5.91421+](records/cubinoct/cubinoct_n56.json) ≈ √2 + 9/2 | [3.47576+](records/octincub/octincub_n56.json) |  | [6.86952+](records/dodinico/dodinico_n56.json) | [3.04006+](records/icoindod/icoindod_n56.json) |
 | 57 | [5.91421+](records/cubinoct/cubinoct_n57.json) ≈ √2 + 9/2 | [3.47576+](records/octincub/octincub_n57.json) |  | [7.02911+](records/dodinico/dodinico_n57.json) | [3.04325+](records/icoindod/icoindod_n57.json) |
 | 58 | [5.91421+](records/cubinoct/cubinoct_n58.json) ≈ √2 + 9/2 | [3.48816+](records/octincub/octincub_n58.json) |  | [7.08980+](records/dodinico/dodinico_n58.json) | [3.07123+](records/icoindod/icoindod_n58.json) |

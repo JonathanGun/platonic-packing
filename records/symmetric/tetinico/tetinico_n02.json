@@ -1,0 +1,88 @@
+{
+ "problem": "min/tetrahedra_in_icosahedron",
+ "piece": "tetrahedron",
+ "container": "icosahedron",
+ "n": 2,
+ "s": 0.85851,
+ "s_plus": "0.85851+",
+ "s_full": 0.8585154977078,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001977996375e-07,
+  "min_wall_gap": 1.0132419014929894e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   3.623168646764971e-07,
+   0.10731486437806655,
+   0.17363814950393058,
+   0.23479968290628578,
+   -0.8275453235427356,
+   -0.5067579437648818,
+   0.05687031581454188
+  ],
+  [
+   -3.623168646355035e-07,
+   -0.10731486437806646,
+   -0.17363814950393047,
+   0.3985453644169824,
+   0.31811859249561547,
+   -0.41913446201279697,
+   -0.7511913580197703
+  ]
+ ],
+ "record_id": "tetinico_n02",
+ "title": "2 unit tetrahedra in an icosahedron",
+ "source": {
+  "hash": "67fe6dd922a3f861",
+  "clear": 1e-07,
+  "cap": 0.9321764343995
+ },
+ "s_tight": 0.858515365522,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 0.4762736678874515,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/tetinico/tetinico_n02_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l4/m1/n2/platonic_n2_m1_l4.html"
+ },
+ "density": 0.17073607564072385,
+ "symmetrized": {
+  "from": "records/tetinico/tetinico_n02.json",
+  "from_source_hash": "67fe6dd922a3f861",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 0,
+   "stabilizer_sum": 0,
+   "stabilizers": [
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 4,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 2,
+   "stabilizers": [
+    2,
+    2
+   ]
+  },
+  "method": "P2m: C2h-symmetric packing (order 4) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/tetinico_n02.json"
+ }
+}

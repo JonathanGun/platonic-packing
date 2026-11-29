@@ -1,0 +1,95 @@
+{
+ "problem": "min/cubes_in_cube",
+ "piece": "cube",
+ "container": "cube",
+ "n": 3,
+ "s": 2.0,
+ "s_plus": "2.00000+",
+ "s_full": 2.0000003000001,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000002004240116e-07,
+  "min_wall_gap": 1.00000039804371e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   -0.50000005000001,
+   0.50000005000001,
+   0.50000005000001,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  [
+   0.50000005000001,
+   -0.50000005000001,
+   0.50000005000001,
+   0.7071067811865476,
+   -2.836136585809187e-20,
+   -2.836136585809187e-20,
+   0.7071067811865475
+  ],
+  [
+   -0.50000005000001,
+   -0.50000005000001,
+   -0.50000005000001,
+   0.5,
+   0.5,
+   -0.5,
+   -0.5
+  ]
+ ],
+ "record_id": "cubincub_n03",
+ "title": "3 unit cubes in a cube",
+ "source": {
+  "hash": "62e77b4987b06ae4",
+  "clear": 1e-07,
+  "cap": 2.0000003000001
+ },
+ "s_tight": 2.0,
+ "closed_form_conjecture": "2",
+ "volume_lower_bound": 1.4422495703074083,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "monotone",
+  "from_n": 4,
+  "removed": 2
+ },
+ "density": 0.3749998312499944,
+ "symmetrized": {
+  "from": "records/cubincub/cubincub_n03.json",
+  "from_source_hash": "62e77b4987b06ae4",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 2,
+   "symmetric_pieces": 3,
+   "stabilizer_sum": 7,
+   "stabilizers": [
+    6,
+    2,
+    2
+   ]
+  },
+  "after": {
+   "packing_group": 6,
+   "symmetric_pieces": 3,
+   "stabilizer_sum": 15,
+   "stabilizers": [
+    6,
+    6,
+    6
+   ]
+  },
+  "method": "P2m: C3v-symmetric packing (order 6) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubincub_n03.json"
+ }
+}

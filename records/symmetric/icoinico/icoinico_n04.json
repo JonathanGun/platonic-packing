@@ -1,0 +1,106 @@
+{
+ "problem": "min/icosahedra_in_icosahedron",
+ "piece": "icosahedron",
+ "container": "icosahedron",
+ "n": 4,
+ "s": 2.14589,
+ "s_plus": "2.14589+",
+ "s_full": 2.1458982418782,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001944565629e-07,
+  "min_wall_gap": 1.000000895423625e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   0.5000000330792339,
+   0.5000000330792337,
+   -0.5000000330792337,
+   0.4999999999999998,
+   0.5000000000000001,
+   -0.5000000000000001,
+   0.5
+  ],
+  [
+   -0.0011279042977876256,
+   0.5708578052043173,
+   0.926620223351417,
+   1.7153889107776465e-16,
+   -0.3090169943749477,
+   -0.8090169943749472,
+   -0.5000000000000003
+  ],
+  [
+   0.5708578052043168,
+   -0.9266202233514164,
+   0.0011279042977878628,
+   0.30901699437494695,
+   -0.8090169943749476,
+   -2.0584666929331744e-16,
+   -0.5000000000000002
+  ],
+  [
+   -0.926620223351417,
+   -0.0011279042977876256,
+   -0.5708578052043173,
+   0.3090169943749472,
+   -0.4999999999999998,
+   0.8090169943749477,
+   1.0292333464665871e-16
+  ]
+ ],
+ "record_id": "icoinico_n04",
+ "title": "4 unit icosahedra in an icosahedron",
+ "source": {
+  "hash": "b1e2f121ea891bde",
+  "clear": 1e-07,
+  "cap": 2.2360681915931
+ },
+ "s_tight": 2.14589803375,
+ "closed_form_conjecture": "(11 - 3\u221a5)/2",
+ "volume_lower_bound": 1.5874010519681994,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "import",
+  "mode": "improved",
+  "seed": 13
+ },
+ "density": 0.4047926511693015,
+ "symmetrized": {
+  "from": "records/icoinico/icoinico_n04.json",
+  "from_source_hash": "b1e2f121ea891bde",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 6,
+   "stabilizers": [
+    6,
+    2,
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 6,
+   "symmetric_pieces": 4,
+   "stabilizer_sum": 8,
+   "stabilizers": [
+    6,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: C3v-symmetric packing (order 6) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/icoinico_n04.json"
+ }
+}

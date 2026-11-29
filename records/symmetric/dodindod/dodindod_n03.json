@@ -1,0 +1,95 @@
+{
+ "problem": "min/dodecahedra_in_dodecahedron",
+ "piece": "dodecahedron",
+ "container": "dodecahedron",
+ "n": 3,
+ "s": 2.0,
+ "s_plus": "2.00000+",
+ "s_full": 2.0000001347084,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000000946699931e-07,
+  "min_wall_gap": 1.0000000250087737e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   0.40450851535103866,
+   0.6545085265767391,
+   -1.0590170419277782,
+   0.5,
+   0.3090169943749474,
+   -0.8090169943749476,
+   3.430777821555291e-17
+  ],
+  [
+   0.6545085265767391,
+   -1.0590170419277782,
+   0.40450851535103866,
+   0.0,
+   0.5000000000000001,
+   0.8090169943749473,
+   -0.3090169943749474
+  ],
+  [
+   -1.0590170419277782,
+   0.40450851535103866,
+   0.6545085265767391,
+   0.5,
+   0.8090169943749475,
+   0.0,
+   -0.30901699437494734
+  ]
+ ],
+ "record_id": "dodindod_n03",
+ "title": "3 unit dodecahedra in a dodecahedron",
+ "source": {
+  "hash": "7b0284c704ee46f2",
+  "clear": 1e-07,
+  "cap": 2.0000001347084
+ },
+ "s_tight": 2.0,
+ "closed_form_conjecture": "2",
+ "volume_lower_bound": 1.4422495703074083,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "import",
+  "mode": "improved",
+  "seed": 8
+ },
+ "density": 0.3749999242265352,
+ "symmetrized": {
+  "from": "records/dodindod/dodindod_n03.json",
+  "from_source_hash": "7b0284c704ee46f2",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 3,
+   "stabilizer_sum": 3,
+   "stabilizers": [
+    2,
+    2,
+    2
+   ]
+  },
+  "after": {
+   "packing_group": 6,
+   "symmetric_pieces": 3,
+   "stabilizer_sum": 9,
+   "stabilizers": [
+    4,
+    4,
+    4
+   ]
+  },
+  "method": "P2m: D3-symmetric packing (order 6) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/dodindod_n03.json"
+ }
+}

@@ -1,0 +1,262 @@
+{
+ "problem": "min/icosahedra_in_octahedron",
+ "piece": "icosahedron",
+ "container": "octahedron",
+ "n": 18,
+ "s": 5.16281,
+ "s_plus": "5.16281+",
+ "s_full": 5.1628109837191,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001920973389e-07,
+  "min_wall_gap": 4.1614135914969097e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-28",
+ "pieces": [
+  [
+   2.341640941419239,
+   0.0,
+   0.0,
+   0.5720614028176843,
+   0.13504537836886343,
+   -0.5720614028176844,
+   0.5720614028176845
+  ],
+  [
+   -2.341640941419239,
+   0.0,
+   0.0,
+   0.5720614028176848,
+   0.5720614028176844,
+   0.572061402817684,
+   -0.13504537836886293
+  ],
+  [
+   0.0,
+   2.341640941419239,
+   0.0,
+   0.21850801222441055,
+   0.21850801222441046,
+   0.21850801222441044,
+   -0.9256147934109581
+  ],
+  [
+   0.0,
+   -2.341640941419239,
+   0.0,
+   0.21850801222441069,
+   -0.21850801222441077,
+   -0.925614793410958,
+   -0.21850801222441044
+  ],
+  [
+   0.0,
+   0.0,
+   2.341640941419239,
+   0.353553390593274,
+   -0.7905694150420947,
+   -0.353553390593274,
+   0.35355339059327384
+  ],
+  [
+   0.0,
+   0.0,
+   -2.341640941419239,
+   0.7905694150420949,
+   0.3535533905932736,
+   -0.35355339059327395,
+   -0.3535533905932737
+  ],
+  [
+   -1.1708204707096195,
+   0.0,
+   1.1708204707096193,
+   0.13504537836886404,
+   -0.572061402817685,
+   0.5720614028176843,
+   0.5720614028176836
+  ],
+  [
+   -1.1708204707096195,
+   0.0,
+   -1.1708204707096193,
+   0.5720614028176848,
+   0.13504537836886418,
+   -0.5720614028176836,
+   0.5720614028176843
+  ],
+  [
+   1.1708204707096195,
+   0.0,
+   1.1708204707096193,
+   0.5720614028176837,
+   0.5720614028176839,
+   0.5720614028176854,
+   -0.13504537836886396
+  ],
+  [
+   1.1708204707096195,
+   0.0,
+   -1.1708204707096193,
+   0.5720614028176844,
+   -0.5720614028176834,
+   -0.13504537836886404,
+   -0.5720614028176851
+  ],
+  [
+   1.1708204707096193,
+   -1.1708204707096195,
+   0.0,
+   0.2185080122244092,
+   0.21850801222441088,
+   0.21850801222441021,
+   -0.9256147934109584
+  ],
+  [
+   -1.1708204707096193,
+   -1.1708204707096195,
+   0.0,
+   0.21850801222441024,
+   0.9256147934109583,
+   -0.21850801222440924,
+   0.2185080122244109
+  ],
+  [
+   1.1708204707096193,
+   1.1708204707096195,
+   0.0,
+   0.2185080122244109,
+   -0.21850801222440924,
+   -0.9256147934109583,
+   -0.21850801222441024
+  ],
+  [
+   -1.1708204707096193,
+   1.1708204707096195,
+   0.0,
+   0.9256147934109584,
+   -0.21850801222441021,
+   0.21850801222441088,
+   0.2185080122244092
+  ],
+  [
+   0.0,
+   1.1708204707096193,
+   -1.1708204707096195,
+   0.35355339059327323,
+   -0.3535533905932743,
+   0.7905694150420943,
+   -0.3535533905932749
+  ],
+  [
+   0.0,
+   -1.1708204707096193,
+   -1.1708204707096195,
+   0.3535533905932748,
+   -0.7905694150420944,
+   -0.3535533905932742,
+   0.35355339059327334
+  ],
+  [
+   0.0,
+   1.1708204707096193,
+   1.1708204707096195,
+   0.7905694150420943,
+   0.35355339059327484,
+   -0.3535533905932734,
+   -0.35355339059327423
+  ],
+  [
+   0.0,
+   -1.1708204707096193,
+   1.1708204707096195,
+   0.3535533905932743,
+   0.35355339059327323,
+   0.3535533905932749,
+   0.7905694150420943
+  ]
+ ],
+ "record_id": "icoinoct_n18",
+ "title": "18 unit icosahedra in an octahedron",
+ "source": {
+  "hash": "ea4d9d0a0cb5c00a",
+  "clear": 1e-07,
+  "cap": 5.1628109837191
+ },
+ "s_tight": 5.16281073877,
+ "closed_form_conjecture": "7\u221a2/4 + 17\u221a10/20",
+ "volume_lower_bound": 4.367413030156119,
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/103)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "community",
+  "lineage": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/103",
+  "submitted_by": "konoha-ily2",
+  "record_file": "records/community/icoinoct/icoinoct_n18_submission_103_03aac1733ba2.json"
+ },
+ "density": 0.6053605568440773,
+ "symmetrized": {
+  "from": "records/icoinoct/icoinoct_n18.json",
+  "from_source_hash": "ea4d9d0a0cb5c00a",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 4,
+   "symmetric_pieces": 18,
+   "stabilizer_sum": 50,
+   "stabilizers": [
+    24,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "after": {
+   "packing_group": 24,
+   "symmetric_pieces": 18,
+   "stabilizer_sum": 30,
+   "stabilizers": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: T-symmetric packing (order 24) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/icoinoct_n18.json"
+ }
+}

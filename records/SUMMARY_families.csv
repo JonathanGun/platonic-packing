@@ -42,9 +42,9 @@ tteintte_n41,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,41
 tteintte_n42,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,42,3.97095+,3.9709542119437,3.970953808061,,3.47603,0.6708,True,True,True,records/tteintte/tteintte_n42.json
 tteintte_n43,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,43,3.97095+,3.9709542119437,3.970953811379,,3.50340,0.6867,True,True,False,records/tteintte/tteintte_n43.json
 tteintte_n44,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,44,3.97571+,3.9757122307793,3.975711828118,,3.53035,0.7002,True,True,False,records/tteintte/tteintte_n44.json
-tteintte_n45,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,45,4.00000+,4.0000003808361,4.000000032500,,3.55689,0.7031,True,True,True,records/tteintte/tteintte_n45.json
-tteintte_n46,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,46,4.00000+,4.0000003808361,4.000000032500,,3.58305,0.7187,True,True,True,records/tteintte/tteintte_n46.json
-tteintte_n47,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,47,4.00000+,4.0000003808361,4.000000032500,,3.60883,0.7344,True,True,True,records/tteintte/tteintte_n47.json
+tteintte_n45,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,45,4.00000+,4.0000003808361,4.000000032500,4,3.55689,0.7031,True,True,True,records/tteintte/tteintte_n45.json
+tteintte_n46,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,46,4.00000+,4.0000003808361,4.000000032500,4,3.58305,0.7187,True,True,True,records/tteintte/tteintte_n46.json
+tteintte_n47,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,47,4.00000+,4.0000003808361,4.000000032500,4,3.60883,0.7344,True,True,True,records/tteintte/tteintte_n47.json
 tteintte_n48,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,48,4.00000+,4.0000003808361,4.000000124417,,3.63424,0.7500,True,True,False,records/tteintte/tteintte_n48.json
 tteintte_n49,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,49,4.12325+,4.1232513035519,4.123250863224,,3.65931,0.6990,True,True,False,records/tteintte/tteintte_n49.json
 tteintte_n50,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,50,4.15309+,4.1530953111373,4.153094846274,,3.68403,0.6980,True,True,False,records/tteintte/tteintte_n50.json

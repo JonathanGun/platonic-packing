@@ -1,0 +1,238 @@
+{
+ "problem": "min/cubes_in_cube",
+ "piece": "cube",
+ "container": "cube",
+ "n": 16,
+ "s": 3.0,
+ "s_plus": "3.00000+",
+ "s_full": 3.0000004000001,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000000195428008e-07,
+  "min_wall_gap": 1.0000002892418536e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   -1.0000001000000203,
+   -1.0000001000000203,
+   0.6366032644302173,
+   4.234426865053483e-17,
+   -0.7071067811865475,
+   0.7071067811865476,
+   -3.356988002210988e-17
+  ],
+  [
+   -1.0000001000000203,
+   -1.0000001000000203,
+   -0.6366032644302173,
+   2.2684882022662026e-16,
+   5.472336360390603e-17,
+   5.355152443906322e-17,
+   1.0
+  ],
+  [
+   -1.0000001000000203,
+   1.0000001000000203,
+   0.6366032644302173,
+   5.472336360390603e-17,
+   -2.2684882022662026e-16,
+   1.0,
+   -5.355152443906322e-17
+  ],
+  [
+   -1.0000001000000203,
+   1.0000001000000203,
+   -0.6366032644302173,
+   0.7071067811865471,
+   1.1077954648426079e-16,
+   -3.191264918226924e-17,
+   0.7071067811865481
+  ],
+  [
+   1.0000001000000203,
+   -1.0000001000000203,
+   0.6366032644302173,
+   5.472336360390603e-17,
+   -1.0,
+   2.2684882022662026e-16,
+   5.355152443906322e-17
+  ],
+  [
+   1.0000001000000203,
+   -1.0000001000000203,
+   -0.6366032644302173,
+   0.7071067811865471,
+   3.191264918226924e-17,
+   -1.1077954648426079e-16,
+   -0.7071067811865481
+  ],
+  [
+   1.0000001000000203,
+   1.0000001000000203,
+   0.6366032644302173,
+   3.356988002210988e-17,
+   0.7071067811865475,
+   0.7071067811865476,
+   -4.234426865053483e-17
+  ],
+  [
+   1.0000001000000203,
+   1.0000001000000203,
+   -0.6366032644302173,
+   1.0,
+   5.472336360390603e-17,
+   -5.355152443906322e-17,
+   2.2684882022662026e-16
+  ],
+  [
+   1.000000100000021,
+   0.0,
+   -0.9297523363976726,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  [
+   0.0,
+   1.000000100000021,
+   -0.9297523363976726,
+   0.5,
+   -0.5,
+   0.5,
+   -0.5
+  ],
+  [
+   1.000000100000021,
+   0.0,
+   0.9297523363976726,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   0.7071067811865475
+  ],
+  [
+   0.0,
+   1.000000100000021,
+   0.9297523363976726,
+   0.0,
+   0.7071067811865476,
+   0.0,
+   0.7071067811865475
+  ],
+  [
+   0.0,
+   -1.000000100000021,
+   -0.9297523363976726,
+   0.7071067811865476,
+   0.0,
+   0.7071067811865475,
+   0.0
+  ],
+  [
+   0.0,
+   -1.000000100000021,
+   0.9297523363976726,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ],
+  [
+   -1.000000100000021,
+   0.0,
+   -0.9297523363976726,
+   0.7071067811865476,
+   -0.7071067811865475,
+   0.0,
+   0.0
+  ],
+  [
+   -1.000000100000021,
+   0.0,
+   0.9297523363976726,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ]
+ ],
+ "record_id": "cubincub_n16",
+ "title": "16 unit cubes in a cube",
+ "source": {
+  "hash": "7df6605c8817b817",
+  "clear": 1e-07,
+  "cap": 3.0000004000001
+ },
+ "s_tight": 3.0,
+ "closed_form_conjecture": "3",
+ "volume_lower_bound": 2.5198420997897464,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "monotone",
+  "from_n": 17,
+  "removed": 0
+ },
+ "density": 0.5925923555555594,
+ "symmetrized": {
+  "from": "records/cubincub/cubincub_n16.json",
+  "from_source_hash": "7df6605c8817b817",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 16,
+   "stabilizer_sum": 116,
+   "stabilizers": [
+    48,
+    8,
+    8,
+    8,
+    8,
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "after": {
+   "packing_group": 16,
+   "symmetric_pieces": 16,
+   "stabilizer_sum": 16,
+   "stabilizers": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: D4h-symmetric packing (order 16) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubincub_n16.json"
+ }
+}

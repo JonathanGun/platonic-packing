@@ -11,7 +11,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 6 | [1.48797+](octinico_n06.json) | 1.487977365067 |  | 1.09039 | 0.3935 | ![](octinico_n06.png) |
 | 7 | [1.54934+](octinico_n07.json) | 1.549341331657 |  | 1.14789 | 0.4067 | ![](octinico_n07.png) |
 | 8 | [1.57136+](octinico_n08.json) | 1.571362567620 |  | 1.20013 | 0.4455 | ![](octinico_n08.png) |
-| 9 | [1.62979+](octinico_n09.json) | 1.629792166748 |  | 1.24819 | 0.4492 | ![](octinico_n09.png) |
+| 9 | [1.62054+](octinico_n09.json) | 1.620544672743 |  | 1.24819 | 0.4569 | ![](octinico_n09.png) |
 | 10 | [1.66511+](octinico_n10.json) | 1.665114364763 |  | 1.29281 | 0.4680 | ![](octinico_n10.png) |
 | 11 | [1.68871+](octinico_n11.json) | 1.688717481915 |  | 1.33454 | 0.4935 | ![](octinico_n11.png) |
 | 12 | [1.69582+](octinico_n12.json) | 1.695823202261 |  | 1.37381 | 0.5317 | ![](octinico_n12.png) |
@@ -19,11 +19,11 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 14 | [1.79965+](octinico_n14.json) | 1.799657741765 |  | 1.44625 | 0.5190 | ![](octinico_n14.png) |
 | 15 | [1.83909+](octinico_n15.json) | 1.839092704639 |  | 1.47989 | 0.5211 | ![](octinico_n15.png) |
 | 16 | [1.89259+](octinico_n16.json) | 1.892599419197 |  | 1.51207 | 0.5100 | ![](octinico_n16.png) |
-| 17 | [1.93714+](octinico_n17.json) | 1.937147478079 |  | 1.54294 | 0.5053 | ![](octinico_n17.png) |
+| 17 | [1.92879+](octinico_n17.json) | 1.928798952594 |  | 1.54294 | 0.5119 | ![](octinico_n17.png) |
 | 18 | [1.97909+](octinico_n18.json) | 1.979094095218 |  | 1.57262 | 0.5017 | ![](octinico_n18.png) |
 | 19 | [2.01303+](octinico_n19.json) | 2.013035471282 |  | 1.60122 | 0.5033 | ![](octinico_n19.png) |
 | 20 | [2.05278+](octinico_n20.json) | 2.052786365218 |  | 1.62883 | 0.4996 | ![](octinico_n20.png) |
-| 21 | [2.09071+](octinico_n21.json) | 2.090715291011 |  | 1.65554 | 0.4965 | ![](octinico_n21.png) |
+| 21 | [2.08036+](octinico_n21.json) | 2.080363212419 |  | 1.65554 | 0.5040 | ![](octinico_n21.png) |
 | 22 | [2.13473+](octinico_n22.json) | 2.134732175671 |  | 1.68141 | 0.4886 | ![](octinico_n22.png) |
 | 23 | [2.15210+](octinico_n23.json) | 2.152108637206 |  | 1.70651 | 0.4986 | ![](octinico_n23.png) |
 | 24 | [2.19441+](octinico_n24.json) | 2.194416287427 |  | 1.73089 | 0.4907 | ![](octinico_n24.png) |
@@ -82,7 +82,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 77 | [3.10171+](octinico_n77.json) | 3.101717688226 |  | 2.55288 | 0.5575 | ![](octinico_n77.png) |
 | 78 | [3.10330+](octinico_n78.json) | 3.103306525258 |  | 2.56388 | 0.5639 | ![](octinico_n78.png) |
 | 79 | [3.10425+](octinico_n79.json) | 3.104253485235 |  | 2.57479 | 0.5706 | ![](octinico_n79.png) |
-| 80 | [3.10698+](octinico_n80.json) | 3.106984486150 |  | 2.58561 | 0.5763 | ![](octinico_n80.png) |
+| 80 | [3.10578+](octinico_n80.json) | 3.105788836367 |  | 2.58561 | 0.5770 | ![](octinico_n80.png) |
 | 81 | [3.17504+](octinico_n81.json) | 3.175048412327 |  | 2.59634 | 0.5468 | ![](octinico_n81.png) |
 | 82 | [3.19007+](octinico_n82.json) | 3.190079729934 |  | 2.60698 | 0.5458 | ![](octinico_n82.png) |
 | 83 | [3.19892+](octinico_n83.json) | 3.198923667038 |  | 2.61754 | 0.5479 | ![](octinico_n83.png) |

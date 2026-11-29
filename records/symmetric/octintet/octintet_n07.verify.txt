@@ -1,0 +1,4 @@
+7 unit octahedra in a tetrahedron of edge s = 4.0000007354411000
+min wall gap = 1.001208118634e-07
+min pair gap = 1.000006472074e-07
+VALID

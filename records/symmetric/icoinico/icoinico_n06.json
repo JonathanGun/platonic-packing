@@ -1,0 +1,128 @@
+{
+ "problem": "min/icosahedra_in_icosahedron",
+ "piece": "icosahedron",
+ "container": "icosahedron",
+ "n": 6,
+ "s": 2.34164,
+ "s_plus": "2.34164+",
+ "s_full": 2.3416410075777,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001864632267e-07,
+  "min_wall_gap": 1.0294391716847429e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   0.2236068099939681,
+   -0.8090170443749576,
+   -0.7236068465965153,
+   0.8090169943749473,
+   0.3090169943749476,
+   -0.5000000000000001,
+   -1.3723111286221166e-16
+  ],
+  [
+   -1.085410265282695,
+   -1.1781938000228565e-16,
+   -0.22360681569480959,
+   0.30901699437494756,
+   -6.861555643110582e-17,
+   -0.4999999999999999,
+   0.8090169943749476
+  ],
+  [
+   -0.2236068099939681,
+   -0.8090170443749576,
+   0.7236068465965153,
+   0.49999999999999944,
+   -0.5000000000000006,
+   -0.4999999999999999,
+   -0.5000000000000001
+  ],
+  [
+   0.2236068099939681,
+   0.8090170443749576,
+   -0.7236068465965153,
+   1.0,
+   -1.2653814092031114e-16,
+   -3.180505952355743e-17,
+   -5.0210307977331636e-17
+  ],
+  [
+   -0.22360680999396776,
+   0.8090170443749575,
+   0.7236068465965146,
+   0.8090169943749475,
+   -0.49999999999999994,
+   -1.3723111286221163e-16,
+   -0.3090169943749474
+  ],
+  [
+   1.085410265282695,
+   -1.1781938000228565e-16,
+   0.22360681569480959,
+   0.8090169943749471,
+   -1.7153889107776462e-16,
+   0.3090169943749476,
+   0.5000000000000004
+  ]
+ ],
+ "record_id": "icoinico_n06",
+ "title": "6 unit icosahedra in an icosahedron",
+ "source": {
+  "hash": "f32af2eb4bef50b7",
+  "clear": 1e-07,
+  "cap": 2.4493162486317
+ },
+ "s_tight": 2.3416407865,
+ "closed_form_conjecture": "(5 + 3\u221a5)/5",
+ "volume_lower_bound": 1.8171205928321397,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "import",
+  "mode": "improved",
+  "seed": 9
+ },
+ "density": 0.4672941082640724,
+ "symmetrized": {
+  "from": "records/icoinico/icoinico_n06.json",
+  "from_source_hash": "f32af2eb4bef50b7",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 2,
+   "stabilizers": [
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 12,
+   "symmetric_pieces": 6,
+   "stabilizer_sum": 6,
+   "stabilizers": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: D3d-symmetric packing (order 12) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/icoinico_n06.json"
+ }
+}

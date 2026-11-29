@@ -1,0 +1,154 @@
+{
+ "problem": "min/cubes_in_tetrahedron",
+ "piece": "cube",
+ "container": "tetrahedron",
+ "n": 8,
+ "s": 5.55749,
+ "s_plus": "5.55749+",
+ "s_full": 5.5574949039397,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001959831195e-07,
+  "min_wall_gap": 1.2845846741882383e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-11-11",
+ "pieces": [
+  [
+   -0.0031631312150073427,
+   0.9792723843426395,
+   -0.1227362870840577,
+   0.45576803893928247,
+   -0.7045563426109882,
+   0.540625096237162,
+   -0.060003000646866055
+  ],
+  [
+   -0.0031631312150073427,
+   -0.9792723843426395,
+   0.1227362870840577,
+   0.7045563426109882,
+   0.45576803893928247,
+   0.060003000646866055,
+   0.540625096237162
+  ],
+  [
+   0.0031631312150073427,
+   -0.1227362870840577,
+   -0.9792723843426395,
+   0.424708200277867,
+   0.8204732385702834,
+   -0.3398511429799874,
+   -0.17591989660616117
+  ],
+  [
+   0.0031631312150073427,
+   0.1227362870840577,
+   0.9792723843426395,
+   0.8204732385702833,
+   -0.42470820027786693,
+   -0.17591989660616114,
+   0.33985114297998736
+  ],
+  [
+   -0.8298431389812975,
+   -0.9792723843426396,
+   0.7102699831122473,
+   0.11591689595929508,
+   -0.36470519963100095,
+   -0.2798481423331213,
+   -0.8804762392171493
+  ],
+  [
+   -0.8298431389812975,
+   0.9792723843426396,
+   -0.7102699831122473,
+   0.36470519963100106,
+   0.11591689595929511,
+   0.8804762392171493,
+   -0.2798481423331214
+  ],
+  [
+   0.8298431389812975,
+   0.7102699831122473,
+   0.9792723843426396,
+   0.4247082002778669,
+   -0.3398511429799874,
+   -0.8204732385702834,
+   -0.17591989660616114
+  ],
+  [
+   0.8298431389812975,
+   -0.7102699831122473,
+   -0.9792723843426396,
+   0.3398511429799874,
+   0.42470820027786693,
+   0.17591989660616114,
+   -0.8204732385702833
+  ]
+ ],
+ "record_id": "cubintet_n08",
+ "title": "8 unit cubes in a tetrahedron",
+ "source": {
+  "hash": "12080d84c7ec2f50",
+  "clear": 1e-07,
+  "cap": 5.6114976051091
+ },
+ "s_tight": 5.557494414042,
+ "closed_form_conjecture": "2\u221a6/3 + 10\u221a3/9 + 2",
+ "volume_lower_bound": 4.07929780531101,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/cubintet/cubintet_n08_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l1/m3/n8/platonic_n8_m3_l1.html"
+ },
+ "density": 0.3954749827682522,
+ "symmetrized": {
+  "from": "records/cubintet/cubintet_n08.json",
+  "from_source_hash": "12080d84c7ec2f50",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 0,
+   "stabilizer_sum": 0,
+   "stabilizers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 4,
+   "symmetric_pieces": 0,
+   "stabilizer_sum": 0,
+   "stabilizers": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "method": "P2m: S4-symmetric packing (order 4) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubintet_n08.json"
+ }
+}

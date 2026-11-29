@@ -1,4 +1,4 @@
 7 unit octahedra in a dodecahedron of edge s = 1.0130586337092999
-min wall gap = 1.000000791063e-07
-min pair gap = 2.457906094558e-07
+min wall gap = 1.000000795504e-07
+min pair gap = 2.457906094072e-07
 VALID

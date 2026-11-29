@@ -3,121 +3,120 @@
  "piece": "octahedron",
  "container": "icosahedron",
  "n": 9,
- "s": 1.62979,
- "s_plus": "1.62979+",
- "s_full": 1.629792293324,
+ "s": 1.62054,
+ "s_plus": "1.62054+",
+ "s_full": 1.6205448050603,
  "measure": "edge length of the container divided by the edge length of the pieces",
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 2.4795709308716996e-07,
-  "min_wall_gap": 1.0000005157273506e-07
+  "min_pair_gap": 1.0000001890442256e-07,
+  "min_wall_gap": 1.0000007444332937e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
  "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
- "date": "2026-11-11",
+ "date": "2026-11-29",
  "pieces": [
   [
-   -0.6874467385899443,
-   0.11942631766675983,
-   -0.5191395985607402,
-   0.5379505142742477,
-   0.09720425600641272,
-   -0.8364704095198503,
-   0.038442565002950124
+   0.0,
+   0.0,
+   0.0,
+   1.7153889107776454e-17,
+   0.30901699437494756,
+   0.8090169943749475,
+   -0.5
   ],
   [
-   0.6350554231162898,
-   0.13828060650088392,
-   0.5671971643783381,
-   0.8541013966832917,
-   0.47723024050797674,
-   -0.20587765856672954,
-   0.019403387112314083
+   0.29134405198143054,
+   0.0,
+   0.7627486305075009,
+   0.17841104707162578,
+   -0.11026409542888355,
+   0.9341723589627157,
+   -0.28867513105927795
   ],
   [
-   -0.05196711423076927,
-   -0.37989232024282454,
-   -0.7634879345017413,
-   0.44354286894294587,
-   0.5831089160704502,
-   -0.009840695170302385,
-   -0.6805562990139542
+   -0.4714045785260705,
+   0.4714045785260705,
+   0.4714045785260701,
+   0.7557613118910899,
+   -0.11026408398765214,
+   -1.4690127784486896e-16,
+   -0.6454972279034379
   ],
   [
-   0.7522131696967225,
-   -0.08570293998353319,
-   -0.4002385868967419,
-   0.34354635999004,
-   0.8845462278373534,
-   0.17139804285737967,
-   -0.2649086262486798
+   0.7627486305075006,
+   0.29134405198143043,
+   6.213320813134136e-16,
+   0.3568220897730901,
+   -0.28867513813034784,
+   0.7557613162612515,
+   0.46708617376074213
   ],
   [
-   -0.5664346079771084,
-   -0.658810529303038,
-   0.055115794417336,
-   0.7413107387076828,
-   0.3551720589327313,
-   0.20245108232837727,
-   0.5322825908239182
+   -6.213320813134138e-16,
+   0.7627486305075006,
+   -0.29134405198143043,
+   0.5773502691896261,
+   0.6454972208323676,
+   -0.17841104270146435,
+   -0.4670861852019736
   ],
   [
-   -0.4124998349895498,
-   0.7064916031127982,
-   0.15470254631226477,
-   0.2522554806907052,
-   0.7802602560126302,
-   0.2135753241300157,
-   -0.5309865217417152
+   -0.29134405198143043,
+   -6.213320813134137e-16,
+   -0.7627486305075006,
+   0.28867513813034784,
+   -0.46708617376074246,
+   -0.7557613162612512,
+   -0.35682208977309005
   ],
   [
-   0.4264869326944556,
-   -0.744569813854627,
-   0.14038733940038717,
-   0.8568873722129685,
-   0.20097449618122293,
-   0.004513707061149372,
-   -0.4746924369265044
+   0.0,
+   -0.7627486305075009,
+   0.29134405198143054,
+   0.467086173760742,
+   0.35682208977308993,
+   0.7557613162612515,
+   -0.2886751381303476
   ],
   [
-   -0.3333714101064266,
-   -0.10300112523891207,
-   0.6709355365652481,
-   0.2692662599059506,
-   -0.9073440502082998,
-   -0.316068684791137,
-   0.06574984655693554
+   0.4714045785260705,
+   -0.4714045785260701,
+   -0.4714045785260705,
+   0.11026408398765197,
+   -6.426930905713016e-17,
+   -0.7557613118910903,
+   -0.6454972279034374
   ],
   [
-   0.37786821750247385,
-   0.7258861635480163,
-   -0.17326758507621454,
-   0.2012961086790459,
-   0.3242287654399146,
-   0.9240830727688233,
-   0.020641194590246898
+   -0.7627486305075009,
+   -0.29134405198143054,
+   0.0,
+   0.46708618520197354,
+   0.6454972208323679,
+   0.5773502691896257,
+   0.17841104270146407
   ]
  ],
  "record_id": "octinico_n09",
  "title": "9 unit octahedra in an icosahedron",
  "source": {
-  "hash": "5aa3a43034ddc775",
+  "hash": "3b45d3b22a5186bc",
   "clear": 1e-07,
   "cap": 1.6651144974304
  },
- "s_tight": 1.629792166748,
+ "s_tight": 1.620544672743,
  "closed_form_conjecture": null,
  "volume_lower_bound": 1.2481901164043445,
- "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/105; refinement of the packing by Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing))",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/164)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "community",
   "lineage": "konoha-ily2 (Hirotaka Nakano)",
-  "issue": "https://github.com/alejandrozu/platonic-packing/issues/105",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
   "submitted_by": "konoha-ily2",
-  "record_file": "records/community/octinico/octinico_n09_submission_105_b7574f9b0560.json",
-  "refines": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik"
+  "record_file": "records/community/octinico/octinico_n09_submission_164_7a4820641e23.json"
  },
- "density": 0.4492058862965746
+ "density": 0.45693990722924593
 }
