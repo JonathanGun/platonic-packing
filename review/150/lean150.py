@@ -122,7 +122,7 @@ def plan(lean_dir, out, built_file=None):
     for rule in (json.load(open(sf)).get('rules', []) if os.path.exists(sf) else []):
         for m in heavy:
             rest = m[len(rule['prefix']):] if m.startswith(rule['prefix']) else ''
-            if rest and rest.split('_p')[0].isdigit() and 'hours_per_theorem' in rule:
+            if rest and re.match(r'^\d+(_[pq]\d+)?$', rest) and 'hours_per_theorem' in rule:
                 r = blocks(open(os.path.join(lean_dir, mods[m]['path'])).read())
                 measured[m] = (len(r[1]) if r else 30) * rule['hours_per_theorem'], rule.get('procs', 1)
     # this wave: heavy modules whose heavy dependencies are all built already (earlier waves)
@@ -173,7 +173,8 @@ def lean_bin():
 
 def mem_need(m):
     """memory to reserve for compiling m, in MB (from the runners' max_rss: D44 far segments up to 13.4 GB, other D44
-    certificate modules up to 9.4 GB, the rest below 3.5 GB)"""
+    certificate modules up to 9.4 GB, the rest below 3.5 GB; far segments re-proved through the chunks 4.4 GB)"""
+    if m.startswith('PackLean.D44.') and '.KR.Far' in m and re.search(r'_q\d+$', m): return 5500   # re-proved through the chunks
     if m.startswith('PackLean.D44.') and '.KR.Far' in m: return 14000
     if m.startswith('PackLean.D44.'): return 9500
     return 3500
@@ -298,7 +299,12 @@ def split(lean_dir, spec_file, built_file=None):
     names and proofs are the same; only the files they are compiled in change. Deterministic, so every job agrees."""
     spec = json.load(open(spec_file))
     built = set(open(built_file).read().split()) if built_file and os.path.exists(built_file) else set()
-    mods = scan(lean_dir); n = 0
+    mods = scan(lean_dir); n = 0; chunks = {}
+    import shutil
+    src = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lean', 'SegChunk.lean')
+    if any(r.get('reprove') for r in spec['rules']):
+        os.makedirs(os.path.join(lean_dir, 'PackLean', 'Review150'), exist_ok=True)
+        shutil.copy(src, os.path.join(lean_dir, 'PackLean', 'Review150', 'SegChunk.lean'))
     for rule in spec['rules']:
         for m in sorted(mods):
             if not m.startswith(rule['prefix']) or not m[len(rule['prefix']):].isdigit() or m in built: continue
@@ -310,14 +316,89 @@ def split(lean_dir, spec_file, built_file=None):
             imp = [i for i, l in enumerate(hl) if l.startswith('import ')]
             ns = [l[10:].strip() for l in hl if l.startswith('namespace ')]
             k = rule['per_part']; parts = []
+            if rule.get('reprove'):
+                case = m.split('.')[2]
+                if case not in chunks: chunks[case] = chunk_module(lean_dir, case)
+                ch = chunks[case]
+                bl = [b[:-1] + [reprove(b[-1], case, ch) or b[-1]] for b in bl]
+                hl2 = hl[:imp[-1] + 1] + ['import PackLean.Review150.SegChunk', f"import {ch['module']}"] + hl[imp[-1] + 1:]
+                header2 = '\n'.join(hl2)
+            else: header2 = header
+            sfx = '_q' if rule.get('reprove') else '_p'    # re-proved parts get their own names (old _p oleans stay unused)
             for j in range(0, len(bl), k):
-                pm = f'{m}_p{j // k}'; pp = mods[m]['path'][:-5] + f'_p{j // k}.lean'
-                body = header + '\n' + '\n'.join('\n'.join(b) for b in bl[j:j + k]) + '\n' + (f'\nend {ns[0]}\n' if ns else '')
+                pm = f'{m}{sfx}{j // k}'; pp = mods[m]['path'][:-5] + f'{sfx}{j // k}.lean'
+                body = header2 + '\n' + '\n'.join('\n'.join(b) for b in bl[j:j + k]) + '\n' + (f'\nend {ns[0]}\n' if ns else '')
                 open(os.path.join(lean_dir, pp), 'w').write(body); parts.append(pm)
             new = hl[:imp[0]] + [f'import {pm}' for pm in parts] + hl[imp[-1] + 1:]
             open(path, 'w').write('\n'.join(new) + '\n' + tail.lstrip('\n'))
             n += 1
     print(json.dumps({'split_modules': n}))
+
+
+def list_len(text):
+    """number of elements of the one list literal `[ ... ]` in a chunk file, counted at bracket depth 1"""
+    i = text.index(':= [') + 3; depth = 0; n = 0; seen = False
+    for ch in text[i:]:
+        if ch in '[(⟨{': depth += 1
+        elif ch in '])⟩}':
+            depth -= 1
+            if depth == 0: return n + (1 if seen else 0)
+        elif ch == ',' and depth == 1: n += 1; continue
+        if depth >= 1 and not ch.isspace() and ch not in '[': seen = True
+    raise ValueError('unterminated list')
+
+
+def chunk_module(lean_dir, case):
+    """PackLean/Review150/Chunks/<case>.lean: the lengths of the token chunks of D44.<case>.toks (checked by the kernel),
+    the suffixes toks.drop o_c, and their two-chunk form, for runR_in2"""
+    base = os.path.join(lean_dir, 'PackLean', 'D44', case)
+    far = open(os.path.join(base, 'Far.lean')).read()
+    line = next(l for l in far.split('\n') if l.startswith('def toks : List Tok := '))
+    names = [x.strip() for x in line.split(':=', 1)[1].split('++')]
+    lens = [list_len(open(os.path.join(base, 'Tok' + n[4:] + '.lean')).read()) for n in names]
+    off = [sum(lens[:c]) for c in range(len(names))]
+    ns = f'PackLean.Review150.{case}'
+    out = [f'-- Review of #150, generated by review/150/lean150.py (chunk_module): the token chunks of D44.{case}.toks.',
+           'import PackLean.Review150.SegChunk', f'import PackLean.D44.{case}.Far', '', f'namespace {ns}',
+           f'open PackLean.D16 PackLean.D44.{case}', '']
+    for n, L in zip(names, lens):
+        out += ['set_option maxRecDepth 100000 in', f'theorem len_{n} : {n}.length = {L} := by decide']
+    k = len(names)
+    out.append(f'def R{k - 1:03d} : List Tok := {names[-1]}')
+    for c in range(k - 2, -1, -1): out.append(f'def R{c:03d} : List Tok := {names[c]} ++ R{c + 1:03d}')
+    out.append(f'theorem suf000 : toks.drop 0 = R000 := by simp only [List.drop_zero, toks, ' + ', '.join(f'R{c:03d}' for c in range(k)) + ', List.append_assoc]')
+    for c in range(1, k):
+        out.append(f'theorem suf{c:03d} : toks.drop {off[c]} = R{c:03d} := by')
+        out.append(f'  rw [show ({off[c]} : Nat) = {off[c - 1]} + {lens[c - 1]} from rfl, ← List.drop_drop, suf{c - 1:03d}, R{c - 1:03d}, List.drop_left\' len_{names[c - 1]}]')
+    for c in range(k):
+        if c <= k - 3: proof = f'by rw [suf{c:03d}]; rfl'
+        elif c == k - 2: proof = f'by rw [suf{c:03d}]; simp only [R{c:03d}, R{c + 1:03d}, List.append_nil]'
+        else: proof = f'by rw [suf{c:03d}]; simp only [R{c:03d}, List.append_nil]'
+        b = names[c + 1] if c + 1 < k else '([] : List Tok)'
+        rest = f'R{c + 2:03d}' if c + 2 < k else '([] : List Tok)'
+        out.append(f'theorem ab{c:03d} : toks.drop {off[c]} = {names[c]} ++ ({b} ++ {rest}) := {proof}')
+    out += ['', f'end {ns}', '']
+    path = os.path.join(lean_dir, 'PackLean', 'Review150', 'Chunks', case + '.lean')
+    os.makedirs(os.path.dirname(path), exist_ok=True); open(path, 'w').write('\n'.join(out))
+    return {'names': names, 'lens': lens, 'off': off, 'module': f'PackLean.Review150.Chunks.{case}'}
+
+
+SEG = re.compile(r'^theorem (r_(\d+)_(\d+)) : stEq \(runR P sbR toks (s_\d+) (\d+) (\d+)\) (s_\d+) = true := by decide \+kernel$')
+
+
+def reprove(line, case, ch):
+    """the same theorem, proved through the chunks (runR_in2), then `decide +kernel` inside them"""
+    m = SEG.match(line)
+    if not m or m.group(2) != m.group(5) or m.group(3) != m.group(6): return None
+    i, j = int(m.group(5)), int(m.group(6))
+    c = max(x for x in range(len(ch['off'])) if ch['off'][x] <= i)
+    la = ch['lens'][c]; lb = ch['lens'][c + 1] if c + 1 < len(ch['lens']) else 0
+    if not (i - ch['off'][c] <= la and j - ch['off'][c] <= la + lb): return None
+    ns = f'PackLean.Review150.{case}'
+    hb = f'{ns}.len_{ch["names"][c + 1]}' if c + 1 < len(ch['names']) else 'List.length_nil'
+    head = line[:line.index(':= by decide +kernel')]
+    return (head + f':= by\n  rw [PackLean.Review150.runR_in2 {ns}.ab{c:03d} {ns}.len_{ch["names"][c]} {hb} (by decide) (by decide) (by decide)]\n'
+            '  decide +kernel')
 
 
 running_procs = {}
