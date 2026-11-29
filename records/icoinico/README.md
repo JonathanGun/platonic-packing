@@ -34,8 +34,8 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 29 | [3.77348+](icoinico_n29.json) | 3.773486164608 |  | 3.07232 | 0.5397 | ![](icoinico_n29.png) |
 | 30 | [3.82215+](icoinico_n30.json) | 3.822156594316 |  | 3.10723 | 0.5373 | ![](icoinico_n30.png) |
 | 31 | [3.85695+](icoinico_n31.json) | 3.856958560588 |  | 3.14138 | 0.5403 | ![](icoinico_n31.png) |
-| 32 | [3.87928+](icoinico_n32.json) | 3.879286114900 |  | 3.17480 | 0.5481 | ![](icoinico_n32.png) |
-| 33 | [3.89699+](icoinico_n33.json) | 3.896992855636 |  | 3.20753 | 0.5576 | ![](icoinico_n33.png) |
+| 32 | [3.87762+](icoinico_n32.json) | 3.877628213794 |  | 3.17480 | 0.5488 | ![](icoinico_n32.png) |
+| 33 | [3.87762+](icoinico_n33.json) | 3.877628213796 |  | 3.20753 | 0.5660 | ![](icoinico_n33.png) |
 | 34 | [3.90016+](icoinico_n34.json) | 3.900159715990 |  | 3.23961 | 0.5731 | ![](icoinico_n34.png) |
 | 35 | [3.93597+](icoinico_n35.json) | 3.935976552531 |  | 3.27107 | 0.5740 | ![](icoinico_n35.png) |
 | 36 | [4.01231+](icoinico_n36.json) | 4.012313357577 |  | 3.30193 | 0.5573 | ![](icoinico_n36.png) |

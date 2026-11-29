@@ -1,0 +1,132 @@
+{
+ "problem": "min/cubes_in_octahedron",
+ "piece": "cube",
+ "container": "octahedron",
+ "n": 6,
+ "s": 2.93185,
+ "s_plus": "2.93185+",
+ "s_full": 2.931852113113,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001959831195e-07,
+  "min_wall_gap": 1.3801256049106314e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   0.866025490386996,
+   0.0,
+   0.0,
+   0.2705980500730985,
+   -0.6532814824381883,
+   -0.6532814824381884,
+   0.27059805007309856
+  ],
+  [
+   -0.866025490386996,
+   0.0,
+   0.0,
+   0.2705980500730987,
+   0.6532814824381882,
+   0.27059805007309845,
+   -0.6532814824381883
+  ],
+  [
+   0.26900240123039243,
+   0.11957315586905022,
+   -0.8185313106896628,
+   0.3647051996310009,
+   -0.11591689595929507,
+   0.8804762392171495,
+   0.27984814233312133
+  ],
+  [
+   0.26900240123039243,
+   -0.11957315586905022,
+   0.8185313106896628,
+   0.36470519963100084,
+   0.2798481423331212,
+   0.8804762392171493,
+   0.11591689595929516
+  ],
+  [
+   -0.26900240123039243,
+   0.8185313106896628,
+   0.11957315586905022,
+   0.33985114297998725,
+   0.1759198966061612,
+   -0.42470820027786693,
+   -0.8204732385702833
+  ],
+  [
+   -0.26900240123039243,
+   -0.8185313106896628,
+   -0.11957315586905022,
+   0.3647051996310009,
+   0.2798481423331213,
+   0.11591689595929518,
+   -0.8804762392171495
+  ]
+ ],
+ "record_id": "cubinoct_n06",
+ "title": "6 unit cubes in an octahedron",
+ "source": {
+  "hash": "9f5258dcf01f2d0f",
+  "clear": 1e-07,
+  "cap": 3.2910251079566
+ },
+ "s_tight": 2.931851815435,
+ "closed_form_conjecture": "(\u221a2 + 2 + \u221a6)/2",
+ "volume_lower_bound": 2.3348151486780315,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/cubinoct/cubinoct_n06_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l2/m3/n6/platonic_n6_m3_l2.html"
+ },
+ "density": 0.5050464549650379,
+ "symmetrized": {
+  "from": "records/cubinoct/cubinoct_n06.json",
+  "from_source_hash": "9f5258dcf01f2d0f",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 6,
+   "stabilizers": [
+    4,
+    4,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 4,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 6,
+   "stabilizers": [
+    4,
+    4,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "method": "P2m: S4-symmetric packing (order 4) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubinoct_n06.json"
+ }
+}

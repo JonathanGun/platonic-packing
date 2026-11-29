@@ -51,8 +51,8 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 46 | [3.38464+](octincub_n46.json) | 3.384643018448 |  | | | 2.78858 | 0.5593 | ![](octincub_n46.png) |
 | 47 | [3.39126+](octincub_n47.json) | 3.391259774508 |  | | | 2.80865 | 0.5681 | ![](octincub_n47.png) |
 | 48 | [3.41384+](octincub_n48.json) | 3.413843969112 |  | | | 2.82843 | 0.5687 | ![](octincub_n48.png) |
-| 49 | [3.43040+](octincub_n49.json) | 3.430401101742 |  | | | 2.84793 | 0.5722 | ![](octincub_n49.png) |
-| 50 | [3.43064+](octincub_n50.json) | 3.430646779926 |  | | | 2.86718 | 0.5838 | ![](octincub_n50.png) |
+| 49 | [3.41755+](octincub_n49.json) | 3.417554221109 |  | | | 2.84793 | 0.5787 | ![](octincub_n49.png) |
+| 50 | [3.41755+](octincub_n50.json) | 3.417554221109 |  | | | 2.86718 | 0.5905 | ![](octincub_n50.png) |
 | 51 | [3.44000+](octincub_n51.json) | 3.440009787627 |  | | | 2.88617 | 0.5906 | ![](octincub_n51.png) |
 | 52 | [3.44999+](octincub_n52.json) | 3.449997047278 |  | | | 2.90491 | 0.5970 | ![](octincub_n52.png) |
 | 53 | [3.47436+](octincub_n53.json) | 3.474362387114 |  | | | 2.92341 | 0.5957 | ![](octincub_n53.png) |

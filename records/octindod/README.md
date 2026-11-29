@@ -10,7 +10,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 5 | [0.94386+](octindod_n05.json) | 0.943865253782 |  | 0.67502 | 0.3658 | ![](octindod_n05.png) |
 | 6 | [0.97789+](octindod_n06.json) | 0.977894199157 |  | 0.71732 | 0.3947 | ![](octindod_n06.png) |
 | 7 | [1.01305+](octindod_n07.json) | 1.013058550162 |  | 0.75514 | 0.4142 | ![](octindod_n07.png) |
-| 8 | [1.03859+](octindod_n08.json) | 1.038593549738 |  | 0.78951 | 0.4393 | ![](octindod_n08.png) |
+| 8 | [1.03649+](octindod_n08.json) | 1.036490229675 |  | 0.78951 | 0.4420 | ![](octindod_n08.png) |
 | 9 | [1.07298+](octindod_n09.json) | 1.072986935876 |  | 0.82113 | 0.4482 | ![](octindod_n09.png) |
 | 10 | [1.09181+](octindod_n10.json) | 1.091814477924 |  | 0.85048 | 0.4727 | ![](octindod_n10.png) |
 | 11 | [1.12602+](octindod_n11.json) | 1.126020660257 |  | 0.87793 | 0.4740 | ![](octindod_n11.png) |
@@ -24,11 +24,11 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 19 | [1.27091+](octindod_n19.json) | 1.270911897973 |  | 1.05337 | 0.5694 | ![](octindod_n19.png) |
 | 20 | [1.27855+](octindod_n20.json) | 1.278553384454 |  | 1.07153 | 0.5887 | ![](octindod_n20.png) |
 | 21 | [1.27941+](octindod_n21.json) | 1.279411596388 | (-7 - 2√2 + 2√10 + 5√5)/6 | 1.08910 | 0.6168 | ![](octindod_n21.png) |
-| 22 | [1.36881+](octindod_n22.json) | 1.368812747204 |  | 1.10612 | 0.5277 | ![](octindod_n22.png) |
+| 22 | [1.32275+](octindod_n22.json) | 1.322754823910 |  | 1.10612 | 0.5848 | ![](octindod_n22.png) |
 | 23 | [1.38189+](octindod_n23.json) | 1.381898627437 |  | 1.12264 | 0.5362 | ![](octindod_n23.png) |
 | 24 | [1.42761+](octindod_n24.json) | 1.427618876377 |  | 1.13868 | 0.5074 | ![](octindod_n24.png) |
 | 25 | [1.45180+](octindod_n25.json) | 1.451802722654 |  | 1.15428 | 0.5026 | ![](octindod_n25.png) |
-| 26 | [1.47848+](octindod_n26.json) | 1.478485100611 |  | 1.16946 | 0.4949 | ![](octindod_n26.png) |
+| 26 | [1.45644+](octindod_n26.json) | 1.456449078030 |  | 1.16946 | 0.5177 | ![](octindod_n26.png) |
 | 27 | [1.48374+](octindod_n27.json) | 1.483740277670 |  | 1.18427 | 0.5085 | ![](octindod_n27.png) |
 | 28 | [1.50499+](octindod_n28.json) | 1.504995616944 |  | 1.19871 | 0.5053 | ![](octindod_n28.png) |
 | 29 | [1.51706+](octindod_n29.json) | 1.517064537383 |  | 1.21282 | 0.5109 | ![](octindod_n29.png) |

@@ -1,0 +1,249 @@
+{
+ "problem": "min/octahedra_in_octahedron",
+ "piece": "octahedron",
+ "container": "octahedron",
+ "n": 17,
+ "s": 3.0,
+ "s_plus": "3.00000+",
+ "s_full": 3.000000489898,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000000197648454e-07,
+  "min_wall_gap": 1.0000000072452053e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   1.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  [
+   0.0,
+   1.4142137355782105,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   -0.7071067811865475,
+   0.0
+  ],
+  [
+   0.0,
+   -1.4142137355782105,
+   0.0,
+   0.7071067811865476,
+   0.0,
+   0.0,
+   0.7071067811865475
+  ],
+  [
+   0.0,
+   0.0,
+   1.4142137355782105,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  [
+   0.0,
+   0.0,
+   -1.4142137355782105,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  [
+   0.0,
+   -0.7071068677891053,
+   -0.7071068677891053,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   0.7071067811865475
+  ],
+  [
+   0.0,
+   -0.7071068677891053,
+   0.7071068677891053,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   -0.7071067811865475
+  ],
+  [
+   0.0,
+   0.7071068677891053,
+   -0.7071068677891053,
+   0.0,
+   0.0,
+   0.7071067811865475,
+   0.7071067811865476
+  ],
+  [
+   0.0,
+   0.7071068677891053,
+   0.7071068677891053,
+   0.0,
+   0.0,
+   -0.7071067811865475,
+   0.7071067811865476
+  ],
+  [
+   -0.7071068677891053,
+   -0.7071068677891053,
+   0.0,
+   0.7071067811865476,
+   0.0,
+   0.0,
+   -0.7071067811865475
+  ],
+  [
+   -0.7071068677891053,
+   0.7071068677891053,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   0.7071067811865475,
+   0.0
+  ],
+  [
+   -0.7071068677891053,
+   0.0,
+   -0.7071068677891053,
+   0.5,
+   0.5,
+   0.5,
+   -0.5
+  ],
+  [
+   -0.7071068677891053,
+   0.0,
+   0.7071068677891053,
+   0.5,
+   -0.5,
+   -0.5,
+   -0.5
+  ],
+  [
+   0.7071068677891053,
+   -0.7071068677891053,
+   0.0,
+   0.0,
+   0.7071067811865476,
+   -0.7071067811865475,
+   0.0
+  ],
+  [
+   0.7071068677891053,
+   0.7071068677891053,
+   0.0,
+   0.7071067811865476,
+   0.0,
+   0.0,
+   0.7071067811865475
+  ],
+  [
+   0.7071068677891053,
+   0.0,
+   -0.7071068677891053,
+   0.5,
+   -0.5,
+   0.5,
+   0.5
+  ],
+  [
+   0.7071068677891053,
+   0.0,
+   0.7071068677891053,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ]
+ ],
+ "record_id": "octinoct_n17",
+ "title": "17 unit octahedra in an octahedron",
+ "source": {
+  "hash": "eb15005648425eae",
+  "clear": 1e-07,
+  "cap": 3.000000489898
+ },
+ "s_tight": 3.0,
+ "closed_form_conjecture": "3",
+ "volume_lower_bound": 2.571281590658235,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "monotone",
+  "from_n": 18,
+  "removed": 0
+ },
+ "density": 0.6296293211754341,
+ "symmetrized": {
+  "from": "records/octinoct/octinoct_n17.json",
+  "from_source_hash": "eb15005648425eae",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 2,
+   "symmetric_pieces": 17,
+   "stabilizer_sum": 115,
+   "stabilizers": [
+    48,
+    8,
+    8,
+    8,
+    8,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "after": {
+   "packing_group": 16,
+   "symmetric_pieces": 17,
+   "stabilizer_sum": 111,
+   "stabilizers": [
+    48,
+    8,
+    8,
+    8,
+    8,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "method": "P2m: D4h-symmetric packing (order 16) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/octinoct_n17.json"
+ }
+}

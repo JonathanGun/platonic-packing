@@ -23,7 +23,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 18 | [4.29060+](icoincub_n18.json) | 4.290606353125 |  | 3.39903 | 0.4972 | ![](icoincub_n18.png) |
 | 19 | [4.39202+](icoincub_n19.json) | 4.392029201427 |  | 3.46085 | 0.4893 | ![](icoincub_n19.png) |
 | 20 | [4.43352+](icoincub_n20.json) | 4.433521590708 |  | 3.52053 | 0.5007 | ![](icoincub_n20.png) |
-| 21 | [4.53456+](icoincub_n21.json) | 4.534568084484 | (√15 + 3√3)/2 | 3.57825 | 0.4914 | ![](icoincub_n21.png) |
+| 21 | [4.51438+](icoincub_n21.json) | 4.514380053304 |  | 3.57825 | 0.4980 | ![](icoincub_n21.png) |
 | 22 | [4.55396+](icoincub_n22.json) | 4.553960809848 |  | 3.63417 | 0.5082 | ![](icoincub_n22.png) |
 | 23 | [4.59662+](icoincub_n23.json) | 4.596626167783 |  | 3.68842 | 0.5167 | ![](icoincub_n23.png) |
 | 24 | [4.66801+](icoincub_n24.json) | 4.668016883689 |  | 3.74112 | 0.5148 | ![](icoincub_n24.png) |

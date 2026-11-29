@@ -1,0 +1,139 @@
+{
+ "problem": "min/octahedra_in_octahedron",
+ "piece": "octahedron",
+ "container": "octahedron",
+ "n": 7,
+ "s": 2.5,
+ "s_plus": "2.50000+",
+ "s_full": 2.5000004286608,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.000000194317785e-07,
+  "min_wall_gap": 1.0000002359511484e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-09",
+ "pieces": [
+  [
+   -0.35355343389455235,
+   -0.35355343389455257,
+   -0.35355343389455235,
+   4.4073208872741223e-16,
+   2.471868781000422e-16,
+   -0.7071067811865477,
+   0.7071067811865474
+  ],
+  [
+   -0.09064080757411083,
+   0.6630649953788071,
+   -0.008778055839003549,
+   0.11750237709308557,
+   0.12850334807916303,
+   0.9721701248701012,
+   -0.15673330603280114
+  ],
+  [
+   -0.008778055839003549,
+   -0.09064080757411083,
+   0.6630649953788071,
+   0.41321889491168873,
+   0.4414488528653269,
+   -0.6874545780375755,
+   -0.4022179239256114
+  ],
+  [
+   0.6630649953788071,
+   -0.008778055839003549,
+   -0.09064080757411083,
+   0.5307212720047737,
+   0.5699522009444901,
+   0.28471554683252587,
+   -0.5589512299584127
+  ],
+  [
+   4.1461317294702595e-17,
+   -1.060660301683658,
+   -1.2925894927532385e-17,
+   0.7071067811865475,
+   -0.7071067811865476,
+   2.942598246749791e-17,
+   -1.918637431082213e-17
+  ],
+  [
+   -1.2925894927532385e-17,
+   4.1461317294702595e-17,
+   -1.060660301683658,
+   0.7071067811865476,
+   -1.0144668473841887e-16,
+   1.4017933517236745e-17,
+   0.7071067811865475
+  ],
+  [
+   -1.060660301683658,
+   -1.2925894927532385e-17,
+   4.1461317294702595e-17,
+   7.202070227092097e-17,
+   0.7071067811865475,
+   -1.5408048950261724e-17,
+   0.7071067811865476
+  ]
+ ],
+ "record_id": "octinoct_n07",
+ "title": "7 unit octahedra in an octahedron",
+ "source": {
+  "hash": "ab2696cc25f48a06",
+  "clear": 1e-07,
+  "cap": 2.5000004286608
+ },
+ "s_tight": 2.5,
+ "closed_form_conjecture": "5/2",
+ "volume_lower_bound": 1.912931182772389,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "import",
+  "mode": "descend",
+  "seed": 18000
+ },
+ "density": 0.44799976955203286,
+ "symmetrized": {
+  "from": "records/octinoct/octinoct_n07.json",
+  "from_source_hash": "ab2696cc25f48a06",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 10,
+   "stabilizers": [
+    6,
+    6,
+    1,
+    1,
+    1,
+    1,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 3,
+   "symmetric_pieces": 4,
+   "stabilizer_sum": 26,
+   "stabilizers": [
+    8,
+    8,
+    8,
+    6,
+    1,
+    1,
+    1
+   ]
+  },
+  "method": "P2m: C3-symmetric packing (order 3) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/octinoct_n07.json"
+ }
+}

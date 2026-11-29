@@ -10,75 +10,75 @@
  "clearance": {
   "min_pair_gap_target": 1e-07,
   "wall_gap_target": 1e-07,
-  "min_pair_gap": 1.0000020078670957e-07,
-  "min_wall_gap": 1.0000001360310762e-07
+  "min_pair_gap": 1.0000001926524504e-07,
+  "min_wall_gap": 1.2020677120361256e-07
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
  "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
  "date": "2026-10-13",
  "pieces": [
   [
-   0.1144814863673546,
-   -0.005091682829282712,
-   0.9710176016549096,
-   0.45576803891899836,
-   0.7045563426087369,
-   0.06000300067330137,
-   -0.5406250962542625
+   0.3994645332840093,
+   0.39946453328400955,
+   0.3994645332840093,
+   4.639751018558251e-16,
+   0.703790062260663,
+   -0.7103774730955541,
+   0.006587410834892676
   ],
   [
-   0.9710176019916008,
-   -0.7020151840632897,
-   -0.821588353472491,
-   0.11591689595912825,
-   0.2798481423330669,
-   0.8804762392171157,
-   -0.3647051996311772
+   -0.11448148327460546,
+   -0.005091672594444726,
+   -0.9710175805331874,
+   0.7045563426109882,
+   -0.5406250962371622,
+   -0.4557680389392825,
+   0.060003000646866055
   ],
   [
-   -0.7020151841870416,
-   -0.9710176153576519,
-   0.8215883398814644,
-   0.4557680389392819,
-   -0.0600030006468655,
-   0.5406250962371626,
-   0.7045563426109882
+   -0.9710175805331874,
+   -0.11448148327460546,
+   -0.005091672594444726,
+   0.8204732385702833,
+   0.3398511429799874,
+   -0.17591989660616109,
+   0.42470820027786693
   ],
   [
-   0.9710176015321527,
-   -0.1144814995440327,
-   0.00509166826106805,
-   0.7045563423633389,
-   -0.060003001540254175,
-   -0.5406250957805553,
-   0.4557680397461184
+   -0.005091672594444726,
+   -0.9710175805331874,
+   -0.11448148327460546,
+   0.11591689595929497,
+   0.8804762392171493,
+   0.27984814233312133,
+   0.36470519963100084
   ],
   [
-   0.702015170315457,
-   0.82158833989536,
-   0.9710176017139145,
-   0.4247082003001403,
-   0.339851143227486,
-   0.8204732384899801,
-   -0.17591989644878478
+   0.7020151793027953,
+   -0.9710175805331877,
+   -0.8215883351718449,
+   0.8204732385702833,
+   0.17591989660616136,
+   -0.33985114297998736,
+   -0.42470820027786693
   ],
   [
-   -0.7418017688299917,
-   0.9427333308676263,
-   -0.7418017688299917,
-   0.3535533905932735,
-   0.35355339059327345,
-   0.14644660940672685,
-   0.853553390593274
+   -0.8215883351718449,
+   0.7020151793027953,
+   -0.9710175805331877,
+   0.7045563426109879,
+   0.4557680389392828,
+   0.5406250962371624,
+   -0.060003000646865944
   ],
   [
-   0.005091672325823138,
-   -0.9710176153548854,
-   0.11448148336584839,
-   0.27984814233313376,
-   -0.3647051996309904,
-   -0.11591689595926566,
-   0.8804762392171537
+   -0.9710175805331877,
+   -0.8215883351718449,
+   0.7020151793027953,
+   0.11591689595929539,
+   -0.2798481423331214,
+   -0.8804762392171493,
+   -0.36470519963100095
   ]
  ],
  "record_id": "cubintet_n07",
@@ -89,7 +89,7 @@
   "cap": 5.5574949039397
  },
  "s_tight": 5.534146262613,
- "closed_form_conjecture": "2 + \u221a(144\u221a2 + 246)/6",
+ "closed_form_conjecture": "\u221a6/2 + 2 + 4\u221a3/3",
  "volume_lower_bound": 3.9017079877972014,
  "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
@@ -122,11 +122,11 @@
    ]
   },
   "after": {
-   "packing_group": 1,
+   "packing_group": 3,
    "symmetric_pieces": 1,
-   "stabilizer_sum": 1,
+   "stabilizer_sum": 2,
    "stabilizers": [
-    2,
+    3,
     1,
     1,
     1,
@@ -135,6 +135,9 @@
     1
    ]
   },
-  "method": "scripts/symmetrize.py: pieces moved one at a time onto symmetric placements of the container, each move kept only if the packing stays legal with the same clearances"
+  "method": "P2m: C3-symmetric packing (order 3) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubintet_n07.json"
  }
 }

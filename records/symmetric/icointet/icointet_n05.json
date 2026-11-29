@@ -1,0 +1,121 @@
+{
+ "problem": "min/icosahedra_in_tetrahedron",
+ "piece": "icosahedron",
+ "container": "tetrahedron",
+ "n": 5,
+ "s": 6.17076,
+ "s_plus": "6.17076+",
+ "s_full": 6.1707659427042,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001915422274e-07,
+  "min_wall_gap": 1.000205172019264e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.21850801222441066,
+   0.21850801222441055,
+   0.21850801222441055,
+   -0.9256147934109581
+  ],
+  [
+   -0.8726780539850031,
+   -0.8726780539850035,
+   0.8726780539850031,
+   3.950952656282701e-16,
+   0.7071067811865477,
+   0.7071067811865474,
+   -1.9280587239017057e-16
+  ],
+  [
+   0.8726780539850031,
+   -0.8726780539850031,
+   -0.8726780539850035,
+   0.7071067811865476,
+   -3.986192316664397e-16,
+   -1.671708037321795e-16,
+   0.7071067811865475
+  ],
+  [
+   -0.8726780539850035,
+   0.8726780539850031,
+   -0.8726780539850031,
+   0.7071067811865472,
+   3.523966038169511e-18,
+   -1.0639993836146177e-16,
+   -0.7071067811865478
+  ],
+  [
+   0.8726780539850031,
+   0.8726780539850031,
+   0.8726780539850035,
+   3.986192316664396e-16,
+   0.7071067811865477,
+   -0.7071067811865474,
+   -1.6717080373217948e-16
+  ]
+ ],
+ "record_id": "icointet_n05",
+ "title": "5 unit icosahedra in a tetrahedron",
+ "source": {
+  "hash": "e48370e62e11a087",
+  "clear": 1e-07,
+  "cap": 6.8392053360962
+ },
+ "s_tight": 6.170765452806,
+ "closed_form_conjecture": "5\u00b7(\u221a10 + 3\u221a2)/6",
+ "volume_lower_bound": 4.523522578075845,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/icointet/icointet_n05_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l1/m4/n5/platonic_n5_m4_l1.html"
+ },
+ "density": 0.39392456601166925,
+ "symmetrized": {
+  "from": "records/icointet/icointet_n05.json",
+  "from_source_hash": "e48370e62e11a087",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 3,
+   "symmetric_pieces": 5,
+   "stabilizer_sum": 19,
+   "stabilizers": [
+    12,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "after": {
+   "packing_group": 12,
+   "symmetric_pieces": 5,
+   "stabilizer_sum": 19,
+   "stabilizers": [
+    12,
+    3,
+    3,
+    3,
+    3
+   ]
+  },
+  "method": "P2m: D2-symmetric packing (order 12) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/icointet_n05.json"
+ }
+}

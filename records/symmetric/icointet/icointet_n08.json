@@ -1,0 +1,151 @@
+{
+ "problem": "min/icosahedra_in_tetrahedron",
+ "piece": "icosahedron",
+ "container": "tetrahedron",
+ "n": 8,
+ "s": 7.01404,
+ "s_plus": "7.01404+",
+ "s_full": 7.0140400555026,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001915422274e-07,
+  "min_wall_gap": 1.0293890340129508e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   -0.3902724251859346,
+   -0.3902724251859348,
+   -0.3902724251859346,
+   4.1519581721098306e-17,
+   -0.7038959333425875,
+   -0.006378541234311735,
+   0.7102744745768991
+  ],
+  [
+   -1.0990531451833652e-16,
+   2.1665887708652103e-16,
+   1.1708204707096193,
+   0.3535533905932735,
+   0.3535533905932738,
+   -0.790569415042095,
+   -0.353553390593274
+  ],
+  [
+   1.1708204707096193,
+   -1.0990531451833652e-16,
+   2.1665887708652103e-16,
+   0.707106781186548,
+   0.7071067811865471,
+   -2.424635291377378e-16,
+   -3.7576037646899863e-16
+  ],
+  [
+   2.1665887708652103e-16,
+   1.1708204707096193,
+   -1.0990531451833652e-16,
+   0.21850801222441077,
+   0.2185080122244103,
+   0.9256147934109581,
+   -0.2185080122244106
+  ],
+  [
+   1.1708204707096188,
+   1.1708204707096195,
+   1.1708204707096188,
+   4.7943701799911154e-17,
+   0.7071067811865477,
+   -0.7071067811865474,
+   7.948775149518312e-17
+  ],
+  [
+   1.1708204707096195,
+   -1.1708204707096193,
+   -1.1708204707096193,
+   0.2185080122244104,
+   0.21850801222441055,
+   0.9256147934109581,
+   -0.21850801222441055
+  ],
+  [
+   -1.1708204707096193,
+   1.1708204707096195,
+   -1.1708204707096193,
+   0.7071067811865474,
+   -3.318749581117901e-17,
+   1.9019674167955656e-16,
+   0.7071067811865477
+  ],
+  [
+   -1.1708204707096193,
+   -1.1708204707096193,
+   1.1708204707096195,
+   0.5720614028176843,
+   0.5720614028176844,
+   0.13504537836886335,
+   -0.5720614028176843
+  ]
+ ],
+ "record_id": "icointet_n08",
+ "title": "8 unit icosahedra in a tetrahedron",
+ "source": {
+  "hash": "6365aa56f96a4dbb",
+  "clear": 1e-07,
+  "cap": 7.0140400573993
+ },
+ "s_tight": 7.014039565605,
+ "closed_form_conjecture": "11\u221a10/10 + 5\u221a2/2",
+ "volume_lower_bound": 5.290744103000066,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet) (their packing for n + 1 minus one piece)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "monotone",
+  "from_n": 9,
+  "removed": 6,
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik"
+ },
+ "density": 0.42918599768762505,
+ "symmetrized": {
+  "from": "records/icointet/icointet_n08.json",
+  "from_source_hash": "6365aa56f96a4dbb",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 8,
+   "stabilizer_sum": 11,
+   "stabilizers": [
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "after": {
+   "packing_group": 3,
+   "symmetric_pieces": 8,
+   "stabilizer_sum": 13,
+   "stabilizers": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: C3-symmetric packing (order 3) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/icointet_n08.json"
+ }
+}

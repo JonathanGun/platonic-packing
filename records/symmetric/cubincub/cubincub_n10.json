@@ -1,0 +1,172 @@
+{
+ "problem": "min/cubes_in_cube",
+ "piece": "cube",
+ "container": "cube",
+ "n": 10,
+ "s": 2.7071,
+ "s_plus": "2.70710+",
+ "s_full": 2.707107122608,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001959831195e-07,
+  "min_wall_gap": 1.0000003292098825e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-10",
+ "pieces": [
+  [
+   0.6256754105481577,
+   0.0,
+   0.0,
+   0.3826834323650898,
+   0.9238795325112868,
+   0.0,
+   0.0
+  ],
+  [
+   -0.6256754105481577,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.9238795325112868,
+   -0.3826834323650898
+  ],
+  [
+   -0.752901290204238,
+   -0.8535534613039661,
+   -0.8535534613039661,
+   0.7071067811865472,
+   1.4360265245510158e-16,
+   0.707106781186548,
+   -1.997719576861784e-16
+  ],
+  [
+   -0.752901290204238,
+   -0.8535534613039661,
+   0.8535534613039661,
+   0.4999999999999999,
+   0.5000000000000003,
+   0.4999999999999999,
+   0.4999999999999999
+  ],
+  [
+   -0.752901290204238,
+   0.8535534613039661,
+   -0.8535534613039661,
+   0.4999999999999996,
+   -0.5000000000000006,
+   0.5000000000000001,
+   -0.49999999999999994
+  ],
+  [
+   -0.752901290204238,
+   0.8535534613039661,
+   0.8535534613039661,
+   2.248657206539889e-16,
+   -0.7071067811865472,
+   7.340690825823012e-17,
+   -0.7071067811865478
+  ],
+  [
+   0.752901290204238,
+   -0.8535534613039661,
+   -0.8535534613039661,
+   0.5000000000000001,
+   0.5000000000000003,
+   -0.5000000000000001,
+   -0.4999999999999995
+  ],
+  [
+   0.752901290204238,
+   -0.8535534613039661,
+   0.8535534613039661,
+   8.842948790530313e-17,
+   0.7071067811865478,
+   2.7931560917953355e-16,
+   -0.7071067811865475
+  ],
+  [
+   0.752901290204238,
+   0.8535534613039661,
+   -0.8535534613039661,
+   0.7071067811865474,
+   -3.793556152264502e-17,
+   -0.7071067811865477,
+   -8.915276392955691e-17
+  ],
+  [
+   0.752901290204238,
+   0.8535534613039661,
+   0.8535534613039661,
+   0.5000000000000003,
+   -0.49999999999999967,
+   -0.5,
+   0.5000000000000001
+  ]
+ ],
+ "record_id": "cubincub_n10",
+ "title": "10 unit cubes in a cube",
+ "source": {
+  "hash": "509cb75a14f8a5b1",
+  "clear": 1e-07,
+  "cap": 2.8817115130006
+ },
+ "s_tight": 2.707106781187,
+ "closed_form_conjecture": "(4 + \u221a2)/2",
+ "volume_lower_bound": 2.154434690031884,
+ "found_by": "Alejandro Zarzuelo",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "ascend",
+  "seed": 324994501,
+  "raw": 2.7071174508941134
+ },
+ "density": 0.5040616717124528,
+ "symmetrized": {
+  "from": "records/cubincub/cubincub_n10.json",
+  "from_source_hash": "509cb75a14f8a5b1",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 10,
+   "stabilizer_sum": 26,
+   "stabilizers": [
+    8,
+    8,
+    6,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "after": {
+   "packing_group": 16,
+   "symmetric_pieces": 10,
+   "stabilizer_sum": 22,
+   "stabilizers": [
+    8,
+    8,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "method": "P2m: D2d#1-symmetric packing (order 16) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/cubincub_n10.json"
+ }
+}

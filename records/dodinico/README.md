@@ -54,10 +54,10 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 49 | [6.62060+](dodinico_n49.json) | 6.620608088090 |  | 5.56249 | 0.5931 | ![](dodinico_n49.png) |
 | 50 | [6.64468+](dodinico_n50.json) | 6.644680716655 |  | 5.60008 | 0.5986 | ![](dodinico_n50.png) |
 | 51 | [6.64773+](dodinico_n51.json) | 6.647737159516 |  | 5.63716 | 0.6098 | ![](dodinico_n51.png) |
-| 52 | [6.66374+](dodinico_n52.json) | 6.663747330516 |  | 5.67377 | 0.6172 | ![](dodinico_n52.png) |
-| 53 | [6.66812+](dodinico_n53.json) | 6.668119881798 |  | 5.70991 | 0.6279 | ![](dodinico_n53.png) |
-| 54 | [6.67170+](dodinico_n54.json) | 6.671700577405 |  | 5.74560 | 0.6387 | ![](dodinico_n54.png) |
-| 55 | [6.72759+](dodinico_n55.json) | 6.727595271400 |  | 5.78085 | 0.6344 | ![](dodinico_n55.png) |
+| 52 | [6.66329+](dodinico_n52.json) | 6.663292123801 |  | 5.67377 | 0.6174 | ![](dodinico_n52.png) |
+| 53 | [6.66329+](dodinico_n53.json) | 6.663292123801 |  | 5.70991 | 0.6292 | ![](dodinico_n53.png) |
+| 54 | [6.66329+](dodinico_n54.json) | 6.663292123801 |  | 5.74560 | 0.6411 | ![](dodinico_n54.png) |
+| 55 | [6.66329+](dodinico_n55.json) | 6.663292123801 |  | 5.78085 | 0.6530 | ![](dodinico_n55.png) |
 | 56 | [6.86952+](dodinico_n56.json) | 6.869525878893 |  | 5.81567 | 0.6068 | ![](dodinico_n56.png) |
 | 57 | [7.02911+](dodinico_n57.json) | 7.029117766789 |  | 5.85008 | 0.5765 | ![](dodinico_n57.png) |
 | 58 | [7.08980+](dodinico_n58.json) | 7.089802021291 |  | 5.88410 | 0.5717 | ![](dodinico_n58.png) |

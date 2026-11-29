@@ -1,0 +1,165 @@
+{
+ "problem": "min/octahedra_in_tetrahedron",
+ "piece": "octahedron",
+ "container": "tetrahedron",
+ "n": 9,
+ "s": 4.0,
+ "s_plus": "4.00000+",
+ "s_full": 4.0000007364455,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001964681527e-07,
+  "min_wall_gap": 1.0032629771394852e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   0.7071068677891054,
+   3.3326177587526214e-17,
+   3.3326177587526214e-17,
+   2.178940998026311e-33,
+   -4.5964884612237945e-18,
+   -0.7071067811865478,
+   -0.7071067811865475
+  ],
+  [
+   3.3326177587526214e-17,
+   0.7071068677891054,
+   3.3326177587526214e-17,
+   0.5000000000000002,
+   0.49999999999999994,
+   -0.5,
+   -0.5
+  ],
+  [
+   3.3326177587526214e-17,
+   3.3326177587526214e-17,
+   0.7071068677891054,
+   0.7071067811865476,
+   -6.829698518410803e-17,
+   0.7071067811865475,
+   -2.4282569804315666e-17
+  ],
+  [
+   -0.7071068677891054,
+   -4.6249709603730875e-17,
+   -4.6249709603730875e-17,
+   0.0,
+   1.0,
+   4.141330696622532e-18,
+   4.141330696622529e-18
+  ],
+  [
+   -4.6249709603730875e-17,
+   -0.7071068677891054,
+   -4.6249709603730875e-17,
+   0.7071067811865476,
+   -6.5897931327884415e-19,
+   6.5897931327884415e-19,
+   0.7071067811865475
+  ],
+  [
+   -4.6249709603730875e-17,
+   -4.6249709603730875e-17,
+   -0.7071068677891054,
+   0.5,
+   0.5,
+   -0.5,
+   0.5
+  ],
+  [
+   0.7071068677891055,
+   -0.7071068677891055,
+   -0.7071068677891055,
+   0.0,
+   -9.691974721230417e-18,
+   0.7071067811865476,
+   0.7071067811865475
+  ],
+  [
+   -0.7071068677891055,
+   0.7071068677891055,
+   -0.7071068677891055,
+   0.5000000000000001,
+   0.5,
+   -0.5,
+   -0.5000000000000001
+  ],
+  [
+   -0.7071068677891055,
+   -0.7071068677891055,
+   0.7071068677891055,
+   0.7071067811865476,
+   -8.433329692611838e-18,
+   0.7071067811865475,
+   -4.768564115970621e-17
+  ]
+ ],
+ "record_id": "octintet_n09",
+ "title": "9 unit octahedra in a tetrahedron",
+ "source": {
+  "hash": "54b4631025131bf4",
+  "clear": 1e-07,
+  "cap": 4.0000007371893
+ },
+ "s_tight": 4.000000246547,
+ "closed_form_conjecture": "4",
+ "volume_lower_bound": 3.3019272488946263,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/octintet/octintet_n09_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l1/m2/n9/platonic_n9_m2_l1.html"
+ },
+ "density": 0.562499689312169,
+ "symmetrized": {
+  "from": "records/octintet/octintet_n09.json",
+  "from_source_hash": "54b4631025131bf4",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 4,
+   "symmetric_pieces": 9,
+   "stabilizer_sum": 35,
+   "stabilizers": [
+    6,
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "after": {
+   "packing_group": 6,
+   "symmetric_pieces": 9,
+   "stabilizer_sum": 33,
+   "stabilizers": [
+    6,
+    6,
+    6,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ]
+  },
+  "method": "P2m: C3v-symmetric packing (order 6) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/octintet_n09.json"
+ }
+}

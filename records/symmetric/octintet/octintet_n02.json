@@ -1,0 +1,88 @@
+{
+ "problem": "min/octahedra_in_tetrahedron",
+ "piece": "octahedron",
+ "container": "tetrahedron",
+ "n": 2,
+ "s": 3.0,
+ "s_plus": "3.00000+",
+ "s_full": 3.0000006123885,
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap_target": 1e-07,
+  "wall_gap_target": 1e-07,
+  "min_pair_gap": 1.0000001973708983e-07,
+  "min_wall_gap": 1.0000327377301943e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
+ "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
+ "date": "2026-10-13",
+ "pieces": [
+  [
+   -0.11785114463151754,
+   -0.11785114463151761,
+   -0.11785114463151754,
+   0.0,
+   0.577350269189626,
+   0.5773502691896256,
+   0.5773502691896258
+  ],
+  [
+   0.35355343389455257,
+   0.35355343389455274,
+   0.35355343389455257,
+   0.5,
+   0.5,
+   0.5,
+   0.5
+  ]
+ ],
+ "record_id": "octintet_n02",
+ "title": "2 unit octahedra in a tetrahedron",
+ "source": {
+  "hash": "2b78d7e931043d84",
+  "clear": 1e-07,
+  "cap": 3.0000006124435
+ },
+ "s_tight": 3.000000122491,
+ "closed_form_conjecture": "3",
+ "volume_lower_bound": 2.0,
+ "found_by": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik (published packing, imported as a starting point; not improved yet)",
+ "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
+ "search": {
+  "move": "literature",
+  "lineage": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "issue": null,
+  "submitted_by": null,
+  "record_file": "records/external/octintet/octintet_n02_kamp.json",
+  "source": "Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik",
+  "url": "https://github.com/DominikKamp/Packing/blob/27f71632d8655ae4b6a049410a401976748b94e3/platonic/l1/m2/n2/platonic_n2_m2_l1.html"
+ },
+ "density": 0.29629611484792595,
+ "symmetrized": {
+  "from": "records/octintet/octintet_n02.json",
+  "from_source_hash": "2b78d7e931043d84",
+  "container": "unchanged (same s_full)",
+  "before": {
+   "packing_group": 1,
+   "symmetric_pieces": 1,
+   "stabilizer_sum": 5,
+   "stabilizers": [
+    6,
+    1
+   ]
+  },
+  "after": {
+   "packing_group": 6,
+   "symmetric_pieces": 2,
+   "stabilizer_sum": 10,
+   "stabilizers": [
+    6,
+    6
+   ]
+  },
+  "method": "P2m: C3v-symmetric packing (order 6) in the record's container (s_full of records/ at 6b518121)",
+  "found_by": "konoha-ily2 (Hirotaka Nakano)",
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_file": "symmetric/octintet_n02.json"
+ }
+}

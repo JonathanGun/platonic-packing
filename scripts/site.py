@@ -188,6 +188,9 @@ def load():
             s, sfile, scert, _ = sym; row = p['rows'][-1]
             row.update(p=viewer_pieces(s), file=sfile, orig_file=row['file'],
                        cert=[l for l in scert.splitlines() if l.startswith(('(', 'containment:', 'disjointness:'))])
+            # a symmetric arrangement contributed by someone else (e.g. #164) is credited where it is shown
+            if (s.get('symmetrized') or {}).get('found_by'):
+                row.update(symby=s['symmetrized']['found_by'], symurl=s['symmetrized'].get('issue'))
     for p in probs.values():
         # One best entry per n, independently of who discovered it. Existing
         # project records remain intact and available as alternate constructions.

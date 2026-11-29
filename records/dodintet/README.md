@@ -19,7 +19,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 14 | [12.87792+](dodintet_n14.json) | 12.877926219009 |  | 9.69170 | 0.4262 | ![](dodintet_n14.png) |
 | 15 | [13.16408+](dodintet_n15.json) | 13.164088563880 |  | 9.91717 | 0.4276 | ![](dodintet_n15.png) |
 | 16 | [13.22844+](dodintet_n16.json) | 13.228447146195 |  | 10.13283 | 0.4494 | ![](dodintet_n16.png) |
-| 17 | [13.42430+](dodintet_n17.json) | 13.424304506244 |  | 10.33968 | 0.4569 | ![](dodintet_n17.png) |
+| 17 | [13.26523+](dodintet_n17.json) | 13.265233561282 |  | 10.33968 | 0.4736 | ![](dodintet_n17.png) |
 | 18 | [13.47211+](dodintet_n18.json) | 13.472118332846 |  | 10.53856 | 0.4787 | ![](dodintet_n18.png) |
 | 19 | [13.55717+](dodintet_n19.json) | 13.557178624956 |  | 10.73022 | 0.4958 | ![](dodintet_n19.png) |
 | 20 | [13.62243+](dodintet_n20.json) | 13.622436883354 |  | 10.91526 | 0.5144 | ![](dodintet_n20.png) |
