@@ -9,27 +9,27 @@ checked like the records: `verify.py` and `certify_exact.py` (Platonic), `verify
 (prisms, Archimedean, Catalan), `certify_nd.py` (4D-6D).
 See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 
-2914 packings; 2914 certified exactly; 8007 more pieces on symmetric placements; 36 with a larger packing group.
+2923 packings; 2923 certified exactly; 8044 more pieces on symmetric placements; 36 with a larger packing group.
 
 | family | packings | certified | symmetric pieces (before → after) | larger packing group |
 |---|---|---|---|---|
-| prisms and antiprisms | 1232 | 1232 | 4963 → 9186 | 7 |
+| prisms and antiprisms | 1230 | 1230 | 4973 → 9260 | 7 |
 | 4D polytopes | 258 | 258 | 1159 → 1698 | 1 |
-| Archimedean | 372 | 372 | 1317 → 2269 | 6 |
-| Platonic | 589 | 589 | 2974 → 4411 | 13 |
+| Archimedean | 377 | 377 | 1366 → 2328 | 6 |
+| Platonic | 595 | 595 | 2965 → 4365 | 13 |
 | Catalan | 383 | 383 | 1424 → 1984 | 4 |
 | 5D polytopes | 47 | 47 | 253 → 445 | 3 |
 | 6D polytopes | 33 | 33 | 201 → 305 | 2 |
 
 | problem | family | packings | symmetric pieces (before → after) | larger packing group |
 |---|---|---|---|---|
+| ap12inap12 | prisms and antiprisms | 58 | 34 → 350 | – |
 | pr12inpr12 | prisms and antiprisms | 52 | 431 → 725 | – |
 | pr8incub | prisms and antiprisms | 45 | 474 → 725 | – |
 | cubintet | Platonic | 67 | 34 → 281 | – |
-| ap12inap12 | prisms and antiprisms | 58 | 24 → 268 | – |
 | pr12l2incub | prisms and antiprisms | 44 | 280 → 522 | – |
-| tocintoc | Archimedean | 31 | 192 → 423 | – |
 | pr5l2incub | prisms and antiprisms | 56 | 98 → 325 | – |
+| tocintoc | Archimedean | 30 | 188 → 407 | – |
 | dodindod | Platonic | 45 | 244 → 449 | – |
 | pr8l3incub | prisms and antiprisms | 48 | 278 → 472 | – |
 | pr8l15incub | prisms and antiprisms | 32 | 263 → 446 | – |
@@ -38,16 +38,16 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | pr12l15incub | prisms and antiprisms | 33 | 317 → 463 | 13 (1 → 4) |
 | pr6l15incub | prisms and antiprisms | 40 | 170 → 316 | – |
 | pr3inpr3 | prisms and antiprisms | 30 | 273 → 413 | – |
-| icoinico | Platonic | 45 | 140 → 279 | 3 (2 → 6) |
 | pr5incub | prisms and antiprisms | 38 | 14 → 153 | – |
 | pr12incub | prisms and antiprisms | 24 | 359 → 496 | – |
 | pr6inpr6 | prisms and antiprisms | 34 | 502 → 636 | 23 (1 → 2) |
 | tcuintcu | Archimedean | 30 | 154 → 288 | – |
 | ap12incub | prisms and antiprisms | 40 | 0 → 130 | – |
+| tteintte | Archimedean | 37 | 467 → 596 | – |
 | c8inc5 | 4D polytopes | 28 | 21 → 145 | – |
 | ap8incub | prisms and antiprisms | 43 | 75 → 193 | 14 (1 → 4) |
 | cubincub | Platonic | 16 | 186 → 302 | 11 (1 → 3) |
-| tteintte | Archimedean | 31 | 414 → 521 | – |
+| icoinico | Platonic | 44 | 139 → 245 | 3 (2 → 6) |
 | dodinico | Platonic | 30 | 0 → 105 | – |
 | pr6l2incub | prisms and antiprisms | 45 | 41 → 146 | – |
 | pr8l2incub | prisms and antiprisms | 34 | 269 → 367 | – |
@@ -77,15 +77,15 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | cubinoct | Platonic | 42 | 610 → 674 | – |
 | octintet | Platonic | 35 | 622 → 683 | 28 (1 → 3) |
 | pkdinpkd | Catalan | 35 | 128 → 186 | – |
-| icointet | Platonic | 31 | 76 → 133 | – |
+| icointet | Platonic | 39 | 74 → 131 | – |
 | dtcindtc | Catalan | 41 | 28 → 77 | – |
 | pr3l15incub | prisms and antiprisms | 35 | 13 → 62 | – |
 | idoinido | Archimedean | 38 | 9 → 57 | – |
-| dodintet | Platonic | 29 | 5 → 52 | – |
 | tetintet | Platonic | 37 | 285 → 332 | 18 (1 → 3) |
 | pr3l2incub | prisms and antiprisms | 28 | 9 → 54 | – |
+| dodintet | Platonic | 29 | 3 → 47 | – |
 | c16inc8 | 4D polytopes | 19 | 296 → 337 | – |
-| icoinoct | Platonic | 28 | 104 → 145 | 4 (1 → 3) |
+| icoinoct | Platonic | 28 | 100 → 141 | 4 (1 → 3) |
 | ktiinkti | Catalan | 31 | 51 → 92 | 13 (1 → 6) |
 | rtcinrtc | Catalan | 36 | 130 → 170 | – |
 | c120inc5 | 4D polytopes | 21 | 14 → 52 | – |
@@ -102,18 +102,18 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | c8inc8 | 4D polytopes | 7 | 130 → 154 | – |
 | ap4incub | prisms and antiprisms | 11 | 5 → 28 | – |
 | ap4inap4 | prisms and antiprisms | 13 | 14 → 36 | 2 (2 → 4) |
-| ap5incub | prisms and antiprisms | 11 | 0 → 22 | – |
+| dodincub | Platonic | 8 | 17 → 38 | – |
 | c24inc5 | 4D polytopes | 16 | 65 → 85 | – |
-| dodincub | Platonic | 7 | 17 → 37 | – |
 | c8inc16 | 4D polytopes | 14 | 63 → 82 | – |
 | dodinoct | Platonic | 18 | 1 → 20 | – |
 | sx6insx6 | 6D polytopes | 9 | 96 → 115 | – |
 | tcointco | Archimedean | 16 | 21 → 40 | 3 (1 → 2), 15 (1 → 4) |
-| icoindod | Platonic | 18 | 15 → 33 | 15 (6 → 24) |
 | c24inc120 | 4D polytopes | 15 | 2 → 19 | – |
 | ddoinddo | Catalan | 16 | 30 → 47 | – |
 | c24inc8 | 4D polytopes | 4 | 49 → 65 | – |
 | sx5insx5 | 5D polytopes | 10 | 94 → 110 | 4 (1 → 4), 9 (1 → 3) |
+| icoindod | Platonic | 15 | 15 → 30 | 15 (6 → 24) |
+| ap5incub | prisms and antiprisms | 9 | 0 → 14 | – |
 | kttinktt | Catalan | 15 | 103 → 117 | 5 (1 → 3) |
 | sncinsnc | Archimedean | 11 | 3 → 17 | 5 (1 → 4) |
 | c5inc5 | 4D polytopes | 8 | 75 → 88 | 7 (1 → 2) |
@@ -140,11 +140,11 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | op5insx5 | 5D polytopes | 3 | 1 → 5 | – |
 | c5inc16 | 4D polytopes | 2 | 3 → 6 | – |
 | c600inc24 | 4D polytopes | 3 | 6 → 9 | – |
+| tetincub | Platonic | 3 | 0 → 3 | – |
 | c120inc600 | 4D polytopes | 2 | 0 → 2 | – |
 | c24inc24 | 4D polytopes | 2 | 12 → 14 | – |
 | c8inc600 | 4D polytopes | 1 | 4 → 6 | – |
 | op6inop6 | 6D polytopes | 2 | 5 → 7 | – |
-| tetincub | Platonic | 2 | 0 → 2 | – |
 | c120inc120 | 4D polytopes | 1 | 1 → 2 | – |
 | sx5inhc5 | 5D polytopes | 1 | 0 → 1 | – |
 
@@ -194,11 +194,11 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [ap12inap12_n76](ap12inap12/ap12inap12_n76.json) | 5.0000007146949 | 0 → 1 of 76 | 1 → 1 | yes |
 | [ap12inap12_n77](ap12inap12/ap12inap12_n77.json) | 5.0000007146949 | 0 → 1 of 77 | 1 → 1 | yes |
 | [ap12inap12_n78](ap12inap12/ap12inap12_n78.json) | 5.0000007146949 | 0 → 1 of 78 | 1 → 1 | yes |
-| [ap12inap12_n85](ap12inap12/ap12inap12_n85.json) | 5.0000007350734 | 0 → 4 of 85 | 1 → 1 | yes |
-| [ap12inap12_n86](ap12inap12/ap12inap12_n86.json) | 5.0000007350734 | 0 → 4 of 86 | 1 → 1 | yes |
-| [ap12inap12_n87](ap12inap12/ap12inap12_n87.json) | 5.0000007350734 | 0 → 4 of 87 | 1 → 1 | yes |
-| [ap12inap12_n88](ap12inap12/ap12inap12_n88.json) | 5.0000007350734 | 0 → 3 of 88 | 1 → 1 | yes |
-| [ap12inap12_n89](ap12inap12/ap12inap12_n89.json) | 5.0000007350734 | 0 → 3 of 89 | 1 → 1 | yes |
+| [ap12inap12_n85](ap12inap12/ap12inap12_n85.json) | 5.0000007179915 | 2 → 20 of 85 | 1 → 1 | yes |
+| [ap12inap12_n86](ap12inap12/ap12inap12_n86.json) | 5.0000007179915 | 2 → 20 of 86 | 1 → 1 | yes |
+| [ap12inap12_n87](ap12inap12/ap12inap12_n87.json) | 5.0000007179915 | 2 → 20 of 87 | 1 → 1 | yes |
+| [ap12inap12_n88](ap12inap12/ap12inap12_n88.json) | 5.0000007179915 | 2 → 20 of 88 | 1 → 1 | yes |
+| [ap12inap12_n89](ap12inap12/ap12inap12_n89.json) | 5.0000007179915 | 2 → 20 of 89 | 1 → 1 | yes |
 | [ap12inap12_n90](ap12inap12/ap12inap12_n90.json) | 5.0000007179915 | 2 → 20 of 90 | 1 → 1 | yes |
 | [ap12inap12_n91](ap12inap12/ap12inap12_n91.json) | 5.0000007179915 | 1 → 21 of 91 | 1 → 1 | yes |
 | [ap12inap12_n92](ap12inap12/ap12inap12_n92.json) | 5.0000007179915 | 1 → 21 of 92 | 1 → 1 | yes |
@@ -308,8 +308,6 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [ap5incub_n11](ap5incub/ap5incub_n11.json) | 3.129556920306 | 0 → 1 of 11 | 1 → 1 | yes |
 | [ap5incub_n16](ap5incub/ap5incub_n16.json) | 3.4026037484082 | 0 → 5 of 16 | 1 → 1 | yes |
 | [ap5incub_n29](ap5incub/ap5incub_n29.json) | 4.2761663672352 | 0 → 2 of 29 | 1 → 1 | yes |
-| [ap5incub_n34](ap5incub/ap5incub_n34.json) | 4.5603191620284 | 0 → 4 of 34 | 1 → 1 | yes |
-| [ap5incub_n35](ap5incub/ap5incub_n35.json) | 4.5824449475509 | 0 → 4 of 35 | 1 → 1 | yes |
 | [ap5incub_n62](ap5incub/ap5incub_n62.json) | 5.4370908467462 | 0 → 1 of 62 | 1 → 1 | yes |
 | [ap5incub_n63](ap5incub/ap5incub_n63.json) | 5.4658787537993 | 0 → 1 of 63 | 1 → 1 | yes |
 | [ap5incub_n64](ap5incub/ap5incub_n64.json) | 5.4686536823928 | 0 → 1 of 64 | 1 → 1 | yes |
@@ -1014,6 +1012,7 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [dodincub_n25](dodincub/dodincub_n25.json) | 7.1496077340455 | 0 → 4 of 25 | 1 → 1 | yes |
 | [dodincub_n26](dodincub/dodincub_n26.json) | 7.1760891407209 | 17 → 18 of 26 | 1 → 1 | yes |
 | [dodincub_n33](dodincub/dodincub_n33.json) | 7.8711822493146 | 0 → 1 of 33 | 1 → 1 | yes |
+| [dodincub_n37](dodincub/dodincub_n37.json) | 8.321969966984 | 0 → 1 of 37 | 1 → 1 | yes |
 | [dodincub_n45](dodincub/dodincub_n45.json) | 8.9081331196224 | 0 → 6 of 45 | 1 → 1 | yes |
 | [dodincub_n46](dodincub/dodincub_n46.json) | 8.9081331196224 | 0 → 6 of 46 | 1 → 1 | yes |
 | [dodindod_n08](dodindod/dodindod_n08.json) | 2.5278642034114 | 4 → 5 of 8 | 1 → 1 | yes |
@@ -1117,22 +1116,22 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [dodintet_n26](dodintet/dodintet_n26.json) | 15.3343758030961 | 0 → 1 of 26 | 1 → 1 | yes |
 | [dodintet_n28](dodintet/dodintet_n28.json) | 15.5984948867896 | 0 → 1 of 28 | 1 → 1 | yes |
 | [dodintet_n30](dodintet/dodintet_n30.json) | 15.7445735573613 | 0 → 1 of 30 | 1 → 1 | yes |
-| [dodintet_n38](dodintet/dodintet_n38.json) | 17.290482221561 | 0 → 1 of 38 | 1 → 1 | yes |
-| [dodintet_n39](dodintet/dodintet_n39.json) | 18.1255796683793 | 0 → 3 of 39 | 1 → 1 | yes |
-| [dodintet_n40](dodintet/dodintet_n40.json) | 18.1255796738715 | 0 → 3 of 40 | 1 → 1 | yes |
-| [dodintet_n41](dodintet/dodintet_n41.json) | 18.1255796798954 | 0 → 4 of 41 | 1 → 1 | yes |
-| [dodintet_n42](dodintet/dodintet_n42.json) | 18.1255797312027 | 0 → 4 of 42 | 1 → 1 | yes |
-| [dodintet_n43](dodintet/dodintet_n43.json) | 18.2388840103158 | 0 → 1 of 43 | 1 → 1 | yes |
+| [dodintet_n38](dodintet/dodintet_n38.json) | 17.2625176288859 | 0 → 2 of 38 | 1 → 1 | yes |
+| [dodintet_n39](dodintet/dodintet_n39.json) | 17.3682329786538 | 0 → 1 of 39 | 1 → 1 | yes |
+| [dodintet_n40](dodintet/dodintet_n40.json) | 17.5715888127578 | 0 → 1 of 40 | 1 → 1 | yes |
+| [dodintet_n41](dodintet/dodintet_n41.json) | 17.974339743437 | 0 → 1 of 41 | 1 → 1 | yes |
 | [dodintet_n44](dodintet/dodintet_n44.json) | 18.2405606668621 | 0 → 1 of 44 | 1 → 1 | yes |
 | [dodintet_n45](dodintet/dodintet_n45.json) | 18.2633847711436 | 0 → 2 of 45 | 1 → 1 | yes |
-| [dodintet_n46](dodintet/dodintet_n46.json) | 18.2925080977225 | 0 → 2 of 46 | 1 → 1 | yes |
-| [dodintet_n57](dodintet/dodintet_n57.json) | 20.3851680713544 | 0 → 2 of 57 | 1 → 1 | yes |
-| [dodintet_n58](dodintet/dodintet_n58.json) | 20.3851680908485 | 0 → 2 of 58 | 1 → 1 | yes |
-| [dodintet_n59](dodintet/dodintet_n59.json) | 20.3859024855496 | 0 → 1 of 59 | 1 → 1 | yes |
-| [dodintet_n60](dodintet/dodintet_n60.json) | 20.3859025153238 | 0 → 1 of 60 | 1 → 1 | yes |
-| [dodintet_n61](dodintet/dodintet_n61.json) | 20.3972927451371 | 0 → 1 of 61 | 1 → 1 | yes |
-| [dodintet_n62](dodintet/dodintet_n62.json) | 20.4065643639824 | 1 → 2 of 62 | 1 → 1 | yes |
-| [dodintet_n63](dodintet/dodintet_n63.json) | 20.4067533506205 | 1 → 2 of 63 | 1 → 1 | yes |
+| [dodintet_n46](dodintet/dodintet_n46.json) | 18.2638783911753 | 0 → 1 of 46 | 1 → 1 | yes |
+| [dodintet_n58](dodintet/dodintet_n58.json) | 19.3851983127703 | 0 → 2 of 58 | 1 → 1 | yes |
+| [dodintet_n59](dodintet/dodintet_n59.json) | 19.6968197394805 | 0 → 1 of 59 | 1 → 1 | yes |
+| [dodintet_n62](dodintet/dodintet_n62.json) | 20.234067757105 | 0 → 1 of 62 | 1 → 1 | yes |
+| [dodintet_n63](dodintet/dodintet_n63.json) | 20.234067757105 | 0 → 1 of 63 | 1 → 1 | yes |
+| [dodintet_n64](dodintet/dodintet_n64.json) | 20.234067757105 | 0 → 1 of 64 | 1 → 1 | yes |
+| [dodintet_n88](dodintet/dodintet_n88.json) | 22.4134630098027 | 0 → 2 of 88 | 1 → 1 | yes |
+| [dodintet_n89](dodintet/dodintet_n89.json) | 22.4134630098027 | 0 → 3 of 89 | 1 → 1 | yes |
+| [dodintet_n90](dodintet/dodintet_n90.json) | 22.6023313394157 | 0 → 4 of 90 | 1 → 1 | yes |
+| [dodintet_n91](dodintet/dodintet_n91.json) | 22.6023313394157 | 0 → 3 of 91 | 1 → 1 | yes |
 | [dodintet_n95](dodintet/dodintet_n95.json) | 22.7793186533959 | 0 → 1 of 95 | 1 → 1 | yes |
 | [dodintet_n96](dodintet/dodintet_n96.json) | 22.7794655264017 | 0 → 1 of 96 | 1 → 1 | yes |
 | [dodintet_n97](dodintet/dodintet_n97.json) | 22.7951488108095 | 1 → 3 of 97 | 1 → 1 | yes |
@@ -1237,9 +1236,6 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icoindod_n46](icoindod/icoindod_n46.json) | 2.8839973151463 | 0 → 1 of 46 | 1 → 1 | yes |
 | [icoindod_n54](icoindod/icoindod_n54.json) | 3.0184187750001 | 0 → 1 of 54 | 1 → 1 | yes |
 | [icoindod_n60](icoindod/icoindod_n60.json) | 3.0973132475729 | 0 → 1 of 60 | 1 → 1 | yes |
-| [icoindod_n62](icoindod/icoindod_n62.json) | 3.181545474745 | 0 → 1 of 62 | 1 → 1 | yes |
-| [icoindod_n69](icoindod/icoindod_n69.json) | 3.3232754595792 | 0 → 1 of 69 | 1 → 1 | yes |
-| [icoindod_n74](icoindod/icoindod_n74.json) | 3.426541550763 | 0 → 1 of 74 | 1 → 1 | yes |
 | [icoindod_n75](icoindod/icoindod_n75.json) | 3.4317875245903 | 0 → 1 of 75 | 1 → 1 | yes |
 | [icoindod_n77](icoindod/icoindod_n77.json) | 3.463931993328 | 0 → 1 of 77 | 1 → 1 | yes |
 | [icoindod_n81](icoindod/icoindod_n81.json) | 3.4876442457867 | 0 → 1 of 81 | 1 → 1 | yes |
@@ -1286,8 +1282,7 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icoinico_n86](icoinico/icoinico_n86.json) | 5.3669520692728 | 2 → 2 of 86 | 1 → 1 | yes |
 | [icoinico_n89](icoinico/icoinico_n89.json) | 5.4346584883213 | 7 → 8 of 89 | 1 → 1 | yes |
 | [icoinico_n90](icoinico/icoinico_n90.json) | 5.4508606114476 | 8 → 9 of 90 | 1 → 1 | yes |
-| [icoinico_n95](icoinico/icoinico_n95.json) | 5.6154095007743 | 1 → 16 of 95 | 1 → 1 | yes |
-| [icoinico_n96](icoinico/icoinico_n96.json) | 5.617986470377 | 0 → 20 of 96 | 1 → 1 | yes |
+| [icoinico_n96](icoinico/icoinico_n96.json) | 5.5502545521613 | 0 → 2 of 96 | 1 → 1 | yes |
 | [icoinico_n97](icoinico/icoinico_n97.json) | 5.6180355064771 | 15 → 34 of 97 | 1 → 1 | yes |
 | [icoinico_n98](icoinico/icoinico_n98.json) | 5.6180355064771 | 16 → 35 of 98 | 1 → 1 | yes |
 | [icoinico_n99](icoinico/icoinico_n99.json) | 5.6180355064771 | 16 → 37 of 99 | 1 → 1 | yes |
@@ -1299,8 +1294,6 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icoinoct_n22](icoinoct/icoinoct_n22.json) | 5.8762051642808 | 7 → 8 of 22 | 1 → 1 | yes |
 | [icoinoct_n23](icoinoct/icoinoct_n23.json) | 5.9274518234939 | 6 → 7 of 23 | 1 → 1 | yes |
 | [icoinoct_n24](icoinoct/icoinoct_n24.json) | 6.0368646803397 | 4 → 5 of 24 | 1 → 1 | yes |
-| [icoinoct_n34](icoinoct/icoinoct_n34.json) | 6.7955129186421 | 7 → 8 of 34 | 1 → 1 | yes |
-| [icoinoct_n36](icoinoct/icoinoct_n36.json) | 6.8080924448207 | 4 → 5 of 36 | 1 → 1 | yes |
 | [icoinoct_n45](icoinoct/icoinoct_n45.json) | 7.2144266166405 | 7 → 8 of 45 | 1 → 1 | yes |
 | [icoinoct_n46](icoinoct/icoinoct_n46.json) | 7.2799207490668 | 3 → 5 of 46 | 1 → 1 | yes |
 | [icoinoct_n49](icoinoct/icoinoct_n49.json) | 7.5105474586172 | 6 → 7 of 49 | 1 → 1 | yes |
@@ -1310,8 +1303,9 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icoinoct_n55](icoinoct/icoinoct_n55.json) | 7.7616506331409 | 2 → 4 of 55 | 1 → 1 | yes |
 | [icoinoct_n56](icoinoct/icoinoct_n56.json) | 7.7932128607047 | 1 → 3 of 56 | 1 → 1 | yes |
 | [icoinoct_n57](icoinoct/icoinoct_n57.json) | 7.8141077704467 | 1 → 5 of 57 | 1 → 1 | yes |
+| [icoinoct_n59](icoinoct/icoinoct_n59.json) | 7.9527654640883 | 2 → 3 of 59 | 1 → 1 | yes |
 | [icoinoct_n61](icoinoct/icoinoct_n61.json) | 8.0080758450087 | 3 → 4 of 61 | 1 → 1 | yes |
-| [icoinoct_n62](icoinoct/icoinoct_n62.json) | 8.2069618752046 | 0 → 1 of 62 | 1 → 1 | yes |
+| [icoinoct_n63](icoinoct/icoinoct_n63.json) | 8.0861818535826 | 4 → 5 of 63 | 1 → 1 | yes |
 | [icoinoct_n66](icoinoct/icoinoct_n66.json) | 8.4741452357079 | 2 → 3 of 66 | 1 → 1 | yes |
 | [icoinoct_n67](icoinoct/icoinoct_n67.json) | 8.4741452357079 | 2 → 4 of 67 | 1 → 1 | yes |
 | [icoinoct_n68](icoinoct/icoinoct_n68.json) | 8.4741452357079 | 2 → 3 of 68 | 1 → 1 | yes |
@@ -1319,6 +1313,7 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icoinoct_n70](icoinoct/icoinoct_n70.json) | 8.4741452357079 | 2 → 3 of 70 | 1 → 1 | yes |
 | [icoinoct_n71](icoinoct/icoinoct_n71.json) | 8.4741452357079 | 2 → 3 of 71 | 1 → 1 | yes |
 | [icoinoct_n72](icoinoct/icoinoct_n72.json) | 8.4741452357079 | 2 → 3 of 72 | 1 → 1 | yes |
+| [icoinoct_n99](icoinoct/icoinoct_n99.json) | 9.3832420508083 | 1 → 2 of 99 | 1 → 1 | yes |
 | [icointet_n07](icointet/icointet_n07.json) | 7.0006578938009 | 2 → 4 of 7 | 1 → 1 | yes |
 | [icointet_n11](icointet/icointet_n11.json) | 7.8265561616295 | 5 → 8 of 11 | 1 → 1 | yes |
 | [icointet_n12](icointet/icointet_n12.json) | 7.9890593915644 | 5 → 6 of 12 | 1 → 1 | yes |
@@ -1330,26 +1325,34 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [icointet_n27](icointet/icointet_n27.json) | 10.1617607016289 | 1 → 5 of 27 | 1 → 1 | yes |
 | [icointet_n28](icointet/icointet_n28.json) | 10.1766716177491 | 2 → 4 of 28 | 1 → 1 | yes |
 | [icointet_n29](icointet/icointet_n29.json) | 10.3198372793189 | 1 → 3 of 29 | 1 → 1 | yes |
-| [icointet_n37](icointet/icointet_n37.json) | 11.276714246683 | 3 → 4 of 37 | 1 → 1 | yes |
-| [icointet_n38](icointet/icointet_n38.json) | 11.5325146492037 | 2 → 3 of 38 | 1 → 1 | yes |
+| [icointet_n37](icointet/icointet_n37.json) | 11.2060471355409 | 3 → 4 of 37 | 1 → 1 | yes |
+| [icointet_n38](icointet/icointet_n38.json) | 11.2060471355411 | 3 → 4 of 38 | 1 → 1 | yes |
+| [icointet_n39](icointet/icointet_n39.json) | 11.3253442219486 | 3 → 4 of 39 | 1 → 1 | yes |
 | [icointet_n40](icointet/icointet_n40.json) | 11.5424676707192 | 4 → 5 of 40 | 1 → 1 | yes |
 | [icointet_n48](icointet/icointet_n48.json) | 11.8682138597821 | 3 → 4 of 48 | 1 → 1 | yes |
 | [icointet_n49](icointet/icointet_n49.json) | 11.9191859229502 | 1 → 3 of 49 | 1 → 1 | yes |
 | [icointet_n50](icointet/icointet_n50.json) | 11.9323096301904 | 3 → 4 of 50 | 1 → 1 | yes |
 | [icointet_n58](icointet/icointet_n58.json) | 12.6519698944682 | 3 → 4 of 58 | 1 → 1 | yes |
-| [icointet_n60](icointet/icointet_n60.json) | 12.8446199057488 | 3 → 4 of 60 | 1 → 1 | yes |
+| [icointet_n60](icointet/icointet_n60.json) | 12.8255555048863 | 1 → 3 of 60 | 1 → 1 | yes |
 | [icointet_n61](icointet/icointet_n61.json) | 12.8746406308646 | 2 → 4 of 61 | 1 → 1 | yes |
 | [icointet_n62](icointet/icointet_n62.json) | 12.9531118739324 | 3 → 4 of 62 | 1 → 1 | yes |
 | [icointet_n63](icointet/icointet_n63.json) | 13.0376679478682 | 3 → 4 of 63 | 1 → 1 | yes |
+| [icointet_n65](icointet/icointet_n65.json) | 13.2707436549176 | 0 → 1 of 65 | 1 → 1 | yes |
+| [icointet_n66](icointet/icointet_n66.json) | 13.2707436549176 | 0 → 1 of 66 | 1 → 1 | yes |
 | [icointet_n70](icointet/icointet_n70.json) | 13.4904443601896 | 0 → 1 of 70 | 1 → 1 | yes |
 | [icointet_n77](icointet/icointet_n77.json) | 13.5792886993333 | 0 → 1 of 77 | 1 → 1 | yes |
 | [icointet_n78](icointet/icointet_n78.json) | 13.5800934328235 | 0 → 1 of 78 | 1 → 1 | yes |
 | [icointet_n85](icointet/icointet_n85.json) | 14.1014327960161 | 2 → 4 of 85 | 1 → 1 | yes |
 | [icointet_n86](icointet/icointet_n86.json) | 14.207806609574 | 3 → 5 of 86 | 1 → 1 | yes |
-| [icointet_n95](icointet/icointet_n95.json) | 15.0805205461656 | 1 → 5 of 95 | 1 → 1 | yes |
-| [icointet_n96](icointet/icointet_n96.json) | 15.0850750798879 | 2 → 6 of 96 | 1 → 1 | yes |
-| [icointet_n97](icointet/icointet_n97.json) | 15.205096000534 | 3 → 7 of 97 | 1 → 1 | yes |
-| [icointet_n98](icointet/icointet_n98.json) | 15.205096000534 | 3 → 7 of 98 | 1 → 1 | yes |
+| [icointet_n88](icointet/icointet_n88.json) | 14.5805571601548 | 0 → 1 of 88 | 1 → 1 | yes |
+| [icointet_n89](icointet/icointet_n89.json) | 14.5805571602259 | 1 → 2 of 89 | 1 → 1 | yes |
+| [icointet_n90](icointet/icointet_n90.json) | 14.6847982637907 | 0 → 2 of 90 | 1 → 1 | yes |
+| [icointet_n91](icointet/icointet_n91.json) | 14.6847982637907 | 0 → 2 of 91 | 1 → 1 | yes |
+| [icointet_n92](icointet/icointet_n92.json) | 14.6847982637908 | 0 → 2 of 92 | 1 → 1 | yes |
+| [icointet_n95](icointet/icointet_n95.json) | 14.9203198604486 | 1 → 2 of 95 | 1 → 1 | yes |
+| [icointet_n96](icointet/icointet_n96.json) | 14.9203198604486 | 1 → 2 of 96 | 1 → 1 | yes |
+| [icointet_n97](icointet/icointet_n97.json) | 14.9203198604486 | 1 → 2 of 97 | 1 → 1 | yes |
+| [icointet_n98](icointet/icointet_n98.json) | 14.9203198604486 | 1 → 2 of 98 | 1 → 1 | yes |
 | [idoinido_n07](idoinido/idoinido_n07.json) | 2.5000001271451 | 1 → 2 of 7 | 1 → 1 | yes |
 | [idoinido_n15](idoinido/idoinido_n15.json) | 3.040906577493 | 0 → 1 of 15 | 1 → 1 | yes |
 | [idoinido_n16](idoinido/idoinido_n16.json) | 3.1183082382965 | 0 → 1 of 16 | 1 → 1 | yes |
@@ -2903,6 +2906,7 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [tdointdo_n82](tdointdo/tdointdo_n82.json) | 5.2096021846983 | 1 → 2 of 82 | 1 → 1 | yes |
 | [tdointdo_n94](tdointdo/tdointdo_n94.json) | 5.4284523568312 | 0 → 1 of 94 | 1 → 1 | yes |
 | [tetincub_n10](tetincub/tetincub_n10.json) | 1.3673839032023 | 0 → 1 of 10 | 1 → 1 | yes |
+| [tetincub_n39](tetincub/tetincub_n39.json) | 2.1047621695038 | 0 → 1 of 39 | 1 → 1 | yes |
 | [tetincub_n44](tetincub/tetincub_n44.json) | 2.1647810973995 | 0 → 1 of 44 | 1 → 1 | yes |
 | [tetinico_n09](tetinico/tetinico_n09.json) | 1.0327514477195 | 0 → 1 of 9 | 1 → 2 | yes |
 | [tetinico_n100](tetinico/tetinico_n100.json) | 2.0888888104912 | 0 → 1 of 100 | 1 → 1 | yes |
@@ -3029,7 +3033,6 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [tocintoc_n92](tocintoc/tocintoc_n92.json) | 5.2817828547447 | 1 → 28 of 92 | 1 → 1 | yes |
 | [tocintoc_n93](tocintoc/tocintoc_n93.json) | 5.2857145423279 | 1 → 33 of 93 | 1 → 1 | yes |
 | [tocintoc_n94](tocintoc/tocintoc_n94.json) | 5.333333591894 | 3 → 19 of 94 | 1 → 1 | yes |
-| [tocintoc_n95](tocintoc/tocintoc_n95.json) | 5.3333336081736 | 4 → 16 of 95 | 1 → 1 | yes |
 | [tocintoc_n97](tocintoc/tocintoc_n97.json) | 5.3750002691888 | 10 → 12 of 97 | 1 → 1 | yes |
 | [tocintoc_n98](tocintoc/tocintoc_n98.json) | 5.4000002702604 | 16 → 31 of 98 | 1 → 1 | yes |
 | [tocintoc_n99](tocintoc/tocintoc_n99.json) | 5.4000002702604 | 25 → 32 of 99 | 1 → 1 | yes |
@@ -3038,9 +3041,15 @@ See [docs/SYMMETRY.md](../../docs/SYMMETRY.md).
 | [tteintte_n12](tteintte/tteintte_n12.json) | 2.7172171452236 | 7 → 9 of 12 | 1 → 1 | yes |
 | [tteintte_n13](tteintte/tteintte_n13.json) | 2.814724062243 | 8 → 9 of 13 | 1 → 1 | yes |
 | [tteintte_n27](tteintte/tteintte_n27.json) | 3.421766200624 | 6 → 7 of 27 | 1 → 1 | yes |
+| [tteintte_n36](tteintte/tteintte_n36.json) | 3.8616665923603 | 8 → 11 of 36 | 1 → 1 | yes |
+| [tteintte_n37](tteintte/tteintte_n37.json) | 3.8616665923603 | 8 → 11 of 37 | 1 → 1 | yes |
+| [tteintte_n38](tteintte/tteintte_n38.json) | 3.8816204635493 | 7 → 9 of 38 | 1 → 1 | yes |
 | [tteintte_n39](tteintte/tteintte_n39.json) | 3.9513927378001 | 4 → 5 of 39 | 1 → 1 | yes |
 | [tteintte_n40](tteintte/tteintte_n40.json) | 3.9709542119437 | 4 → 5 of 40 | 1 → 1 | yes |
-| [tteintte_n48](tteintte/tteintte_n48.json) | 4.1232513035518 | 10 → 11 of 48 | 1 → 1 | yes |
+| [tteintte_n45](tteintte/tteintte_n45.json) | 4.0000003808361 | 10 → 14 of 45 | 1 → 1 | yes |
+| [tteintte_n46](tteintte/tteintte_n46.json) | 4.0000003808361 | 10 → 13 of 46 | 1 → 1 | yes |
+| [tteintte_n47](tteintte/tteintte_n47.json) | 4.0000003808361 | 10 → 14 of 47 | 1 → 1 | yes |
+| [tteintte_n48](tteintte/tteintte_n48.json) | 4.0000003808361 | 10 → 14 of 48 | 1 → 1 | yes |
 | [tteintte_n49](tteintte/tteintte_n49.json) | 4.1232513035519 | 11 → 12 of 49 | 1 → 1 | yes |
 | [tteintte_n50](tteintte/tteintte_n50.json) | 4.1530953111373 | 9 → 11 of 50 | 1 → 1 | yes |
 | [tteintte_n54](tteintte/tteintte_n54.json) | 4.2758649409233 | 1 → 4 of 54 | 1 → 1 | yes |

@@ -1,4 +1,4 @@
-46 unit dodecahedra in a tetrahedron of edge s = 18.2925080977225001
-min wall gap = 9.999999983634e-08
-min pair gap = 6.681098178585e-07
+46 unit dodecahedra in a tetrahedron of edge s = 18.2638783911753002
+min wall gap = 1.000000033891e-07
+min pair gap = 1.000000000584e-07
 VALID
