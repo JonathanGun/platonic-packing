@@ -45,7 +45,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
-      max-parallel: 14   # leaves runners free for the site, the tests and the submission bot (20 at a time)
+      max-parallel: 18   # leaves two runners free for the site and the submission bot (20 at a time)
       matrix:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
