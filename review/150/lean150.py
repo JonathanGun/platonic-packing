@@ -213,11 +213,51 @@ def build(lean_dir, plan_file, which, procs=3, deadline=None):
     return 0 if not failed and not left else 1
 
 
+def blocks(text):
+    """a certificate module as (header, [theorem block], tail): each block is the `set_option ... in` lines just above a
+    one-line theorem proved `by decide +kernel`, and the theorem; the tail is everything after the last block (e.g. the
+    theorem that chains the segments, and `end`). Returns None if anything else stands between two blocks."""
+    lines = text.split('\n')
+    th = [i for i, l in enumerate(lines) if l.startswith('theorem ') and l.rstrip().endswith(':= by decide +kernel')]
+    if not th: return None
+    starts = []
+    for i in th:
+        s = i
+        while s > 0 and lines[s - 1].startswith('set_option ') and lines[s - 1].rstrip().endswith(' in'): s -= 1
+        starts.append(s)
+    for a, b in zip(th, starts[1:]):
+        if any(l.strip() for l in lines[a + 1:b]): return None
+    return '\n'.join(lines[:starts[0]]), [lines[s:i + 1] for s, i in zip(starts, th)], '\n'.join(lines[th[-1] + 1:])
+
+
+def probe(lean_dir, mod, ks):
+    """build files made of the first k theorems of `mod` (each alone, one process), to measure time and memory"""
+    plan(lean_dir, 'probe_plan.json')
+    P = json.load(open('probe_plan.json')); mods = P['modules']
+    src = open(os.path.join(lean_dir, mods[mod]['path'])).read()
+    header, bl, tail = blocks(src)
+    ns = [l for l in header.split('\n') if l.startswith('namespace ')]
+    names = []
+    for k in ks:
+        name = f'PackLean.Review150.Probe{k}'
+        body = header + '\n' + '\n'.join('\n'.join(b) for b in bl[:k]) + '\n' + ('end ' + ns[0][10:] + '\n' if ns else '')
+        path = f'PackLean/Review150/Probe{k}.lean'
+        os.makedirs(os.path.join(lean_dir, 'PackLean', 'Review150'), exist_ok=True)
+        open(os.path.join(lean_dir, path), 'w').write(body)
+        mods[name] = {'path': path, 'imps': mods[mod]['imps'], 'bytes': len(body), 'heavy': True}
+        names.append(name)
+    print('module', mod, 'theorems', len(bl))
+    P['shards'] = [{'id': 0, 'mods': names, 'procs': 1, 'hours': 0}]
+    json.dump(P, open('probe_plan.json', 'w'))
+    return build(lean_dir, 'probe_plan.json', '0', 1)
+
+
 running_procs = {}
 
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'plan': plan(a[1], a[2], a[3] if len(a) > 3 else None)
+    elif a[0] == 'probe': sys.exit(probe(os.path.abspath(a[1]), a[2], [int(x) for x in a[3:]]))
     elif a[0] == 'build':
         procs = int(a[a.index('--procs') + 1]) if '--procs' in a else 3
         dl = float(a[a.index('--deadline') + 1]) if '--deadline' in a else None
