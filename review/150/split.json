@@ -1,0 +1,6 @@
+{
+ "about": "Review of #150: certificate modules split into parts so that each fits a 6-hour runner job (lean150.py split). hours_per_theorem and procs are measured on runners with review150-probe.",
+ "rules": [
+  {"prefix": "PackLean.D44.Dodindod.KR.Far", "per_part": 5, "hours_per_theorem": 0.15, "procs": 1}
+ ]
+}

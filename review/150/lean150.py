@@ -24,6 +24,7 @@ CASE_HOURS = {'D44.Dodindod': 140, 'D44.Cubindod': 83, 'D44.Icoinico': 40, 'D44.
               'D16.OctDod': 16, 'D30X.Oct': 15, 'D16.DodIco': 10, 'D30X.Cub': 9, 'D30': 8, 'D31': 7, 'D28.Ico': 6,
               'D16.IcoCub': 0.8, 'D16.IcoOct': 0.8, 'D16.IcoDod': 0.8, 'D16.CubOct': 0.5, 'D30S3': 3, 'DODINTET': 24}
 CAP_HOURS = 6.5          # authors' CPU hours per shard (about 4.5 h on a 4-vCPU runner at 3 processes)
+WALL_HOURS = 4.4         # runner hours a shard may take (the build stops starting modules after 4.8 h)
 CHECK = 'PackLean.Review150.Check'
 # the nineteen main theorems (Formal/N2All.lean): case -> (module, theorem)
 CASES = {'cubinoct': ('PackLean.Formal.CubinoctUpper', 'PackLean.Formal.Up.cubinoct_n02_proof')}
@@ -114,26 +115,40 @@ def plan(lean_dir, out, built_file=None):
     tot = {}
     for m in heavy: c = case_of(m); tot[c] = tot.get(c, 0) + mods[m]['bytes']
     cost = {m: (CASE_HOURS.get(case_of(m), 1.0) * mods[m]['bytes'] / tot[case_of(m)]) for m in heavy}
+    # measured on runners (split.json): hours per theorem and processes per runner for the split modules
+    measured = {}
+    sf = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'split.json')
+    for rule in (json.load(open(sf)).get('rules', []) if os.path.exists(sf) else []):
+        for m in heavy:
+            rest = m[len(rule['prefix']):] if m.startswith(rule['prefix']) else ''
+            if rest and rest.split('_p')[0].isdigit() and 'hours_per_theorem' in rule:
+                r = blocks(open(os.path.join(lean_dir, mods[m]['path'])).read())
+                measured[m] = (len(r[1]) if r else 30) * rule['hours_per_theorem'], rule.get('procs', 1)
     # this wave: heavy modules whose heavy dependencies are all built already (earlier waves)
     hs = set(m for m in need if mods[m]['heavy'] and m not in ml)
     ready = [m for m in heavy if not ((closure(mods, mods[m]['imps']) & hs) - built)]
     items = sorted(([m] for m in ready), key=lambda g: -cost[g[0]])
     pools = {}
     for g in items:
-        big = any(m.startswith('PackLean.D44.') for m in g)
-        pools.setdefault(big, []).append(g)
+        if g[0] in measured: key = ('measured', measured[g[0]][1])
+        else: key = ('big' if any(m.startswith('PackLean.D44.') for m in g) else 'small', None)
+        pools.setdefault(key, []).append(g)
     shards = []
-    for big, gs in pools.items():
-        cap = CAP_HOURS * (0.8 if big else 1.0)
+    for (kind, mp), gs in sorted(pools.items(), key=lambda kv: str(kv[0])):
+        # measured costs are runner hours of one process: a runner does WALL_HOURS x procs of them
+        cap = WALL_HOURS * mp if kind == 'measured' else CAP_HOURS * (0.8 if kind == 'big' else 1.0)
+        procs = mp if kind == 'measured' else (2 if kind == 'big' else 3)
+        c_of = (lambda m: measured[m][0]) if kind == 'measured' else (lambda m: cost[m])
         heap = []
-        for g in gs:
-            c = sum(cost[m] for m in g)
+        for g in sorted(gs, key=lambda g: -sum(c_of(m) for m in g)):
+            c = sum(c_of(m) for m in g)
             if heap and heap[0][0] + c <= cap:
                 load, i = heapq.heappop(heap); shards[i]['mods'] += g; shards[i]['hours'] += c
                 heapq.heappush(heap, (load + c, i))
             else:
-                shards.append({'mods': list(g), 'hours': c, 'procs': 2 if big else 3})
+                shards.append({'mods': list(g), 'hours': c, 'procs': procs})
                 heapq.heappush(heap, (c, len(shards) - 1))
+    for m, (c, _) in measured.items(): cost[m] = c
     for i, s in enumerate(shards): s['id'] = i; s['hours'] = round(s['hours'], 2)
     res = {'modules': {m: mods[m] for m in need}, 'mathlib': sorted(ml), 'missing': missing, 'shards': shards,
            'heavy_left': len(heavy), 'wave_modules': len(ready), 'hours_left': round(sum(cost.values()), 1),
@@ -252,11 +267,42 @@ def probe(lean_dir, mod, ks):
     return build(lean_dir, 'probe_plan.json', '0', 1)
 
 
+def split(lean_dir, spec_file, built_file=None):
+    """Split slow certificate modules into parts, so that each fits a 6-hour runner job (review of #150, 29 Nov).
+    For each module matching a prefix of SPEC ({"prefix": ..., "per_part": k}) and not built yet, its `decide +kernel`
+    theorems go, unchanged and in order, into files M_p0, M_p1, ... with the module's own header (imports, namespace,
+    open); M itself then imports its parts and keeps the rest (the theorem that chains the segments). Declarations,
+    names and proofs are the same; only the files they are compiled in change. Deterministic, so every job agrees."""
+    spec = json.load(open(spec_file))
+    built = set(open(built_file).read().split()) if built_file and os.path.exists(built_file) else set()
+    mods = scan(lean_dir); n = 0
+    for rule in spec['rules']:
+        for m in sorted(mods):
+            if not m.startswith(rule['prefix']) or not m[len(rule['prefix']):].isdigit() or m in built: continue
+            path = os.path.join(lean_dir, mods[m]['path']); text = open(path).read()
+            r = blocks(text)
+            if r is None: raise SystemExit(f'split: {m} does not have the expected shape')
+            header, bl, tail = r
+            hl = header.split('\n')
+            imp = [i for i, l in enumerate(hl) if l.startswith('import ')]
+            ns = [l[10:].strip() for l in hl if l.startswith('namespace ')]
+            k = rule['per_part']; parts = []
+            for j in range(0, len(bl), k):
+                pm = f'{m}_p{j // k}'; pp = mods[m]['path'][:-5] + f'_p{j // k}.lean'
+                body = header + '\n' + '\n'.join('\n'.join(b) for b in bl[j:j + k]) + '\n' + (f'\nend {ns[0]}\n' if ns else '')
+                open(os.path.join(lean_dir, pp), 'w').write(body); parts.append(pm)
+            new = hl[:imp[0]] + [f'import {pm}' for pm in parts] + hl[imp[-1] + 1:]
+            open(path, 'w').write('\n'.join(new) + '\n' + tail.lstrip('\n'))
+            n += 1
+    print(json.dumps({'split_modules': n}))
+
+
 running_procs = {}
 
 if __name__ == '__main__':
     a = sys.argv[1:]
     if a[0] == 'plan': plan(a[1], a[2], a[3] if len(a) > 3 else None)
+    elif a[0] == 'split': split(os.path.abspath(a[1]), a[2], a[3] if len(a) > 3 else None)
     elif a[0] == 'probe': sys.exit(probe(os.path.abspath(a[1]), a[2], [int(x) for x in a[3:]]))
     elif a[0] == 'build':
         procs = int(a[a.index('--procs') + 1]) if '--procs' in a else 3

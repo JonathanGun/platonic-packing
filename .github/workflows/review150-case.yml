@@ -33,11 +33,16 @@ jobs:
           (cd cert/lean && sha256sum -c --quiet SHA256SUMS_sources.txt)
           gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
           mkdir -p cert/lean/.lake/build/lib/lean
+          : > built.txt
           for r in $WAVES; do
             gh run download "$r" -R "$GITHUB_REPOSITORY" -p 'heavy-*' -D /tmp/w/$r
             for d in /tmp/w/$r/*/; do [ -d "$d/lib" ] && cp -r "$d/lib/." cert/lean/.lake/build/lib/lean/; done
+            cat /tmp/w/$r/*/built-heavy.txt >> built.txt 2>/dev/null || true
           done
-          gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n plan-prepare -D .
+          sort -u built.txt -o built.txt
+          # the same split of the slow certificate modules as in the waves, then the module graph after it
+          python3 pp/review/150/lean150.py split cert/lean pp/review/150/split.json built.txt
+          python3 pp/review/150/lean150.py plan cert/lean plan.json built.txt
       - name: Swap space
         run: |
           sudo swapoff -a || true

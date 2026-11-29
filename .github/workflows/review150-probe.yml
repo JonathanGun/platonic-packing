@@ -32,7 +32,9 @@ jobs:
           sudo fallocate -l 40G /mnt/swapfile && sudo chmod 600 /mnt/swapfile && sudo mkswap /mnt/swapfile && sudo swapon /mnt/swapfile || true
           free -g; nproc
       - name: Lean v4.36.0-rc2
-        run: curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
+          ~/.elan/bin/lean --version
       - name: Probe
         env: {MOD: '${{ inputs.module }}', KS: '${{ inputs.ks }}'}
         run: |
@@ -41,5 +43,9 @@ jobs:
           python3 ../../pp/review/150/lean150.py probe . "$MOD" $KS
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: 'probe-${{ github.run_id }}', path: 'cert/lean/build_log.jsonl
-            mem.log', retention-days: 30}
+        with:
+          name: 'probe-${{ github.run_id }}'
+          retention-days: 30
+          path: |
+            cert/lean/build_log.jsonl
+            mem.log
