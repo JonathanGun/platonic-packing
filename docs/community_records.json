@@ -75708,6 +75708,158 @@
       "file": "records/community/tteintte/tteintte_n48_submission_155_62686bb4c712.json",
       "author": "Trainjumper",
       "url": "https://github.com/alejandrozu/platonic-packing/issues/155"
+    },
+    {
+      "problem": "dodinico",
+      "n": 54,
+      "kind": "coordinates",
+      "file": "records/community/dodinico/dodinico_n54_submission_164_525b0a93b3cb.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "dodinico",
+      "n": 55,
+      "kind": "coordinates",
+      "file": "records/community/dodinico/dodinico_n55_submission_164_6d719cd27326.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "dodintet",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/dodintet/dodintet_n17_submission_164_67de7a9c463a.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "icoincub",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/icoincub/icoincub_n21_submission_164_8f66cf31205e.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "icoinico",
+      "n": 32,
+      "kind": "coordinates",
+      "file": "records/community/icoinico/icoinico_n32_submission_164_974dc8773b0c.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "icoinico",
+      "n": 33,
+      "kind": "coordinates",
+      "file": "records/community/icoinico/icoinico_n33_submission_164_f667f49948dc.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "icoinoct",
+      "n": 10,
+      "kind": "coordinates",
+      "file": "records/community/icoinoct/icoinoct_n10_submission_164_c54498ccb272.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "icoinoct",
+      "n": 13,
+      "kind": "coordinates",
+      "file": "records/community/icoinoct/icoinoct_n13_submission_164_96910902c6c6.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octincub",
+      "n": 50,
+      "kind": "coordinates",
+      "file": "records/community/octincub/octincub_n50_submission_164_bc6803e97462.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octindod",
+      "n": 8,
+      "kind": "coordinates",
+      "file": "records/community/octindod/octindod_n08_submission_164_0d92428fa8eb.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octindod",
+      "n": 22,
+      "kind": "coordinates",
+      "file": "records/community/octindod/octindod_n22_submission_164_6854b1f4e575.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octindod",
+      "n": 26,
+      "kind": "coordinates",
+      "file": "records/community/octindod/octindod_n26_submission_164_b4a6202c7a6c.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octinico",
+      "n": 9,
+      "kind": "coordinates",
+      "file": "records/community/octinico/octinico_n09_submission_164_7a4820641e23.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octinico",
+      "n": 17,
+      "kind": "coordinates",
+      "file": "records/community/octinico/octinico_n17_submission_164_de232eae28ec.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octinico",
+      "n": 21,
+      "kind": "coordinates",
+      "file": "records/community/octinico/octinico_n21_submission_164_a142f82f7f94.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "octinico",
+      "n": 80,
+      "kind": "coordinates",
+      "file": "records/community/octinico/octinico_n80_submission_164_4efff042c3f4.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "tetindod",
+      "n": 70,
+      "kind": "coordinates",
+      "file": "records/community/tetindod/tetindod_n70_submission_164_32c2bb0db73d.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "tetinico",
+      "n": 6,
+      "kind": "coordinates",
+      "file": "records/community/tetinico/tetinico_n06_submission_164_141bed6949cc.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
+    },
+    {
+      "problem": "tetinico",
+      "n": 90,
+      "kind": "coordinates",
+      "file": "records/community/tetinico/tetinico_n90_submission_164_9de977a84e9c.json",
+      "author": "konoha-ily2 (Hirotaka Nakano)",
+      "url": "https://github.com/alejandrozu/platonic-packing/issues/164"
     }
   ]
 }

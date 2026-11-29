@@ -1,0 +1,203 @@
+{
+ "problem": "min/octahedron_in_icosahedron",
+ "piece": "octahedron",
+ "container": "icosahedron",
+ "n": 17,
+ "s_full": 1.9287990875569,
+ "pieces": [
+  [
+   0.0,
+   0.0,
+   0.0,
+   0.9256147934109581,
+   0.2185080122244106,
+   -0.21850801222441066,
+   -0.21850801222441046
+  ],
+  [
+   0.37447170231066945,
+   0.0,
+   0.980379644474366,
+   -0.26070116437837476,
+   0.7631660595706126,
+   0.21112231964679284,
+   -0.55230411419632
+  ],
+  [
+   -3.719675623225811e-16,
+   0.9803796444743654,
+   -0.37447170231067,
+   0.1304807693254382,
+   0.6329456645176753,
+   -0.3413427146997287,
+   0.6825245092492576
+  ],
+  [
+   0.6059079421636958,
+   -0.6059079421636959,
+   -0.6059079421636959,
+   0.8130052785746952,
+   1.706973887321376e-16,
+   -0.47182348402516644,
+   0.3411817945495275
+  ],
+  [
+   -0.980379644474366,
+   -0.37447170231066945,
+   0.0,
+   0.682524509249257,
+   -0.6329456645176753,
+   -0.13048076932543737,
+   -0.34134271469973065
+  ],
+  [
+   0.03826078217516329,
+   0.34834827539345725,
+   -1.0376646719536686,
+   0.08168917660370828,
+   0.6879761450274049,
+   0.5483877200893718,
+   -0.46828048299520103
+  ],
+  [
+   -0.1774355033972446,
+   -0.7127124259276583,
+   0.8124752426415489,
+   0.42211106409926463,
+   0.62779738509487,
+   -0.5547826320222253,
+   0.3462786797357316
+  ],
+  [
+   -0.24883589313252674,
+   -0.5257837787907018,
+   -0.9280035000432232,
+   -0.12540596003734072,
+   0.762399713745494,
+   -0.4270971603866733,
+   -0.4696892986406439
+  ],
+  [
+   0.5257837787907018,
+   -0.9280035000432232,
+   0.24883589313252674,
+   0.7668901063677358,
+   0.4226067677644318,
+   -0.12989635265958352,
+   -0.46519890601840275
+  ],
+  [
+   -0.11552825740167424,
+   0.7509732081028215,
+   0.7888287788211419,
+   0.6852009297640277,
+   -0.2653693772629726,
+   -0.6782840727489536,
+   0.003081576976797832
+  ],
+  [
+   1.0376646719536686,
+   -0.03826078217516329,
+   0.34834827539345725,
+   -0.26308986566476283,
+   0.8931667623578435,
+   0.12350144072672999,
+   0.3431971027589327
+  ],
+  [
+   -0.8124752426415489,
+   0.1774355033972446,
+   -0.7127124259276583,
+   0.207095136641049,
+   -0.074423568718089,
+   0.9754848804760456,
+   0.0014088156454435165
+  ],
+  [
+   -0.34834827539345725,
+   -1.0376646719536686,
+   -0.03826078217516329,
+   -0.34477904226847106,
+   0.20519061733043836,
+   -0.42488627936264234,
+   0.8114775857541348
+  ],
+  [
+   -0.7509732081028215,
+   0.7888287788211419,
+   0.11552825740167424,
+   0.5475170241366055,
+   -0.1346023286506245,
+   -0.1276854716355505,
+   0.8159679783763758
+  ],
+  [
+   -0.7888287788211419,
+   0.11552825740167424,
+   0.7509732081028215,
+   -0.13768390562742208,
+   0.13076704861234945,
+   0.5505986011134041,
+   0.8128864013995782
+  ],
+  [
+   0.9280035000432232,
+   0.24883589313252674,
+   -0.5257837787907018,
+   0.8922960664050765,
+   -0.3397929459810625,
+   0.2972008077270906,
+   0.004490392622242668
+  ],
+  [
+   0.7127124259276583,
+   0.8124752426415489,
+   0.1774355033972446,
+   0.6292062007403137,
+   0.5533738163767816,
+   0.4207022484538204,
+   0.347687495381175
+  ]
+ ],
+ "s": 1.92879,
+ "s_plus": "1.92879+",
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap": 1e-07,
+  "min_wall_gap": 1.02e-07
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per canonical piece; scalar-first quaternion; container = s_full times canonical container",
+ "method": "P2m: T-symmetric packing (order 12) in the smallest container it fits (wall gap 1.02e-7)",
+ "date": "2026-11-29",
+ "record_id": "octinico_n17_submission_164_de232eae28ec",
+ "title": "17 octahedra in an icosahedron",
+ "family": "platonic",
+ "source": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_by": "konoha-ily2"
+ },
+ "s_tight": null,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 1.5429417951259006,
+ "density": 0.5119029758855619,
+ "found_by": "konoha-ily2 (Hirotaka Nakano)",
+ "credit": "konoha-ily2 (Hirotaka Nakano), computed with Claude (Anthropic)",
+ "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
+ "contribution": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/164",
+  "submitted_by": "konoha-ily2",
+  "credit": "konoha-ily2 (Hirotaka Nakano)",
+  "kind": "construction",
+  "replayed_on": "2026-11-29",
+  "witness_sha256": "edfae19655ab7746a8c1b60d2d13679b1d5a3ccd39f887c84b88011ebb34dc67",
+  "method": "This follows up on docs/SYMMETRY.md (\"What does not move: jammed packings\") and the\nsuggestion of a search constrained to a symmetry group from the start, with the record's\nsize as the bound.\n\nI ran such a search (a symmetry-constrained SLP, one run per subgroup H of the container's\ngroup, with several seeds per orbit type) for all 25 Platonic pairs and n = 2 to 100\n(2,475 records). Everything was compared with main at 351605c9 (records/SUMMARY.csv and\nrecords/symmetric/SUMMARY.csv). The attached zip has two parts.\n\n1. symmetric/ (91 files, not listed in MANIFEST.json): a placement in the record's own\n   container (same s_full) whose packing group is larger than packing_group_after in records/symmetric/. These are not\n   new records. Examples:\n   - dodindod_n43: 1 -> Ih (120); dodinico_n12: 10 -> Ih (120); dodindod_n32: 6 -> Ih (120)\n   - cubincub: 25 records, e.g. cubincub_n15 2 -> Oh (48), cubincub_n4 1 -> Td (24)\n   - icoinico_n20 (the jammed example in SYMMETRY.md): 1 -> C2 (2). It is 0.24 edge lengths\n     (max centre displacement) away from the record, so local moves could not reach it.\n\n   By size: 18 with n <= 5, 54 with 6 <= n <= 30, 19 with n > 30. The group after is 24 or\n   48 for 28 of them and 60 or 120 for 10.\n\n2. records/ (19 files, the ones listed in MANIFEST.json): symmetric placements that fit a\n   smaller container than the current record. A local LP descent started from each record does not get close (12 of the\n   records are stationary for it; the other 7 were still moving slowly after 600 s, by at\n   most 6.8e-4 relative), so these are different arrangements, not refinements:\n\n| record | s_full (record) | s_full (this) | decrease | group |\n|---|---|---|---|---|\n| tetindod_n70 | 1.2595497411 | 1.2078828732 | 4.10% | I (60) |\n| octindod_n22 | 1.3688128225 | 1.3227549155 | 3.36% | D3d (12) |\n| icoinoct_n13 | 4.9339300836 | 4.8465824242 | 1.77% | Th (24) |\n| octindod_n26 | 1.4784851957 | 1.4564491696 | 1.49% | Th (24) |\n| dodintet_n17 | 13.4243049",
+  "archive": "https://github.com/user-attachments/files/35563206/p2m_packing.zip",
+  "archive_sha256": "3156f1e6f3c4163ed92b32aee53414297f8f536c9fe7f01ce242c21ddeeb5784"
+ },
+ "previous_record": {
+  "s_full": 1.9371476103965,
+  "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/108)",
+  "date": "2026-11-21"
+ },
+ "case_id": "octinico_n17"
+}
