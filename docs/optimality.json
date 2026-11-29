@@ -570,25 +570,31 @@
   },
   {
    "record_id": "octinoct_n02",
-   "status": "numerical evidence (n = 2 reduces to a one-piece problem)",
-   "value": "1.933119581"
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "s0 ≈ 1.9331195812, the root in [1933119581/10^9, 19331195812/10^10] of an irreducible polynomial of degree 20",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/OctOct.lean#PackLean.Formal.Cases.OctOct.octinoct_n02_proof"
   },
   {
    "record_id": "icoinico_n02",
-   "status": "numerical evidence (n = 2 reduces to a one-piece problem)",
-   "value": "1.963086047"
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "s0 ≈ 1.9630860471, the root in [1963086047/10^9, 19630860472/10^10] of an irreducible polynomial of degree 48",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/IcoIco.lean#PackLean.Formal.Cases.IcoIco.icoinico_n02_proof"
   },
   {
    "record_id": "dodindod_n02",
-   "status": "numerical evidence (n = 2 reduces to a one-piece problem)",
-   "value": "1.987598086"
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "s0 ≈ 1.9875980855, the root in [9937990427/(5·10^9), 19875980856/10^10] of an irreducible polynomial of degree 28",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/DodDod.lean#PackLean.Formal.Cases.DodDod.dodindod_n02_proof"
   },
   {
    "record_id": "cubinoct_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "1 + √2",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/CubinoctUpper.lean#PackLean.Formal.Up.cubinoct_n02_proof"
   },
   {
    "record_id": "octincub_n02",
@@ -600,17 +606,17 @@
   },
   {
    "record_id": "dodinico_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "(10 + 2√5)/5",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/DodIco.lean#PackLean.Formal.Cases.DodIco.dodinico_n02_proof"
   },
   {
    "record_id": "icoindod_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "-1 + √5",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/IcoDod.lean#PackLean.Formal.Cases.IcoDod.icoindod_n02_proof"
   },
   {
    "record_id": "tetincub_n02",
@@ -646,92 +652,94 @@
   },
   {
    "record_id": "cubintet_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "2 + √(72√2 + 102)/6",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/CubTet.lean#PackLean.Formal.Cases.CubTet.cubintet_n02_proof"
   },
   {
    "record_id": "cubindod_n02",
-   "status": "numerical evidence (n = 2 reduces to a one-piece problem)",
-   "value": "0.915543919"
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "s0 ≈ 0.9155438532, the root in [915543853/10^9, 9155438532/10^10] of an irreducible polynomial of degree 32",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/CubDodR.lean#PackLean.Formal.Cases.CubDodR.cubindod_n02_proof"
   },
   {
    "record_id": "cubinico_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "-53/38 + 49√5/38",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/CubIco.lean#PackLean.Formal.Cases.CubIco.cubinico_n02_proof"
   },
   {
    "record_id": "octindod_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "-4/3 + (2√(3 - √5) + 2√5)/3",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/OctDod.lean#PackLean.Formal.Cases.OctDod.octindod_n02_proof"
   },
   {
    "record_id": "octinico_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "3√2 - √10",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma (a curve of minimisers; paired-lifting lemma); Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.3.0, doi:10.5281/zenodo.24223156)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/OctIco.lean#PackLean.Formal.Cases.OctIco.octinico_n02_proof"
   },
   {
    "record_id": "dodincub_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "(16 + 334√2 + 46√5 + 137√10)/267",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.3.0, doi:10.5281/zenodo.24223156)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/DodCub.lean#PackLean.Formal.Cases.DodCub.dodincub_n02_proof"
   },
   {
    "record_id": "dodinoct_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "(411√2 + 157√10)/228",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.3.0, doi:10.5281/zenodo.24223156)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/DodOct.lean#PackLean.Formal.Cases.DodOct.dodinoct_n02_proof"
   },
   {
    "record_id": "icoincub_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "1 + 2√5/3",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/IcoCub.lean#PackLean.Formal.Cases.IcoCub.icoincub_n02_proof"
   },
   {
    "record_id": "icoinoct_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "√(2√5 + 9/2)",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/IcoOct.lean#PackLean.Formal.Cases.IcoOct.icoinoct_n02_proof"
   },
   {
    "record_id": "tetintet_n02",
-   "status": "optimum enclosed with computer assistance (width < 6e-10; external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
-   "value": "[1.953564244, 1.953564244 + 5.6e-10]",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (local lemma with zero-order part >= 0) (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.3.0, doi:10.5281/zenodo.24223156)",
-   "lean": null
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "s0 ≈ 1.9535642446, the root in [1953564244/10^9, 19535642446/10^10] of an irreducible polynomial of degree 5",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/TetTet.lean#PackLean.Formal.Cases.TetTet.tetintet_n02_proof"
   },
   {
    "record_id": "octintet_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "3",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/OctTet.lean#PackLean.Formal.Cases.OctTet.octintet_n02_proof"
   },
   {
    "record_id": "dodintet_n02",
-   "status": "optimum enclosed with computer assistance (width < 4e-10; external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
-   "value": "[2√2·14986756529/(5·10^9), 2√2·14986756529/(5·10^9) + 3.9e-10] ≈ 8.4777897357",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (local lemma with zero-order part >= 0) (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.3.0, doi:10.5281/zenodo.24223156)",
-   "lean": null
+   "status": "proven with computer assistance (external, AI-written; the enclosure is proven in Lean, re-built here with standard axioms only; the equality s* = s0 by exact checkers in Python, re-run here, 29 Nov 2026; paper under review in #150)",
+   "value": "(√2/4)(a + t₁√c₁ − t₂√c₂ − t₃√c₃) ≈ 8.4777897361 (closed form found in the review of #150; docs/closed_forms_external.json), the root in [2√2·14986756529/(5·10^9), 2√2·14986756530/(5·10^9)] of an irreducible polynomial of degree 16",
+   "argument": "as for the thirteen closed forms of #150; Lean proves EdgeBetween K C 2 a b with a and b as in the value, and exact arithmetic in the number field of s0 shows s* = s0 (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459)",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/DodTet.lean#PackLean.Formal.Cases.DodTet.dodintet_n02_proof"
   },
   {
    "record_id": "icointet_n02",
-   "status": "proven with computer assistance (external, AI-written, not human-reviewed; certificates and Lean re-check re-run here, 14 Nov 2026)",
+   "status": "proven in Lean (external, AI-written; Lean build re-run here: kernel-checked, standard axioms only, 29 Nov 2026; paper under review in #150)",
    "value": "√(32√5/5 + 72/5)",
-   "argument": "symmetry reduction + rational box certificates over rotations + exact local lemma; Lean re-checks the arithmetic only (Hirotaka Nakano, #131, https://github.com/konoha-ily2/packing-optimality-certificates v0.2.0, doi:10.5281/zenodo.24191316)",
-   "lean": null
+   "argument": "reduction to one relative rotation + a tree of rotation boxes with exact certificates + an exact local lemma, all formalized in Lean 4 with Mathlib: the theorem is IsMinEdge K C 2 s of Formal/Spec.lean (Hirotaka Nakano, #150, https://github.com/konoha-ily2/packing-optimality-certificates v1.0.0 (commit 57aa64bd10), doi:10.5281/zenodo.24529459); earlier certificates, with the reduction in prose: #131",
+   "lean": "external: konoha-ily2/packing-optimality-certificates v1.0.0, lean/PackLean/Formal/Cases/IcoTet.lean#PackLean.Formal.Cases.IcoTet.icointet_n02_proof"
   },
   {
    "record_id": "cubincub_n09",
