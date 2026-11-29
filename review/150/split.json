@@ -1,30 +1,10 @@
 {
- "about": "Review of #150 (lean150.py). rules: far-segment modules split into parts (lean150.py split), so that each part fits a 6-hour runner job even when its kernel checks swap; hours_per_theorem are rough runner estimates (review150-probe, wave logs). The builder's memory gate runs these one at a time. defer: modules left out of the waves.",
+ "about": "Review of #150 (lean150.py split). The D44 far segments: each theorem r_i_j : stEq (runR P sbR toks s_i i j) s_j = true keeps its statement and is proved through the token chunks (lean/SegChunk.lean, runR_in2: the run over toks from step i equals the run over the one or two chunks that hold steps i to j), then decide +kernel inside them. The original proof (decide +kernel on the whole list) needs memory growing with i, up to about 22 GB; this one stays near 4.4 GB (dodindod step 100032: 37 s a theorem). Parts are named _q<k>.",
  "rules": [
-  {
-   "prefix": "PackLean.D44.Dodindod.KR.Far",
-   "per_part": 6,
-   "hours_per_theorem": 0.06,
-   "procs": 1
-  },
-  {
-   "prefix": "PackLean.D44.Cubindod.KR.Far",
-   "per_part": 10,
-   "hours_per_theorem": 0.025,
-   "procs": 1
-  },
-  {
-   "prefix": "PackLean.D44.Icoinico.KR.Far",
-   "per_part": 10,
-   "hours_per_theorem": 0.025,
-   "procs": 1
-  },
-  {
-   "prefix": "PackLean.D44.Octinoct.KR.Far",
-   "per_part": 10,
-   "hours_per_theorem": 0.025,
-   "procs": 1
-  }
+  {"prefix": "PackLean.D44.Dodindod.KR.Far", "per_part": 15, "hours_per_theorem": 0.012, "procs": 3, "reprove": true},
+  {"prefix": "PackLean.D44.Cubindod.KR.Far", "per_part": 15, "hours_per_theorem": 0.012, "procs": 3, "reprove": true},
+  {"prefix": "PackLean.D44.Icoinico.KR.Far", "per_part": 15, "hours_per_theorem": 0.012, "procs": 3, "reprove": true},
+  {"prefix": "PackLean.D44.Octinoct.KR.Far", "per_part": 15, "hours_per_theorem": 0.012, "procs": 3, "reprove": true}
  ],
  "defer": []
 }
