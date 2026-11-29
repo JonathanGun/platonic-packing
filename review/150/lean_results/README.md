@@ -1,0 +1,8 @@
+# Lean results of the review of #150
+
+* `<case>.out`: the axiom printouts of the review's own check of each main theorem (`PackLean/Review150/<case>.lean`,
+  written by `lean150.py checkfile`). Each states `theorem review150_<case> : PackLean.Formal.<case>_n02 := <main
+  theorem>`. These were compiled in the case assembly, review150-case run 46306859550 (29 Nov 2026).
+* `modules.tsv`: every module compiled in the build (nine review150-lean waves and the case assembly). For each, the
+  SHA-256 of its `.olean`, which is identical in every job that compiled it, then the number of jobs, the longest
+  compile time, the peak memory, and the status (all `ok`).
