@@ -7,10 +7,9 @@ doi:10.5281/zenodo.24529459. Submitted in [#150](https://github.com/alejandrozu/
 **Prepared by** Claude (Anthropic), working for the editor, Alejandro Zarzuelo. This review is AI-produced, like the
 manuscript itself (its Section C). The decision is the editor's.
 
-**State (29 November, 14:00 UTC).** Everything listed below is done, except the Lean build, which is still running on
-GitHub runners (16 GB, at most 18 jobs at a time). Section 2 will be completed when it finishes. About 2,200
-certificate modules have been accepted by the kernel so far, and none has failed. The far segments of the four D44
-cases are now proved in a way that fits the runners (2.1).
+**State (29 November 2026, final).** All checks are done. **All nineteen main theorems are accepted by the Lean kernel,
+and each has exactly the type of its claim in `Formal/Spec.lean`.** Each depends only on the standard axioms
+`propext`, `Classical.choice` and `Quot.sound` (2.2). Everything else is in the table below and in Section 3.
 
 ## 1. Summary of the claims
 
@@ -43,7 +42,7 @@ files. They do not import or run its code.
 | Consistency with the catalogue | none of the 19 values may exceed the best record of the catalogue, since the record is a packing | consistent for all 19 (3.4) |
 | The mathematics on paper | read Sections 2 to 7 and Appendix A. Re-derived Lemma 4.1, Lemma 4.2, Lemma 4.3, T2 (the translation tetrahedron: incentre, inradius, minimum of a linear form), T3, Lemma 4.4, Corollary 4.5, the square-root-free form, the fundamental domain D_n, Lemma 5.1, Section 5.2, Lemma 6.1, Lemma 6.2 (with the paired lifting), Lemma 6.3, and the logic of Section 6.7 (scale monotonicity, the cubes ρ₁ ≥ ρ₀ + ‖p\*‖, the non-strict Lemma Q) | no error found (3.2) |
 | Code behind Section 6.7 | read the acceptance test of `f6_local_cubindod.py` and the premise checks of `f6_chain_cubindod.py` | correct; one wording point (3.3) |
-| **Lean build** | the pinned Lean v4.36.0-rc2 compiles every module of the 19 main theorems' import closure. Each `decide +kernel` certificate is checked by the kernel when its module compiles. Then, for each case, a file written for this review states `theorem : PackLean.Formal.<case>_n02 := <main theorem>` and prints its axioms. | **in progress.** First wave: 22 of 73 jobs finished. All 3,100 modules compiled so far are accepted by the kernel, and none failed. One job was lost when its runner stopped responding; its five modules return in the next wave. Determinism: 273 modules were compiled independently on different runners, and their `.olean` files are identical. |
+| **Lean build** | the pinned Lean v4.36.0-rc2 compiles every module of the 19 main theorems' import closure. Each `decide +kernel` certificate is checked by the kernel when its module compiles. Then, for each case, a file written for this review states `theorem : PackLean.Formal.<case>_n02 := <main theorem>` and prints its axioms (2.2). | **all 19 confirmed**, standard axioms only. 4,404 modules (3,557 certificate modules) were compiled in 156 runner jobs (about 241 compile hours), and none failed. 496 modules were compiled in more than one job, on different runners, and their `.olean` files are byte-identical. |
 
 ### 2.1 The far segments of D44: same statements, a proof that fits in 16 GB
 
@@ -80,6 +79,33 @@ submitted proofs are correct exactly when the kernel can evaluate them, and they
 
 **Suggestion for the revision (optional).** Prove the segments through the chunks in this way. That would let anyone
 check the far region on an ordinary 16 GB machine.
+
+### 2.2 The nineteen theorems in Lean
+
+The case assembly (`review150-case`, run 46306859550) compiled, for each case, the file
+`PackLean/Review150/<case>.lean` written by `lean150.py`:
+
+```lean
+import PackLean.Formal.Spec
+import <module of the main theorem>
+theorem review150_<case> : PackLean.Formal.<case>_n02 := <main theorem>
+#print axioms review150_<case>
+#print axioms <main theorem>
+```
+
+All nineteen compile, with 1,695 modules rebuilt or loaded and none failed. Every printout reads
+`depends on axioms: [propext, Classical.choice, Quot.sound]`: no `sorryAx` and no axiom of the project.
+
+| case | main theorem | claim in Spec.lean |
+|---|---|---|
+| cubinoct | `Formal.Up.cubinoct_n02_proof` | `IsMinEdge cube octahedron 2 (1 + √2)` |
+| icoincub, dodinico, icoinoct, icoindod, octindod, cubinico, octinico, dodincub, dodinoct | `Formal.Cases.*.<case>_n02_proof` | `IsMinEdge K C 2 s`, with the closed forms of Theorem 2.2 |
+| icointet, cubintet, octintet | `Formal.Cases.*.<case>_n02_proof` | `IsMinEdge K tetrahedron 2 s` |
+| tetintet, dodintet, cubindod, icoinico, dodindod, octinoct | `Formal.Cases.*.<case>_n02_proof` | `EdgeBetween K C 2 a b` (Theorem 2.3) |
+
+The waves of the build are review150-lean runs 46201412794, 46201937254, 46246748702, 46269832561, 46297467269,
+46300855548, 46302390778, 46304411642 and 46305713388. Their logs (`build_log.jsonl`, one line per module with its
+`.olean` SHA-256, time and memory) are in the runs' artifacts.
 
 ## 3. Findings
 
@@ -182,8 +208,16 @@ No catalogue packing beats any of the 19 values (table in `review/150/independen
   certificate checks of the number fields. As the paper says, this part has no formal proof.
 * **Lean itself is trusted:** Lean, Mathlib and the kernel. So is the match between `Formal/Spec.lean` and
   Definition 2.1, which is argued by reading (I agree with it).
+* **The D44 far segments were checked through a different proof of the same lemmas** (2.1). The submitted proofs of
+  those lemmas need about 22 GB to evaluate, and were not run to completion here.
 
 ## 5. Recommendation
 
-Accept after minor revisions (3.3, items 1–3), provided the Lean build confirms the nineteen main theorems with only
-the standard axioms. Items 4 and 5 are suggestions.
+**Accept after minor revisions** (3.3, items 1–3). The Lean build confirms the nineteen main theorems with only the
+standard axioms. Items 4 and 5 of 3.3 and the chunked far-segment proofs of 2.1 are suggestions.
+
+For the revision, as agreed with the author on #150:
+* A Lean proof of the dodintet equality would be welcome. It is not a condition of acceptance, and can come in a later
+  release of the certificates.
+* If the revision adds Lean files, the editor builds the new modules on top of this build. If the Lean files do not
+  change, nothing more needs to be built.
