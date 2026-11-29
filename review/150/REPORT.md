@@ -7,8 +7,9 @@ doi:10.5281/zenodo.24529459. Submitted in [#150](https://github.com/alejandrozu/
 **Prepared by** Claude (Anthropic), working for the editor, Alejandro Zarzuelo. This review is AI-produced, like the
 manuscript itself (its Section C). The decision is the editor's.
 
-**State.** Everything listed below is done, except the Lean build. That build is still running on GitHub runners
-(about 410 CPU hours). Section 2 will be completed when it finishes.
+**State (29 November, 04:40 UTC).** Everything listed below is done, except the Lean build. That build is still
+running on GitHub runners: about 410 CPU hours by the author's estimate, at most 18 jobs at a time. Section 2 will be
+completed when it finishes.
 
 ## 1. Summary of the claims
 
@@ -41,7 +42,7 @@ files. They do not import or run its code.
 | Consistency with the catalogue | none of the 19 values may exceed the best record of the catalogue, since the record is a packing | consistent for all 19 (3.4) |
 | The mathematics on paper | read Sections 2 to 7 and Appendix A. Re-derived Lemma 4.1, Lemma 4.2, Lemma 4.3, T2 (the translation tetrahedron: incentre, inradius, minimum of a linear form), T3, Lemma 4.4, Corollary 4.5, the square-root-free form, the fundamental domain D_n, Lemma 5.1, Section 5.2, Lemma 6.1, Lemma 6.2 (with the paired lifting), Lemma 6.3, and the logic of Section 6.7 (scale monotonicity, the cubes ρ₁ ≥ ρ₀ + ‖p\*‖, the non-strict Lemma Q) | no error found (3.2) |
 | Code behind Section 6.7 | read the acceptance test of `f6_local_cubindod.py` and the premise checks of `f6_chain_cubindod.py` | correct; one wording point (3.3) |
-| **Lean build** | the pinned Lean v4.36.0-rc2 compiles every module of the 19 main theorems' import closure. Each `decide +kernel` certificate is checked by the kernel when its module compiles. Then, for each case, a file written for this review states `theorem : PackLean.Formal.<case>_n02 := <main theorem>` and prints its axioms. | **in progress** |
+| **Lean build** | the pinned Lean v4.36.0-rc2 compiles every module of the 19 main theorems' import closure. Each `decide +kernel` certificate is checked by the kernel when its module compiles. Then, for each case, a file written for this review states `theorem : PackLean.Formal.<case>_n02 := <main theorem>` and prints its axioms. | **in progress.** First wave: 22 of 73 jobs finished. All 3,100 modules compiled so far are accepted by the kernel, and none failed. One job was lost when its runner stopped responding; its five modules return in the next wave. Determinism: 273 modules were compiled independently on different runners, and their `.olean` files are identical. |
 
 ## 3. Findings
 
