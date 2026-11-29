@@ -288,8 +288,9 @@ These Lean proofs are external. They are by Hirotaka Nakano (konoha-ily2), in
 (commit `57aa64bd10`, [doi:10.5281/zenodo.24529459](https://doi.org/10.5281/zenodo.24529459)), with the paper *Two
 Platonic solids in a Platonic container: nineteen minimal sizes, with the reduction checked in Lean*, submitted to the
 journal in [#150](https://github.com/alejandrozu/platonic-packing/issues/150). The proofs, code and text are
-AI-produced (the paper's Section C). The review for the editor recommends acceptance after minor revisions
-([review/150/REPORT.md](../review/150/REPORT.md)); the editor's decision follows the revision.
+AI-produced (the paper's Section C), and so is the editor's review ([review/150/REPORT.md](../review/150/REPORT.md)),
+which recommends acceptance after minor revisions. The paper is not yet accepted: under the Journal's policy,
+acceptance also needs two independent expert reports. The Lean theorems stand on their own: the kernel checked them.
 
 With these, s\*(K, C, 2) is known for all 25 ordered pairs of Platonic solids: the 19 below, the five Lean proofs of
 the table above (`octincub_n02`, `tetincub_n02`, `tetinoct_n02`, `tetindod_n02`, `tetinico_n02`) and two cubes in a
