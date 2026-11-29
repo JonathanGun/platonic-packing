@@ -126,7 +126,7 @@ if (typeof document !== 'undefined') (async () => {
       const mono = k === 0 ? m : `${m === '1' ? '' : m}x${k > 1 ? '^' + k : ''}`;
       terms.push((terms.length ? (neg ? ' - ' : ' + ') : (neg ? '-' : '')) + mono);
     }
-    return `s ≈ ${a.value}…, the only root in [${a.lo}, ${a.hi}] of ${terms.join('')} (irreducible over Q; Galois group ${a.galois || 'not computed'}, so no expression in radicals). Found by ${a.by || ''}, ${a.issue || ''}`;
+    return `s ≈ ${a.value}…, the only root in [${a.lo}, ${a.hi}] of ${terms.join('')} (irreducible over Q; ${a.radicals === 'complex only' ? 'its expressions in radicals all need complex numbers (casus irreducibilis): ' + a.galois : `Galois group ${a.galois || 'not computed'}, so no expression in radicals`}). Found by ${a.by || ''}, ${a.issue || ''}`;
   };
   const pct = r => (100 * (r.sf / r.ref - 1)).toFixed(2);
   const pad = n => String(n).padStart(2, '0');

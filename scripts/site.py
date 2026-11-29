@@ -122,7 +122,8 @@ def alg_of(r):
                   and hashlib.sha256(Path(r['_file']).read_bytes()).hexdigest() == x['shown_files'][rel]['sha256']), None)
         if not e: return None
     return {'deg': e['degree'], 'coeffs': e['coeffs'], 'lo': e['lo'], 'hi': e['hi'], 'value': e['value'][:24],
-            'galois': e.get('galois_checked_here'), 'by': (e.get('provenance') or {}).get('name'), 'issue': (e.get('provenance') or {}).get('issue')}
+            'galois': e.get('galois_checked_here'), 'radicals': e.get('radicals'),
+            'by': (e.get('provenance') or {}).get('name'), 'issue': (e.get('provenance') or {}).get('issue')}
 
 
 def display_credit(r):
