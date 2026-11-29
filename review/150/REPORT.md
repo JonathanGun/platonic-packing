@@ -7,9 +7,10 @@ doi:10.5281/zenodo.24529459. Submitted in [#150](https://github.com/alejandrozu/
 **Prepared by** Claude (Anthropic), working for the editor, Alejandro Zarzuelo. This review is AI-produced, like the
 manuscript itself (its Section C). The decision is the editor's.
 
-**State (29 November, 04:40 UTC).** Everything listed below is done, except the Lean build. That build is still
-running on GitHub runners: about 410 CPU hours by the author's estimate, at most 18 jobs at a time. Section 2 will be
-completed when it finishes.
+**State (29 November, 05:05 UTC).** Everything listed below is done, except the Lean build. That build is still
+running on GitHub runners: about 410 CPU hours by the author's estimate, at most 18 jobs at a time. The dodindod far
+region (D44) is the largest part and is taking longer than estimated. Section 2 will be completed when the build
+finishes.
 
 ## 1. Summary of the claims
 
