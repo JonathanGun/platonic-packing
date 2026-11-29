@@ -1,5 +1,30 @@
 {
- "about": "Review of #150 (lean150.py). rules: certificate modules split into parts (lean150.py split), with runner-measured hours per theorem. defer: modules left out of the waves, here the dodindod far segments, whose kernel check needs more memory than a 16 GB runner has (review150-probe).",
- "rules": [],
- "defer": ["PackLean.D44.Dodindod.KR.Far"]
+ "about": "Review of #150 (lean150.py). rules: far-segment modules split into parts (lean150.py split), so that each part fits a 6-hour runner job even when its kernel checks swap; hours_per_theorem are rough runner estimates (review150-probe, wave logs). The builder's memory gate runs these one at a time. defer: modules left out of the waves.",
+ "rules": [
+  {
+   "prefix": "PackLean.D44.Dodindod.KR.Far",
+   "per_part": 6,
+   "hours_per_theorem": 0.06,
+   "procs": 1
+  },
+  {
+   "prefix": "PackLean.D44.Cubindod.KR.Far",
+   "per_part": 10,
+   "hours_per_theorem": 0.025,
+   "procs": 1
+  },
+  {
+   "prefix": "PackLean.D44.Icoinico.KR.Far",
+   "per_part": 10,
+   "hours_per_theorem": 0.025,
+   "procs": 1
+  },
+  {
+   "prefix": "PackLean.D44.Octinoct.KR.Far",
+   "per_part": 10,
+   "hours_per_theorem": 0.025,
+   "procs": 1
+  }
+ ],
+ "defer": []
 }
