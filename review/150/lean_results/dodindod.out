@@ -1,0 +1,2 @@
+'review150_dodindod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PackLean.Formal.Cases.DodDod.dodindod_n02_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
