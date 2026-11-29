@@ -117,6 +117,248 @@
      "s_tight_computed": 1.933119681380857
     }
    }
+  },
+  "octincub_n18": {
+   "hash": "737ed4614338105e",
+   "coeffs": [
+    "967458816",
+    "-2034450432",
+    "1782144256",
+    "-838703744",
+    "228638721",
+    "-36515140",
+    "3324694",
+    "-158180",
+    "3025"
+   ],
+   "lo": "2.480999288942491709932",
+   "hi": "2.480999288942491709933",
+   "degree": 8,
+   "value": "2.48099928894249170993217828919804938097",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√2) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(2)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial from an integer-relation search",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/community/octincub/octincub_n18_submission_84_9f6f69b99e7c.json": {
+     "sha256": "ebeee39e0445d05d8ffaaec819812fe273e9f3e75f1fc250e77039bdf822ce3a",
+     "s_tight_computed": 2.4809996217999006
+    }
+   }
+  },
+  "tcuintcu_n02": {
+   "hash": "ac8b7d65600b3d85",
+   "coeffs": [
+    "3257",
+    "3680",
+    "-4572",
+    "-3936",
+    "3006",
+    "1632",
+    "-716",
+    "-224",
+    "49"
+   ],
+   "lo": "1.961449945861370666078",
+   "hi": "1.961449945861370666079",
+   "degree": 8,
+   "value": "1.961449945861370666078258589314390334563",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√2) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(2)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/community/tcuintcu/tcuintcu_n02_pingyou_20261013.json": {
+     "sha256": "4916d4b368b261884ec4eb9c8741f49d5da741c3ea1e160e672f759b9a48724c",
+     "s_tight_computed": 1.9614499895565538
+    }
+   }
+  },
+  "tdointdo_n04": {
+   "hash": "470b6034c7f1c228",
+   "coeffs": [
+    "54736",
+    "-144464",
+    "127140",
+    "12088",
+    "-95245",
+    "65648",
+    "-16742",
+    "0",
+    "484"
+   ],
+   "lo": "2.071154209648090427485",
+   "hi": "2.071154209648090427486",
+   "degree": 8,
+   "value": "2.071154209648090427485580600271480860822",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√5) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(5)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   },
+   "shown_files": {
+    "records/community/tdointdo/tdointdo_n04_pingyou_20261013.json": {
+     "sha256": "195c16dbc5e5b2607edde6326fd445e1a53fbd0bd38003084e17027995ad4874",
+     "s_tight_computed": 2.0711542316767173
+    }
+   }
+  },
+  "pr3incub_n35": {
+   "hash": "0ecc6c2b8c1eb0f5",
+   "coeffs": [
+    "-32",
+    "672",
+    "-2376",
+    "2576",
+    "-751",
+    "-2676",
+    "2854",
+    "-1012",
+    "121"
+   ],
+   "lo": "2.896807318267447568624",
+   "hi": "2.896807318267447568625",
+   "degree": 8,
+   "value": "2.896807318267447568624964810728053793551",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√3) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(3)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   }
+  },
+  "pr3incub_n36": {
+   "hash": "3f1c8bc26ec5cb81",
+   "coeffs": [
+    "-32",
+    "672",
+    "-2376",
+    "2576",
+    "-751",
+    "-2676",
+    "2854",
+    "-1012",
+    "121"
+   ],
+   "lo": "2.896807318267447568624",
+   "hi": "2.896807318267447568625",
+   "degree": 8,
+   "value": "2.896807318267447568624964810728053793551",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√3) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(3)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   }
+  },
+  "pr6incub_n05": {
+   "hash": "83887f29a52f7f35",
+   "coeffs": [
+    "-32",
+    "672",
+    "-2376",
+    "2576",
+    "-751",
+    "-2676",
+    "2854",
+    "-1012",
+    "121"
+   ],
+   "lo": "2.896807318267447568624",
+   "hi": "2.896807318267447568625",
+   "degree": 8,
+   "value": "2.896807318267447568624964810728053793551",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√3) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(3)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   }
+  },
+  "pr6incub_n06": {
+   "hash": "eff330d901c56610",
+   "coeffs": [
+    "-32",
+    "672",
+    "-2376",
+    "2576",
+    "-751",
+    "-2676",
+    "2854",
+    "-1012",
+    "121"
+   ],
+   "lo": "2.896807318267447568624",
+   "hi": "2.896807318267447568625",
+   "degree": 8,
+   "value": "2.896807318267447568624964810728053793551",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√3) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(3)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   }
+  },
+  "ap6inap6_n02": {
+   "hash": "ebfcc8008472f6f1",
+   "coeffs": [
+    "-1664",
+    "-16544",
+    "22388",
+    "-78620",
+    "-254035",
+    "411808",
+    "53344",
+    "-231360",
+    "69264"
+   ],
+   "lo": "1.928149277765578615960",
+   "hi": "1.928149277765578615961",
+   "degree": 8,
+   "value": "1.928149277765578615960255900358123034694",
+   "radicals": "complex only",
+   "galois": "solvable (degree 8, inside S4 wr S2); no expression in real radicals (casus irreducibilis)",
+   "galois_checked_here": "over K = Q(√3) P = F·F′ (two quartics); F has four real roots and factorisation patterns 4, 3+1, 2+2, 2+1+1 mod primes of K, so Gal(F/K) = S4: solvable, but 3 divides its order, so by Isaacs' theorem s has no expression in real radicals (casus irreducibilis)",
+   "note": "over K = Q(sqrt(3)) the polynomial splits as F*F' (two quartics); F has four real roots and a factorisation pattern 3+1 mod p, so 3 divides |Gal(F/K)| and by Isaacs' theorem s has no expression in real radicals; polynomial derived by elimination from the contact equations",
+   "provenance": {
+    "name": "konoha-ily2 (Hirotaka Nakano)",
+    "issue": "https://github.com/alejandrozu/platonic-packing/issues/151",
+    "method": "the scale solved from the contact equations of the record packing; the polynomial found by an integer-relation search from that value (not derived by elimination)",
+    "checked_here": "irreducible over Q; Sturm count: one real root in [lo, hi]; root agrees with the submitted digits; value rule against s_tight and s_full"
+   }
   }
  }
 }
