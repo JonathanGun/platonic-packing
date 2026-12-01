@@ -17,6 +17,7 @@ env:
   CERT_COMMIT: ${{ inputs.mode == 'rev' && '54060ec69175edd3d3bf9a28a59507c0b4866119' || '57aa64bd10490b8b77b38010c191e8dca1d72ab6' }}
   REVIEW150_ROOTS: ${{ inputs.mode == 'rev' && 'PackLean.A9q.Main,PackLean.P1k.CubDodEq,PackLean.P1k.IcoIcoEq,PackLean.P1k.DodDodEq,PackLean.P1k.OctOctEq,PackLean.Formal.Refl,PackLean.Formal.SpecEq' || 'PackLean.Formal.N2All' }}
   REVIEW150_ML_HEAVY: ${{ inputs.mode == 'rev' && '1' || '0' }}
+  REVIEW150_CAP: ${{ inputs.mode == 'rev' && '1.2' || '' }}
 jobs:
   case:
     runs-on: ubuntu-latest
