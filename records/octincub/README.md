@@ -41,10 +41,10 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 36 | [3.11859+](octincub_n36.json) | 3.118591874672 |  | | | 2.56980 | 0.5595 | ![](octincub_n36.png) |
 | 37 | [3.15314+](octincub_n37.json) | 3.153140031065 |  | | | 2.59337 | 0.5564 | ![](octincub_n37.png) |
 | 38 | [3.18237+](octincub_n38.json) | 3.182378187021 |  | | | 2.61653 | 0.5558 | ![](octincub_n38.png) |
-| 39 | [3.23286+](octincub_n39.json) | 3.232860252612 |  | | | 2.63928 | 0.5441 | ![](octincub_n39.png) |
+| 39 | [3.21165+](octincub_n39.json) | 3.211658932063 |  | | | 2.63928 | 0.5550 | ![](octincub_n39.png) |
 | 40 | [3.24518+](octincub_n40.json) | 3.245183342197 |  | | | 2.66165 | 0.5517 | ![](octincub_n40.png) |
-| 41 | [3.29094+](octincub_n41.json) | 3.290944217327 |  | | | 2.68365 | 0.5423 | ![](octincub_n41.png) |
-| 42 | [3.30787+](octincub_n42.json) | 3.307877460521 |  | | | 2.70529 | 0.5470 | ![](octincub_n42.png) |
+| 41 | [3.25118+](octincub_n41.json) | 3.251187665017 |  | | | 2.68365 | 0.5624 | ![](octincub_n41.png) |
+| 42 | [3.26598+](octincub_n42.json) | 3.265986384048 |  | | | 2.70529 | 0.5683 | ![](octincub_n42.png) |
 | 43 | [3.32591+](octincub_n43.json) | 3.325918172333 |  | | | 2.72660 | 0.5510 | ![](octincub_n43.png) |
 | 44 | [3.33882+](octincub_n44.json) | 3.338829127062 |  | | | 2.74757 | 0.5573 | ![](octincub_n44.png) |
 | 45 | [3.35546+](octincub_n45.json) | 3.355469090290 |  | | | 2.76823 | 0.5615 | ![](octincub_n45.png) |
@@ -83,10 +83,10 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 78 | [3.93853+](octincub_n78.json) | 3.938536558259 |  | | | 3.32529 | 0.6018 | ![](octincub_n78.png) |
 | 79 | [3.96865+](octincub_n79.json) | 3.968654206112 |  | | | 3.33944 | 0.5958 | ![](octincub_n79.png) |
 | 80 | [3.99366+](octincub_n80.json) | 3.993666682528 |  | | | 3.35347 | 0.5921 | ![](octincub_n80.png) |
-| 81 | [4.02321+](octincub_n81.json) | 4.023213016504 |  | | | 3.36739 | 0.5864 | ![](octincub_n81.png) |
-| 82 | [4.03197+](octincub_n82.json) | 4.031974855777 |  | | | 3.38119 | 0.5897 | ![](octincub_n82.png) |
-| 83 | [4.05346+](octincub_n83.json) | 4.053463968022 |  | | | 3.39488 | 0.5875 | ![](octincub_n83.png) |
-| 84 | [4.08037+](octincub_n84.json) | 4.080374429749 |  | | | 3.40846 | 0.5829 | ![](octincub_n84.png) |
+| 81 | [3.99656+](octincub_n81.json) | 3.996567577382 |  | | | 3.36739 | 0.5982 | ![](octincub_n81.png) |
+| 82 | [4.01392+](octincub_n82.json) | 4.013924509109 |  | | | 3.38119 | 0.5977 | ![](octincub_n82.png) |
+| 83 | [4.01392+](octincub_n83.json) | 4.013924509109 |  | | | 3.39488 | 0.6050 | ![](octincub_n83.png) |
+| 84 | [4.06655+](octincub_n84.json) | 4.066557073482 |  | | | 3.40846 | 0.5888 | ![](octincub_n84.png) |
 | 85 | [4.08248+](octincub_n85.json) | 4.082483324639 | 5√6/3 | | | 3.42193 | 0.5889 | ![](octincub_n85.png) |
 | 86 | [4.08248+](octincub_n86.json) | 4.082483324639 | 5√6/3 | | | 3.43530 | 0.5958 | ![](octincub_n86.png) |
 | 87 | [4.08248+](octincub_n87.json) | 4.082483324639 | 5√6/3 | | | 3.44856 | 0.6028 | ![](octincub_n87.png) |
@@ -100,7 +100,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 95 | [4.11195+](octincub_n95.json) | 4.111956921742 |  | | | 3.55118 | 0.6441 | ![](octincub_n95.png) |
 | 96 | [4.11401+](octincub_n96.json) | 4.114014828166 |  | | | 3.56359 | 0.6499 | ![](octincub_n96.png) |
 | 97 | [4.11505+](octincub_n97.json) | 4.115054350250 |  | | | 3.57593 | 0.6562 | ![](octincub_n97.png) |
-| 98 | [4.22625+](octincub_n98.json) | 4.226255564684 |  | | | 3.58817 | 0.6120 | ![](octincub_n98.png) |
+| 98 | [4.20498+](octincub_n98.json) | 4.204981064179 |  | | | 3.58817 | 0.6213 | ![](octincub_n98.png) |
 | 99 | [4.23009+](octincub_n99.json) | 4.230096367493 |  | | | 3.60034 | 0.6166 | ![](octincub_n99.png) |
 | 100 | [4.24252+](octincub_n100.json) | 4.242528046966 |  | | | 3.61242 | 0.6173 | ![](octincub_n100.png) |
 

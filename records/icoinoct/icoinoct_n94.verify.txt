@@ -1,4 +1,4 @@
-94 unit icosahedra in a octahedron of edge s = 9.2561504005341000
-min wall gap = 1.000000158236e-07
-min pair gap = 4.534567881187e-07
+94 unit icosahedra in a octahedron of edge s = 9.2413698540918006
+min wall gap = 1.000000131590e-07
+min pair gap = 9.999999958654e-08
 VALID

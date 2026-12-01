@@ -61,7 +61,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 56 | [6.07326+](icoincub_n56.json) | 6.073261120847 |  | 4.96204 | 0.5454 | ![](icoincub_n56.png) |
 | 57 | [6.19618+](icoincub_n57.json) | 6.196182326942 |  | 4.99141 | 0.5228 | ![](icoincub_n57.png) |
 | 58 | [6.20438+](icoincub_n58.json) | 6.204385053365 |  | 5.02043 | 0.5298 | ![](icoincub_n58.png) |
-| 59 | [6.23949+](icoincub_n59.json) | 6.239499429966 |  | 5.04912 | 0.5299 | ![](icoincub_n59.png) |
+| 59 | [6.21223+](icoincub_n59.json) | 6.212233038900 |  | 5.04912 | 0.5369 | ![](icoincub_n59.png) |
 | 60 | [6.27723+](icoincub_n60.json) | 6.277237626804 |  | 5.07748 | 0.5292 | ![](icoincub_n60.png) |
 | 61 | [6.28303+](icoincub_n61.json) | 6.283033232663 |  | 5.10554 | 0.5366 | ![](icoincub_n61.png) |
 | 62 | [6.28303+](icoincub_n62.json) | 6.283033235904 |  | 5.13328 | 0.5454 | ![](icoincub_n62.png) |
@@ -94,12 +94,12 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 89 | [6.85410+](icoincub_n89.json) | 6.854103013463 | 3√5/2 + 7/2 | 5.79066 | 0.6030 | ![](icoincub_n89.png) |
 | 90 | [6.85410+](icoincub_n90.json) | 6.854103013463 | 3√5/2 + 7/2 | 5.81227 | 0.6098 | ![](icoincub_n90.png) |
 | 91 | [6.85410+](icoincub_n91.json) | 6.854103013463 | 3√5/2 + 7/2 | 5.83371 | 0.6166 | ![](icoincub_n91.png) |
-| 92 | [7.10777+](icoincub_n92.json) | 7.107770148713 |  | 5.85501 | 0.5590 | ![](icoincub_n92.png) |
+| 92 | [7.05802+](icoincub_n92.json) | 7.058024276654 |  | 5.85501 | 0.5709 | ![](icoincub_n92.png) |
 | 93 | [7.10777+](icoincub_n93.json) | 7.107770148713 |  | 5.87614 | 0.5650 | ![](icoincub_n93.png) |
-| 94 | [7.12951+](icoincub_n94.json) | 7.129510589580 |  | 5.89713 | 0.5659 | ![](icoincub_n94.png) |
+| 94 | [7.11386+](icoincub_n94.json) | 7.113868167001 |  | 5.89713 | 0.5696 | ![](icoincub_n94.png) |
 | 95 | [7.12963+](icoincub_n95.json) | 7.129633490446 |  | 5.91797 | 0.5719 | ![](icoincub_n95.png) |
 | 96 | [7.13115+](icoincub_n96.json) | 7.131155815083 |  | 5.93866 | 0.5775 | ![](icoincub_n96.png) |
 | 97 | [7.22327+](icoincub_n97.json) | 7.223275482078 |  | 5.95921 | 0.5615 | ![](icoincub_n97.png) |
 | 98 | [7.27372+](icoincub_n98.json) | 7.273729747402 |  | 5.97962 | 0.5556 | ![](icoincub_n98.png) |
-| 99 | [7.28147+](icoincub_n99.json) | 7.281471430367 |  | 5.99989 | 0.5595 | ![](icoincub_n99.png) |
+| 99 | [7.28024+](icoincub_n99.json) | 7.280249467758 |  | 5.99989 | 0.5597 | ![](icoincub_n99.png) |
 | 100 | [7.30639+](icoincub_n100.json) | 7.306393586985 |  | 6.02002 | 0.5594 | ![](icoincub_n100.png) |

@@ -79,7 +79,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 74 | [5.00000+](dodindod_n74.json) | 5.000001200000 | 5 | 4.19834 | 0.5920 | ![](dodindod_n74.png) |
 | 75 | [5.00000+](dodindod_n75.json) | 5.000001200000 |  | 4.21716 | 0.6000 | ![](dodindod_n75.png) |
 | 76 | [5.02285+](dodindod_n76.json) | 5.022850258963 |  | 4.23582 | 0.5997 | ![](dodindod_n76.png) |
-| 77 | [5.17082+](dodindod_n77.json) | 5.170821644496 |  | 4.25432 | 0.5569 | ![](dodindod_n77.png) |
+| 77 | [5.14006+](dodindod_n77.json) | 5.140066719165 |  | 4.25432 | 0.5670 | ![](dodindod_n77.png) |
 | 78 | [5.17892+](dodindod_n78.json) | 5.178924566571 |  | 4.27266 | 0.5615 | ![](dodindod_n78.png) |
 | 79 | [5.19271+](dodindod_n79.json) | 5.192713421081 |  | 4.29084 | 0.5642 | ![](dodindod_n79.png) |
 | 80 | [5.19509+](dodindod_n80.json) | 5.195091849061 |  | 4.30887 | 0.5706 | ![](dodindod_n80.png) |
@@ -96,8 +96,8 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 91 | [5.47213+](dodindod_n91.json) | 5.472137296640 | 1 + 2√5 | 4.49794 | 0.5554 | ![](dodindod_n91.png) |
 | 92 | [5.47213+](dodindod_n92.json) | 5.472137296688 | 1 + 2√5 | 4.51436 | 0.5615 | ![](dodindod_n92.png) |
 | 93 | [5.47817+](dodindod_n93.json) | 5.478174642352 |  | 4.53065 | 0.5657 | ![](dodindod_n93.png) |
-| 94 | [5.54753+](dodindod_n94.json) | 5.547539370863 |  | 4.54684 | 0.5506 | ![](dodindod_n94.png) |
-| 95 | [5.56736+](dodindod_n95.json) | 5.567367722498 |  | 4.56290 | 0.5505 | ![](dodindod_n95.png) |
+| 94 | [5.52449+](dodindod_n94.json) | 5.524497054537 |  | 4.54684 | 0.5575 | ![](dodindod_n94.png) |
+| 95 | [5.52449+](dodindod_n95.json) | 5.524497054537 |  | 4.56290 | 0.5634 | ![](dodindod_n95.png) |
 | 96 | [5.56828+](dodindod_n96.json) | 5.568289269632 |  | 4.57886 | 0.5560 | ![](dodindod_n96.png) |
 | 97 | [5.57860+](dodindod_n97.json) | 5.578607279726 |  | 4.59470 | 0.5587 | ![](dodindod_n97.png) |
 | 98 | [5.58441+](dodindod_n98.json) | 5.584414500879 |  | 4.61044 | 0.5627 | ![](dodindod_n98.png) |

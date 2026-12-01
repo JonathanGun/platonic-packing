@@ -15,7 +15,7 @@
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: a copy of the canonical piece solid (src/solids.json, 50-digit coordinates in src/solids_hp.json) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical container solid, centred at the origin, canonical orientation",
  "method": "generalized soft-to-rigid homotopy (r-rounding of the solid hardened under inward pressure), basin hopping, then sequential-LP / SLSQP tightening with per-pair separating planes",
- "date": "2026-10-15",
+ "date": "2026-12-01",
  "pieces": [
   [
    0.8002451635984161,
@@ -528,7 +528,7 @@
  "source": {
   "hash": "d7e6d25eb669220a",
   "clear": 1e-07,
-  "cap": 6.1161924957047
+  "cap": 6.0000005324796
  },
  "s_tight": 6.0000000045,
  "closed_form_conjecture": "6",
@@ -543,7 +543,6 @@
   "submitted_by": "BuddenPing",
   "record_file": "records/community/pr5l15incub/pr5l15incub_n56_submission_87_11b8f15438e0.json"
  },
- "density": 0.6690743774046781,
  "closed_form_source": {
   "name": "konoha-ily2 (Hirotaka Nakano)",
   "work": "zerogap-packing (method); values from the issue",
@@ -552,5 +551,6 @@
   "digits": 117,
   "via": "issue table",
   "exact_touching_check": false
- }
+ },
+ "density": 0.6690743774046781
 }
