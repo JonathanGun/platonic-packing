@@ -519,7 +519,8 @@ if (typeof document !== 'undefined') (async () => {
     $('nnow').textContent = `n = ${r.n}`;
     try { history.replaceState(null, '', '#' + id) } catch (e) {}
     $('pick').hidden = true;
-    if (prob.dim && !($('ndsweep') && $('ndsweep').checked)) ndAuto(prob, r);
+    if (prob.dim && !ndSweeping()) ndAuto(prob, r);
+    ndPh = []; ndDir = 1;
     drawChart(); build();
   }
   $('prevn').onclick = () => selectRow(prob.rows.find(x => x.n === row.n - 1));
@@ -782,6 +783,39 @@ if (typeof document !== 'undefined') (async () => {
     }
     return best.map((x, k) => Math.max(-1, Math.min(1, ext[k] > 0 ? x / ext[k] : 0)));
   }
+  // ---------- sweeping the slice (1 Dec, Alejandro): turn back at once when the slice would leave every piece, so
+  // that something is always on screen; in 5D and 6D, "sweep all" moves every offset x_4..x_d at once, slowly, at
+  // speeds with irrational ratios (1 : 0.618 : 0.414), so the path never repeats or runs along a line.
+  let ndPh = [], ndDir = 1, ndHitCache = null;
+  const ndSweeping = () => !!(($('ndsweep') && $('ndsweep').checked) || ($('ndsweepall') && $('ndsweepall').checked));
+  function ndHit(F) {   // does the slice at offsets F show a piece? 4D: exactly (the x_4 range of each piece); 5D, 6D: it cuts a piece's inscribed ball
+    const d = prob.dim, m = d - 3, ext = ndExtent(prob, row), t = F.map((f, k) => (f || 0) * ext[k]);
+    if (!ndHitCache || ndHitCache.row !== row) {
+      const P = D.solids[prob.piece], rin = Math.min(...P.B.map((b, f) => b / Math.hypot(...P.N[f])));
+      const info = row.p.map(pc => {
+        const { c, R } = ndPiece(pc, d);
+        if (d !== 4) return { c: c.slice(3) };
+        let lo = Infinity, hi = -Infinity;
+        for (const v of P.V) { let x = c[3]; for (let b = 0; b < d; b++) x += R[3 * d + b] * v[b]; lo = Math.min(lo, x); hi = Math.max(hi, x) }
+        return { lo, hi };
+      });
+      ndHitCache = { row, rin, info };
+    }
+    const { rin, info } = ndHitCache;
+    if (d === 4) { const e = 1e-6 * (1 + Math.abs(ext[0])); return info.some(q => q.lo + e < t[0] && t[0] < q.hi - e) }
+    return info.some(q => { let s2 = 0; for (let k = 0; k < m; k++) s2 += (q.c[k] - t[k]) ** 2; return s2 < (0.98 * rin) ** 2 });
+  }
+  function ndSweepStep(dt, all) {
+    const ks = all ? ndF.map((_, k) => k) : [0];
+    const w = all ? [0.00016, 0.00016 * 0.618034, 0.00016 * 0.414214] : [0.0004];   // radians per ms
+    ks.forEach(k => { if (ndPh[k] == null) ndPh[k] = Math.asin(Math.max(-1, Math.min(1, (ndF[k] || 0) / 0.98))) });
+    const ph = ndPh.slice(), next = ndF.slice();
+    ks.forEach((k, i) => { ph[k] += ndDir * w[i] * dt; next[k] = 0.98 * Math.sin(ph[k]) });
+    if (ndHit(ndF) && !ndHit(next)) { ndDir = -ndDir; return }          // the next step would show nothing: turn back
+    ndPh = ph; ndF = next;
+    ks.forEach(k => { if ($('ndt' + k)) $('ndt' + k).value = ndF[k] });
+    ndRebuild();
+  }
   function ndAuto(prob, row) {                    // default slice of the viewer
     ndF = ndAutoF(prob, row);
     ndF.forEach((v, k) => { if ($('ndt' + k)) $('ndt' + k).value = v });
@@ -792,7 +826,11 @@ if (typeof document !== 'undefined') (async () => {
     el.hidden = false;
     if (ndDim !== prob.dim) { ndF = new Array(prob.dim - 3).fill(0); ndDim = prob.dim }
     $('ndsliders').innerHTML = ndF.map((v, k) => `<label class="inl" for="ndt${k}">x<sub>${k + 4}</sub> <input type="range" id="ndt${k}" min="-1" max="1" step="0.002" value="${v}"></label> <output id="ndv${k}" for="ndt${k}"></output>`).join(' ');
-    ndF.forEach((_, k) => { $('ndt' + k).oninput = e => { ndF[k] = +e.target.value; ndRebuild() } });
+    ndF.forEach((_, k) => { $('ndt' + k).oninput = e => { ndF[k] = +e.target.value; ndPh[k] = null; ndRebuild() } });
+    const one = $('ndsweep'), all = $('ndsweepall');
+    if (all) { all.parentElement.hidden = prob.dim < 5; if (prob.dim < 5) all.checked = false }
+    if (one) one.onchange = () => { if (one.checked && all) all.checked = false; ndPh = []; ndDir = 1 };
+    if (all) all.onchange = () => { if (all.checked && one) one.checked = false; ndPh = []; ndDir = 1 };
   }
   function applyVisibility() {
     if (!row || row.source_only) return;
@@ -907,8 +945,9 @@ if (typeof document !== 'undefined') (async () => {
     let last = performance.now(), ndLast = 0;
     (function loop(t) { const dt = Math.min(50, t - last); last = t;
       if (spin.checked && ptrs.size === 0 && !(row && row.source_only)) { world.quaternion.premultiply(new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), dt * 0.00025)); paint() }
-      if (prob.dim && $('ndsweep') && $('ndsweep').checked && !ndPending && t - ndLast > 90) {     // sweep x_4 through the packing
-        ndLast = t; ndF[0] = Math.sin(t * 0.0004) * 0.98; if ($('ndt0')) $('ndt0').value = ndF[0]; ndRebuild() }
+      if (prob.dim && row && ndSweeping() && !ndPending && t - ndLast > 90) {     // sweep the slice through the packing
+        const step = Math.min(200, t - ndLast); ndLast = t;
+        ndSweepStep(step, prob.dim > 4 && $('ndsweepall') && $('ndsweepall').checked) }
       requestAnimationFrame(loop) })(last);
     new ResizeObserver(() => { fit(); paint() }).observe(stage);
   }
