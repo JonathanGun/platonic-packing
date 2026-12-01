@@ -22,16 +22,19 @@ and [#146](https://github.com/alejandrozu/platonic-packing/issues/146) (21 Nov) 
 in the other families), and the 88 packings by Trainjumper in
 [#155](https://github.com/alejandrozu/platonic-packing/issues/155) (29 Nov), which changed 92 records with new packings,
 and the 19 symmetric packings in smaller containers by Hirotaka Nakano in
-[#164](https://github.com/alejandrozu/platonic-packing/issues/164) (29 Nov), which changed 29 records. The new records
-were symmetrized again: 54, 159, 80, 42 and 14 of them could be made more symmetric, all certified. The older symmetric
-versions of 17, 16, 12, 14 and 3 others were removed, because they belong to the packings these records replace. Five
+[#164](https://github.com/alejandrozu/platonic-packing/issues/164) (29 Nov), which changed 29 records, and the 263
+packings by Trainjumper in [#176](https://github.com/alejandrozu/platonic-packing/issues/176) and
+[#177](https://github.com/alejandrozu/platonic-packing/issues/177) (1 Dec), which changed 264 records. The new records
+were symmetrized again: 54, 159, 80, 42, 14 and 58 of them could be made more symmetric, all certified. The older
+symmetric versions of 17, 16, 12, 14, 3 and 41 others were removed, because they belong to the packings these records
+replace. Five
 symmetric versions whose record had since been re-tightened were made again in the record's container. #164 also brought
 72 more symmetric packings at the record size, found by a search constrained to a symmetry group
 ([below](#searching-inside-a-symmetry-group-164)). The numbers below are after these updates._
 
 **In total:**
-- 2,992 packings changed, all certified in their record's container.
-- Pieces on symmetric placements: 71,295 → 79,413.
+- 2,986 packings changed, all certified in their record's container.
+- Pieces on symmetric placements: 70,678 → 78,777.
 - The packing group grew in 105 records.
 
 ## Method ([scripts/symmetrize.py](../scripts/symmetrize.py))
@@ -59,8 +62,8 @@ to where it was, within 0.35 edge lengths. On a mirror plane it is placed at the
 
 ## Results (all 2,475 Platonic records, n = 2–100)
 
-- 664 packings changed, 2,767 piece moves.
-- Pieces on symmetric placements, over all records: 20,112 → 21,586 of 126,225.
+- 661 packings changed, 2,751 piece moves.
+- Pieces on symmetric placements, over all records: 19,503 → 20,963 of 126,225.
 - The packing group grew in 82 records. In 72 of them the arrangement comes from the symmetry-constrained search of #164. For example:
   - 43 dodecahedra in a dodecahedron: 1 → 120; 32 dodecahedra in a dodecahedron: 6 → 120; 12 dodecahedra in an
     icosahedron: 10 → 120 (#164)
@@ -69,7 +72,7 @@ to where it was, within 0.35 edge lengths. On a mirror plane it is placed at the
   - 11 octahedra in a cube and 15 octahedra in a dodecahedron: 1 → 6
   - 18 tetrahedra in a tetrahedron, 11 cubes in a cube and 28 octahedra in a tetrahedron: 1 → 3
 
-All 664 symmetrized packings use the record's container (identical `s_full` and n). All 664 are VALID
+All 661 symmetrized packings use the record's container (identical `s_full` and n). All 661 are VALID
 (`verify.py`) and CERTIFIED in exact arithmetic (`certify_exact.py`). Their checker outputs sit next to each file in
 [records/symmetric/](../records/symmetric/README.md).
 
@@ -111,9 +114,9 @@ container is the same size on both sides.
 The same tool (`symmetrize.py --families`) on every family record; checked by `verify_general.py` and
 `certify_general.py`, like those records.
 
-- 1,990 packings changed, with 5,498 piece moves.
-- Pieces on symmetric placements, over all records: 40,687 → 46,496 of 307,989.
-- All 1,990 are VALID and CERTIFIED in the record's container.
+- 1,987 packings changed, with 5,495 piece moves.
+- Pieces on symmetric placements, over all records: 40,679 → 46,483 of 307,989.
+- All 1,987 are VALID and CERTIFIED in the record's container.
 - The packing group grew in 17 records, for example:
   - 13 triakis icosahedra in a triakis icosahedron: 1 → 6
   - 14 square antiprisms in a cube, 13 dodecagonal prisms of height 1.5 in a cube, 15 truncated cuboctahedra in a
