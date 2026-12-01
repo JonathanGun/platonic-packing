@@ -1,16 +1,22 @@
-# Review of #150: replay every stored certificate of packing-optimality-certificates v1.0.0 (tests/replay_all.py),
-# the six equality checks, and the injected-error tests, one case per job.
+# Review of #150: replay every stored certificate of packing-optimality-certificates (tests/replay_all.py), the six
+# equality checks and the injected-error tests, one case per job; for the revision (v1.1.0) also the new tests and
+# scripts (reject_cg4/cg7, independent/, p1_*). The v1.1.0 checkers must lift Python's digit limit themselves: for
+# that commit the limit is set to Python's default (4300) here.
 name: review150-replay
 on:
   workflow_dispatch:
     inputs:
       tests: {description: 'also run tests/run_python_tests.py', required: false, default: 'true'}
       only: {description: 'JSON list of replay cases to run (default: all)', required: false, default: ''}
+      commit: {description: 'commit of packing-optimality-certificates (default: v1.0.0)', required: false,
+               default: '57aa64bd10490b8b77b38010c191e8dca1d72ab6'}
+      extras: {description: 'also run the scripts added in v1.1.0', required: false, default: 'false'}
 permissions:
   contents: read
 env:
-  CERT_COMMIT: 57aa64bd10490b8b77b38010c191e8dca1d72ab6
-  PYTHONINTMAXSTRDIGITS: '0'   # the records hold integers of ~6,000 digits; Python >= 3.10.7 limits str->int to 4,300
+  CERT_COMMIT: ${{ inputs.commit }}
+  # the records hold integers of ~6,000 digits; Python >= 3.10.7 limits str->int to 4,300 digits
+  PYTHONINTMAXSTRDIGITS: ${{ inputs.commit == '57aa64bd10490b8b77b38010c191e8dca1d72ab6' && '0' || '4300' }}
 jobs:
   list:
     runs-on: ubuntu-latest
@@ -80,3 +86,40 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: 'tests-${{ matrix.case }}', path: tests.log, retention-days: 30}
+  extras:
+    if: inputs.extras == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        include:
+          - {name: reject_cg4, dir: ., cmd: tests/reject_cg4.py}
+          - {name: reject_cg7, dir: ., cmd: tests/reject_cg7.py}
+          - {name: p1_table2, dir: ., cmd: verifier/p1_table2.py}
+          - {name: p1_galois, dir: ., cmd: verifier/p1_galois.py}
+          - {name: p1_dodintet_radical, dir: ., cmd: verifier/p1_dodintet_radical.py}
+          - {name: ind_test_verdict, dir: independent, cmd: test_verdict.py}
+          - {name: ind_cubindod, dir: independent, cmd: cubindod_check.py}
+          - {name: ind_dodindod, dir: independent, cmd: dodindod_check.py}
+          - {name: ind_octinoct, dir: independent, cmd: octinoct_check.py}
+          - {name: ind_icoinico, dir: independent, cmd: icoinico_check.py}
+          - {name: ind_tetintet, dir: independent, cmd: tetintet_check.py}
+          - {name: ind_dodindod_iv, dir: independent, cmd: dodindod_iv_check.py}
+          - {name: ind_octinoct_iv, dir: independent, cmd: octinoct_iv_check.py}
+          - {name: ind_tet_handover, dir: independent, cmd: p1kc_tet_handover.py}
+          - {name: ind_p1kc_run, dir: independent, cmd: p1kc_run.py}
+    steps:
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', persist-credentials: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - run: |
+          (cd certificates && sha256sum -c --quiet SHA256SUMS)
+          pip install -q -r requirements.txt
+      - name: ${{ matrix.name }}
+        run: cd ${{ matrix.dir }} && python -X utf8 ${{ matrix.cmd }} 2>&1 | tee $GITHUB_WORKSPACE/extra.log; test "${PIPESTATUS[0]}" = 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'extra-${{ matrix.name }}', path: extra.log, retention-days: 30}
