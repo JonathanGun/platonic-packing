@@ -14,7 +14,7 @@ env:
 jobs:
   gen:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
         with: {path: pp}
@@ -42,6 +42,10 @@ jobs:
           curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
           echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
           cd cert/lean && ~/.elan/bin/lake exe cache get
+      - name: The merged far trees of E3i (lean/tools/e3i/rebuild.py --only coarse; the release has only the Lean files)
+        run: |
+          cd cert && python -X utf8 lean/tools/e3i/rebuild.py --only coarse --procs 4
+          ls lean/PackLean/E3i/Coarse | wc -l
       - name: Generate GenX, BunX and LocalXK (each stage stops at the first file that differs from sha256_a9q.txt)
         run: |
           cd cert
