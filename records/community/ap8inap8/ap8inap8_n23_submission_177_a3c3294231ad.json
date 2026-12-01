@@ -1,0 +1,257 @@
+{
+ "problem": "min/antiprism8_in_antiprism8",
+ "piece": "antiprism8",
+ "container": "antiprism8",
+ "n": 23,
+ "s_full": 3.33165901109722,
+ "pieces": [
+  [
+   -0.601054860451256,
+   -2.91345666985252,
+   -0.006935302128278,
+   0.0629472130303709,
+   -0.216444094928386,
+   -0.97426072438517,
+   -0.00237551317071276
+  ],
+  [
+   2.02193692176536,
+   -2.23904509726406,
+   0.762415973629398,
+   1,
+   -9.21446872099691e-17,
+   2.93518710384893e-16,
+   -2.04455747372412e-16
+  ],
+  [
+   1.723749891867522,
+   -2.25664283092254,
+   -1.002938910430324,
+   0.999999999968589,
+   -5.56744752607794e-06,
+   5.56744752609463e-06,
+   9.10238570197532e-07
+  ],
+  [
+   2.71510518483664,
+   0.0535079251992458,
+   -1.00295791883901,
+   0.980787864315949,
+   -2.20681245516361e-17,
+   -5.10429654728787e-17,
+   -0.195077331360053
+  ],
+  [
+   0.1513890801888986,
+   -0.245108244306976,
+   1.002957918838986,
+   -1.74203611027932e-15,
+   0.987421361905059,
+   -0.158110891634823,
+   -9.51601396506395e-15
+  ],
+  [
+   2.90288305547916,
+   0.0867321167840242,
+   1.00295791883901,
+   0.980785280403231,
+   -1.04753820663905e-16,
+   7.1588453021422e-17,
+   0.195090322016128
+  ],
+  [
+   1.863095871774268,
+   -2.26179867850066,
+   -0.1191053216492694,
+   0.00544095234471408,
+   -0.193970404483687,
+   -0.980958495765216,
+   0.00814296064471132
+  ],
+  [
+   -2.45899329026086,
+   -1.326014608603292,
+   0.847777205428058,
+   0.0602858974848599,
+   0.348513751947687,
+   -0.93525108450665,
+   -0.0144632014757053
+  ],
+  [
+   -0.44825566823629,
+   -2.87714641125332,
+   0.872210369160728,
+   0.998455939216183,
+   0.0211171935570085,
+   0.0509814150845986,
+   -0.00637941189905471
+  ],
+  [
+   0.293250759523966,
+   -0.153244482505648,
+   0.1426622977507066,
+   0.297645737705756,
+   -3.83697893994162e-09,
+   -2.84005204399654e-09,
+   0.954676392724569
+  ],
+  [
+   -0.807848868606624,
+   -2.71510572851662,
+   -1.00295791882563,
+   5.04077154397283e-12,
+   -0.000964781493250544,
+   -0.999999534598227,
+   -2.20308135935835e-12
+  ],
+  [
+   1.751428156313466,
+   2.36995017228924,
+   -0.1392489948636876,
+   0.00092109202903455,
+   0.195157419340099,
+   -0.980770842500196,
+   -0.00113479841513518
+  ],
+  [
+   1.824019311312496,
+   2.32577721404808,
+   0.724440441951682,
+   1,
+   -6.24821360517485e-16,
+   -8.91048150358943e-16,
+   -1.53746761051721e-16
+  ],
+  [
+   2.91931578831334,
+   0.0492437819036036,
+   0.0057591158670964,
+   0.998288907413947,
+   0.0534223396956781,
+   -0.0225939140523106,
+   -0.00740445835322614
+  ],
+  [
+   1.646090325968844,
+   2.33203411121108,
+   -1.00020380878514,
+   0.000635750059291607,
+   0.196855837317815,
+   -0.980431780827156,
+   -0.000947776268368399
+  ],
+  [
+   -2.81456136806804,
+   -1.165828795398892,
+   -1.00295791883901,
+   -3.73103720882755e-18,
+   0.195090322016129,
+   -0.98078528040323,
+   9.15307733978858e-17
+  ],
+  [
+   -2.66984498034702,
+   1.202382236832234,
+   0.0099371372500956,
+   0.999548655404155,
+   -0.0259099728128726,
+   0.0133429138414595,
+   0.00728871996999203
+  ],
+  [
+   0.145125835510545,
+   -0.1573645861518468,
+   -0.855280931220906,
+   0.996453178154075,
+   0.0228023057890352,
+   -0.0516401235938625,
+   -0.0624052580521724
+  ],
+  [
+   -2.56282008022196,
+   1.192299337246534,
+   0.921225385892232,
+   0.0284667119959266,
+   0.558531129426165,
+   -0.828776707611402,
+   0.0190208488474799
+  ],
+  [
+   -0.707289668406904,
+   2.82211775836042,
+   0.454517866005892,
+   0.143617878094753,
+   0.209562376681631,
+   -0.96676854552716,
+   0.0285673721298707
+  ],
+  [
+   -0.798346482031682,
+   2.82368184375508,
+   -0.421438545942406,
+   0.989133976929423,
+   -0.0551367674160172,
+   0.135284183947317,
+   0.016495518676402
+  ],
+  [
+   -2.58274701229138,
+   1.399517851821134,
+   -0.991482538957292,
+   0.00396039008317743,
+   0.194548196336159,
+   -0.980881403910148,
+   0.00264311861115864
+  ],
+  [
+   -2.56777890825386,
+   -1.316154091012002,
+   -0.00586416806461238,
+   0.983114145707972,
+   0.00323034594878972,
+   0.0619123439231695,
+   0.172171435040413
+  ]
+ ],
+ "s": 3.33165,
+ "s_plus": "3.33165+",
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap": 3.999997e-08,
+  "min_wall_gap": 3.999999e-08
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per canonical piece; scalar-first quaternion; container = s_full times canonical container",
+ "method": "All 22 packings were constructed from scratch via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and an independent exact rational/interval separating-plane checker. Zero records warm-start, refine, or wall-pad any existing catalog packing. All 5 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+ "date": "2026-12-01",
+ "record_id": "ap8inap8_n23_submission_177_a3c3294231ad",
+ "title": "23 octagonal antiprisms in an octagonal antiprism",
+ "family": "prisms",
+ "source": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/177",
+  "submitted_by": "Trainjumper1"
+ },
+ "s_tight": null,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 2.8438669798515654,
+ "density": 0.6219367195624019,
+ "found_by": "Trainjumper",
+ "credit": "Trainjumper, submitted in https://github.com/alejandrozu/platonic-packing/issues/177",
+ "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
+ "contribution": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/177",
+  "submitted_by": "Trainjumper1",
+  "credit": "Trainjumper",
+  "kind": "construction",
+  "replayed_on": "2026-12-01",
+  "witness_sha256": "fb5b144f1cbac18a887a717227235eb01ba8ff7e82df504f2e4b34fb03fd0478",
+  "method": "All 22 packings were constructed from scratch via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and an independent exact rational/interval separating-plane checker. Zero records warm-start, refine, or wall-pad any existing catalog packing. All 5 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+  "archive": "https://github.com/user-attachments/files/35631344/polyhedrainpolyhedra_wave4e_batch.zip",
+  "archive_sha256": "cb32d0b4f0c279ef127ffa540c95729ea2d5b71ead65281904295af97fa6be13"
+ },
+ "previous_record": {
+  "s_full": 3.381164376612,
+  "found_by": "PingYou Ltd (community contribution, https://github.com/alejandrozu/platonic-packing/issues/69) (their packing for n + 1 minus one piece)",
+  "date": "2026-10-15"
+ },
+ "case_id": "ap8inap8_n23"
+}
