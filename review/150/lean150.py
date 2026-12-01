@@ -29,6 +29,7 @@ CASE_HOURS = {'D44.Dodindod': 140, 'D44.Cubindod': 83, 'D44.Icoinico': 40, 'D44.
 ROOTS = os.environ.get('REVIEW150_ROOTS', 'PackLean.Formal.N2All').split(',')
 ML_HEAVY = os.environ.get('REVIEW150_ML_HEAVY') == '1'
 CAP_HOURS = 6.5          # authors' CPU hours per shard (about 4.5 h on a 4-vCPU runner at 3 processes)
+CAP_HOURS = float(os.environ.get('REVIEW150_CAP') or CAP_HOURS)   # the revision: smaller shards, more runners
 WALL_HOURS = 4.4         # runner hours a shard may take (the build stops starting modules after 4.8 h)
 D44_WALL = 4.0           # one-process hours in a D44 shard
 CHECK = 'PackLean.Review150.Check'
