@@ -22,7 +22,12 @@ import json, os, re, subprocess, sys, time, heapq
 # CPU hours per case on the authors' machine (manuscript Table 8); cases without a figure get a small default.
 CASE_HOURS = {'D44.Dodindod': 140, 'D44.Cubindod': 83, 'D44.Icoinico': 40, 'D44.Octinoct': 7, 'D28.Cub': 22, 'D40': 19,
               'D16.OctDod': 16, 'D30X.Oct': 15, 'D16.DodIco': 10, 'D30X.Cub': 9, 'D30': 8, 'D31': 7, 'D28.Ico': 6,
-              'D16.IcoCub': 0.8, 'D16.IcoOct': 0.8, 'D16.IcoDod': 0.8, 'D16.CubOct': 0.5, 'D30S3': 3, 'DODINTET': 24}
+              'D16.IcoCub': 0.8, 'D16.IcoOct': 0.8, 'D16.IcoDod': 0.8, 'D16.CubOct': 0.5, 'D30S3': 3, 'DODINTET': 24,
+              'A9q': 22, 'P1k': 3}   # the last two: the revision (v1.1.0), lean/README.md "Added in v1.1.0"
+# the revision (v1.1.0): the roots of the build, and whether certificate modules that import Mathlib are built in the
+# shards too (the shards of the revision get the Mathlib cache)
+ROOTS = os.environ.get('REVIEW150_ROOTS', 'PackLean.Formal.N2All').split(',')
+ML_HEAVY = os.environ.get('REVIEW150_ML_HEAVY') == '1'
 CAP_HOURS = 6.5          # authors' CPU hours per shard (about 4.5 h on a 4-vCPU runner at 3 processes)
 WALL_HOURS = 4.4         # runner hours a shard may take (the build stops starting modules after 4.8 h)
 D44_WALL = 4.0           # one-process hours in a D44 shard
@@ -36,8 +41,25 @@ for _c, _x in [('icoincub', 'IcoCub'), ('dodinico', 'DodIco'), ('icoinoct', 'Ico
     CASES[_c] = (f'PackLean.Formal.Cases.{_x}', f'PackLean.Formal.Cases.{_x}.{_c}_n02_proof')
 
 
+REV_MODS = ['PackLean.Formal.SpecEq', 'PackLean.A9q.Main', 'PackLean.P1k.CubDodEq', 'PackLean.P1k.IcoIcoEq',
+            'PackLean.P1k.DodDodEq', 'PackLean.P1k.OctOctEq', 'PackLean.Formal.Refl']
+REV_AXIOMS = ['PackLean.A9q.Main.dodintet_n02_eq_proof', 'PackLean.A9q.BunX.All.okAll', 'PackLean.A9q.LocalXDone.hlocX',
+              'PackLean.P1k.CubDodEq.far_eq', 'PackLean.P1k.IcoIcoEq.far_eq', 'PackLean.P1k.DodDodEq.far_eq',
+              'PackLean.P1k.OctOctEq.far_eq', 'PackLean.Formal.fitsRefl_iff_fits', 'PackLean.Formal.isMinEdgeRefl_iff']
+
+
 def checkfile(lean_dir, case):
     """the review's own check: the main theorem has exactly the type of the claim in Formal/Spec.lean; its axioms"""
+    if case == 'Rev':
+        # the revision (v1.1.0): the dodintet equality has exactly the type of the claim in Formal/SpecEq.lean, and the
+        # new theorems use only the standard axioms
+        d = os.path.join(lean_dir, 'PackLean', 'Review150'); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'Rev.lean'), 'w').write(
+            ''.join(f'import {m}\n' for m in REV_MODS) + '\n'
+            '/-- Review of #150 (revision): the dodintet equality has exactly the type of `dodintet_n02_eq` of SpecEq.lean. -/\n'
+            'theorem review150_dodintet_eq : PackLean.Formal.dodintet_n02_eq := PackLean.A9q.Main.dodintet_n02_eq_proof\n\n'
+            '#print axioms review150_dodintet_eq\n' + ''.join(f'#check @{x}\n#print axioms {x}\n' for x in REV_AXIOMS))
+        return 'PackLean.Review150.Rev', list(REV_MODS)
     mod, thm = CASES[case]
     d = os.path.join(lean_dir, 'PackLean', 'Review150'); os.makedirs(d, exist_ok=True)
     open(os.path.join(d, case + '.lean'), 'w').write(
@@ -107,11 +129,11 @@ def mathlib_closure(mods, need):
 
 def plan(lean_dir, out, built_file=None):
     mods = scan(lean_dir)
-    need = closure(mods, ['PackLean.Formal.N2All'])
+    need = closure(mods, ROOTS)
     missing = sorted(i for m in need for i in mods[m]['imps'] if i.startswith('PackLean') and i not in mods)
     built = set(open(built_file).read().split()) if built_file and os.path.exists(built_file) else set()
     ml = mathlib_closure(mods, need)
-    heavy = sorted(m for m in need if mods[m]['heavy'] and m not in ml and m not in built)
+    heavy = sorted(m for m in need if mods[m]['heavy'] and (ML_HEAVY or m not in ml) and m not in built)
     # cost: the case's hours shared by the bytes of its heavy modules
     tot = {}
     for m in heavy: c = case_of(m); tot[c] = tot.get(c, 0) + mods[m]['bytes']
@@ -126,7 +148,7 @@ def plan(lean_dir, out, built_file=None):
                 r = blocks(open(os.path.join(lean_dir, mods[m]['path'])).read())
                 measured[m] = (len(r[1]) if r else 30) * rule['hours_per_theorem'], rule.get('procs', 1)
     # this wave: heavy modules whose heavy dependencies are all built already (earlier waves)
-    hs = set(m for m in need if mods[m]['heavy'] and m not in ml)
+    hs = set(m for m in need if mods[m]['heavy'] and (ML_HEAVY or m not in ml))
     ready = [m for m in heavy if not ((closure(mods, mods[m]['imps']) & hs) - built)]
     spec = json.load(open(sf)) if os.path.exists(sf) else {}
     deferred = [m for m in ready if any(m.startswith(d) for d in spec.get('defer', []))]
@@ -177,6 +199,11 @@ def mem_need(m):
     if m.startswith('PackLean.D44.') and '.KR.Far' in m and re.search(r'_q\d+$', m): return 5500   # re-proved through the chunks
     if m.startswith('PackLean.D44.') and '.KR.Far' in m: return 14000
     if m.startswith('PackLean.D44.'): return 9500
+    # the revision (v1.1.0), from the authors' figures: a BunX F module 9-10 GB, loading A9q.Main about 11 GB, the
+    # P1k modules 16.4 GB with two at a time
+    if m.startswith('PackLean.A9q.BunX.F'): return 11000
+    if m in ('PackLean.A9q.Main', 'PackLean.Review150.Rev'): return 12500
+    if m.startswith('PackLean.P1k.'): return 8500
     return 3500
 
 
@@ -190,7 +217,7 @@ def build(lean_dir, plan_file, which, procs=3, deadline=None):
     P = json.load(open(plan_file)); mods = P['modules']
     if which.startswith('case:'):
         cm, imps = checkfile(lean_dir, which[5:])
-        mods[cm] = {'path': f'PackLean/Review150/{which[5:]}.lean', 'imps': imps, 'bytes': 0, 'heavy': False}
+        mods[cm] = {'path': cm.replace('.', '/') + '.lean', 'imps': imps, 'bytes': 0, 'heavy': False}
         roots = [cm]
     elif which == 'assemble':
         roots = list(mods) + ([CHECK] if os.path.exists(os.path.join(lean_dir, 'PackLean', 'Review150', 'Check.lean')) else [])
