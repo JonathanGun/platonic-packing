@@ -15,7 +15,7 @@
  },
  "format": "[x, y, z, qw, qx, qy, qz] per piece: unit-edge copy of the canonical piece solid (solids.py) rotated by the scalar-first quaternion q and centred at (x, y, z); container = s_full x canonical unit-edge container solid, centred at the origin, canonical orientation",
  "method": "soft-to-rigid homotopy (inscribed balls hardened into the solid under inward pressure), then SLSQP tightening with per-pair separating planes",
- "date": "2026-11-06",
+ "date": "2026-12-01",
  "pieces": [
   [
    0.15596977270739404,
@@ -292,7 +292,7 @@
    -1.5111921210954489,
    1.5109170493975868,
    0.6791347249966692,
-   -0.020783918064674188,
+   -0.02078391806467419,
    -0.7333038628027158,
    -0.02468803054509093
   ],
@@ -606,10 +606,10 @@
    0.916203254700018,
    -0.8179028360175965,
    -0.7061086563356175,
-   0.7771557972157475,
-   0.6211779887814052,
-   -0.07010277530175979,
-   0.07247326405258477
+   0.7771557972157472,
+   0.6211779887814054,
+   -0.07010277530175982,
+   0.0724732640525848
   ],
   [
    -1.3844778812360723,
@@ -633,10 +633,10 @@
    -1.4912501021550653,
    2.2163860458491156,
    -1.4912501021550655,
-   0.5000000000000002,
-   0.4999999999999998,
-   -0.5,
-   0.5
+   0.5000000000000001,
+   0.4999999999999999,
+   -0.5000000000000001,
+   0.5000000000000001
   ],
   [
    -2.0735559241791863,
@@ -842,12 +842,12 @@
  "source": {
   "hash": "5b52a106657a9296",
   "clear": 1e-07,
-  "cap": 8.3128538939251
+  "cap": 8.2849652130289
  },
  "s_tight": 8.268886410989,
  "closed_form_conjecture": null,
  "volume_lower_bound": 7.140036981921556,
- "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/105; refinement of the packing by Alejandro Zarzuelo)",
+ "found_by": "konoha-ily2 (Hirotaka Nakano) (community contribution, https://github.com/alejandrozu/platonic-packing/issues/105; refinement of the packing by Alejandro Zarzuelo (starting from the packing of Timo Berthold, Dominik Kamp, Gioni Mexi, Sebastian Pokutta and Imre P\u00f3lik))",
  "credit": "soft-to-rigid method by Yohei Nakajima (2026); generalization to Platonic solids, basin-hopping search and exact certification developed with Claude (Anthropic) under Alejandro Zarzuelo's direction",
  "search": {
   "move": "community",
