@@ -36,7 +36,7 @@ tteintte_n35,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,35
 tteintte_n36,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,36,3.86166+,3.8616665923603,3.861666325575,,3.30193,0.6251,True,True,False,records/tteintte/tteintte_n36.json
 tteintte_n37,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,37,3.86166+,3.8616665923603,3.861666325575,,3.33222,0.6425,True,True,False,records/tteintte/tteintte_n37.json
 tteintte_n38,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,38,3.88162+,3.8816204635493,3.881620198164,,3.36198,0.6497,True,True,False,records/tteintte/tteintte_n38.json
-tteintte_n39,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,39,3.95139+,3.9513927378001,3.951392323095,,3.39121,0.6321,True,True,False,records/tteintte/tteintte_n39.json
+tteintte_n39,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,39,3.90975+,3.9097537514539,3.909753474412,,3.39121,0.6526,True,True,False,records/tteintte/tteintte_n39.json
 tteintte_n40,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,40,3.97095+,3.9709542119437,3.970953805194,,3.41995,0.6388,True,True,True,records/tteintte/tteintte_n40.json
 tteintte_n41,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,41,3.97095+,3.9709542119437,3.970953807954,,3.44822,0.6548,True,True,True,records/tteintte/tteintte_n41.json
 tteintte_n42,tteintte,archimedean,truncated_tetrahedron,truncated_tetrahedron,42,3.97095+,3.9709542119437,3.970953808061,,3.47603,0.6708,True,True,True,records/tteintte/tteintte_n42.json
@@ -2200,7 +2200,7 @@ pkdinpkd_n21,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,21,3.4
 pkdinpkd_n22,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,22,3.51778+,3.5177866116006,3.517786516529,,2.80204,0.5054,True,True,False,records/pkdinpkd/pkdinpkd_n22.json
 pkdinpkd_n23,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,23,3.57092+,3.570928159154,3.570928062126,,2.84387,0.5051,True,True,False,records/pkdinpkd/pkdinpkd_n23.json
 pkdinpkd_n24,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,24,3.63146+,3.6314670188764,3.631466921961,,2.88450,0.5011,True,True,False,records/pkdinpkd/pkdinpkd_n24.json
-pkdinpkd_n25,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,25,3.69142+,3.6914231901921,3.691423090984,,2.92402,0.4970,True,True,False,records/pkdinpkd/pkdinpkd_n25.json
+pkdinpkd_n25,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,25,3.68835+,3.688356020492,3.688356011093,,2.92402,0.4982,True,True,False,records/pkdinpkd/pkdinpkd_n25.json
 pkdinpkd_n26,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,26,3.71630+,3.7163073432722,3.716307243874,,2.96250,0.5066,True,True,False,records/pkdinpkd/pkdinpkd_n26.json
 pkdinpkd_n27,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,27,3.75649+,3.7564968726357,3.756496772292,,3.00000,0.5093,True,True,False,records/pkdinpkd/pkdinpkd_n27.json
 pkdinpkd_n28,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,28,3.78635+,3.7863541786589,3.786354076375,,3.03659,0.5158,True,True,False,records/pkdinpkd/pkdinpkd_n28.json
@@ -2212,7 +2212,7 @@ pkdinpkd_n33,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,33,3.9
 pkdinpkd_n34,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,34,3.91559+,3.9155958407604,3.915595736027,,3.23961,0.5664,True,True,False,records/pkdinpkd/pkdinpkd_n34.json
 pkdinpkd_n35,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,35,3.92941+,3.9294157808334,3.929415677024,,3.27107,0.5769,True,True,False,records/pkdinpkd/pkdinpkd_n35.json
 pkdinpkd_n36,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,36,3.98592+,3.985926426888,3.985926321714,,3.30193,0.5685,True,True,False,records/pkdinpkd/pkdinpkd_n36.json
-pkdinpkd_n37,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,37,4.03147+,4.0314726766838,4.031472569716,,3.33222,0.5647,True,True,False,records/pkdinpkd/pkdinpkd_n37.json
+pkdinpkd_n37,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,37,4.02254+,4.0225400828617,4.022540028016,,3.33222,0.5685,True,True,False,records/pkdinpkd/pkdinpkd_n37.json
 pkdinpkd_n38,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,38,4.03269+,4.032691318643,4.032691212165,,3.36198,0.5794,True,True,False,records/pkdinpkd/pkdinpkd_n38.json
 pkdinpkd_n39,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,39,4.18209+,4.1820992188513,4.182099108317,,3.39121,0.5332,True,True,False,records/pkdinpkd/pkdinpkd_n39.json
 pkdinpkd_n40,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,40,4.22300+,4.2230072020327,4.223007090199,,3.41995,0.5311,True,True,False,records/pkdinpkd/pkdinpkd_n40.json
@@ -2224,7 +2224,7 @@ pkdinpkd_n45,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,45,4.3
 pkdinpkd_n46,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,46,4.43192+,4.4319212745591,4.431921232489,,3.58305,0.5284,True,True,False,records/pkdinpkd/pkdinpkd_n46.json
 pkdinpkd_n47,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,47,4.48185+,4.4818554711551,4.481855429087,,3.60883,0.5221,True,True,False,records/pkdinpkd/pkdinpkd_n47.json
 pkdinpkd_n48,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,48,4.50938+,4.5093881204897,4.509388004172,,3.63424,0.5235,True,True,False,records/pkdinpkd/pkdinpkd_n48.json
-pkdinpkd_n49,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,49,4.54032+,4.5403220565398,4.540322014473,,3.65931,0.5235,True,True,False,records/pkdinpkd/pkdinpkd_n49.json
+pkdinpkd_n49,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,49,4.53277+,4.5327792831358,4.532779226060,,3.65931,0.5261,True,True,False,records/pkdinpkd/pkdinpkd_n49.json
 pkdinpkd_n50,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,50,4.55494+,4.554943232725,4.554943190658,,3.68403,0.5291,True,True,False,records/pkdinpkd/pkdinpkd_n50.json
 pkdinpkd_n51,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,51,4.57737+,4.5773777188541,4.577377676786,,3.70843,0.5318,True,True,False,records/pkdinpkd/pkdinpkd_n51.json
 pkdinpkd_n52,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,52,4.60005+,4.6000505468562,4.600050504789,,3.73251,0.5342,True,True,False,records/pkdinpkd/pkdinpkd_n52.json
@@ -2234,7 +2234,7 @@ pkdinpkd_n55,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,55,4.6
 pkdinpkd_n56,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,56,4.67733+,4.6773351709776,4.677335128911,,3.82586,0.5473,True,True,False,records/pkdinpkd/pkdinpkd_n56.json
 pkdinpkd_n57,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,57,4.70204+,4.7020450356602,4.702044993592,,3.84850,0.5483,True,True,False,records/pkdinpkd/pkdinpkd_n57.json
 pkdinpkd_n58,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,58,4.73568+,4.7356891156192,4.735689073552,,3.87088,0.5461,True,True,False,records/pkdinpkd/pkdinpkd_n58.json
-pkdinpkd_n59,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,59,4.79931+,4.7993117545926,4.799311694684,,3.89300,0.5337,True,True,False,records/pkdinpkd/pkdinpkd_n59.json
+pkdinpkd_n59,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,59,4.79472+,4.7947289266532,4.794728868553,,3.89300,0.5353,True,True,False,records/pkdinpkd/pkdinpkd_n59.json
 pkdinpkd_n60,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,60,4.82508+,4.8250808839219,4.825080841854,,3.91487,0.5341,True,True,False,records/pkdinpkd/pkdinpkd_n60.json
 pkdinpkd_n61,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,61,4.84627+,4.8462772159422,4.846277092748,,3.93650,0.5359,True,True,False,records/pkdinpkd/pkdinpkd_n61.json
 pkdinpkd_n62,pkdinpkd,catalan,pentakis_dodecahedron,pentakis_dodecahedron,62,4.85834+,4.8583482314172,4.858348108916,,3.95789,0.5407,True,True,False,records/pkdinpkd/pkdinpkd_n62.json
@@ -2816,11 +2816,11 @@ pr5inpr5_n43,pr5inpr5,prisms,prism5,prism5,43,4.00000+,4.0000005000009,4.0000000
 pr5inpr5_n44,pr5inpr5,prisms,prism5,prism5,44,4.00000+,4.0000005000009,4.000000000000,4,3.53035,0.6875,True,True,False,records/pr5inpr5/pr5inpr5_n44.json
 pr5inpr5_n45,pr5inpr5,prisms,prism5,prism5,45,4.00000+,4.000000500001,4.000000000000,4,3.55689,0.7031,True,True,True,records/pr5inpr5/pr5inpr5_n45.json
 pr5inpr5_n46,pr5inpr5,prisms,prism5,prism5,46,4.00000+,4.000000500001,4.000000000065,4,3.58305,0.7187,True,True,False,records/pr5inpr5/pr5inpr5_n46.json
-pr5inpr5_n47,pr5inpr5,prisms,prism5,prism5,47,4.06666+,4.0666681537591,4.066667664246,,3.60883,0.6988,True,True,False,records/pr5inpr5/pr5inpr5_n47.json
+pr5inpr5_n47,pr5inpr5,prisms,prism5,prism5,47,4.04863+,4.0486331522821,4.048632719329,,3.60883,0.7082,True,True,False,records/pr5inpr5/pr5inpr5_n47.json
 pr5inpr5_n48,pr5inpr5,prisms,prism5,prism5,48,4.07114+,4.0711406836577,4.071140187102,,3.63424,0.7114,True,True,False,records/pr5inpr5/pr5inpr5_n48.json
 pr5inpr5_n49,pr5inpr5,prisms,prism5,prism5,49,4.09369+,4.0936991368033,4.093698672304,,3.65931,0.7142,True,True,False,records/pr5inpr5/pr5inpr5_n49.json
-pr5inpr5_n50,pr5inpr5,prisms,prism5,prism5,50,4.14764+,4.1476429074134,4.147642495327,,3.68403,0.7008,True,True,False,records/pr5inpr5/pr5inpr5_n50.json
-pr5inpr5_n51,pr5inpr5,prisms,prism5,prism5,51,4.19161+,4.1916187395727,4.191618223462,,3.70843,0.6925,True,True,False,records/pr5inpr5/pr5inpr5_n51.json
+pr5inpr5_n50,pr5inpr5,prisms,prism5,prism5,50,4.14088+,4.1408814427949,4.140881002527,,3.68403,0.7042,True,True,False,records/pr5inpr5/pr5inpr5_n50.json
+pr5inpr5_n51,pr5inpr5,prisms,prism5,prism5,51,4.14088+,4.1408814427949,4.140881002527,,3.70843,0.7183,True,True,False,records/pr5inpr5/pr5inpr5_n51.json
 pr5inpr5_n52,pr5inpr5,prisms,prism5,prism5,52,4.19172+,4.1917238767647,4.191723444900,,3.73251,0.7060,True,True,False,records/pr5inpr5/pr5inpr5_n52.json
 pr5inpr5_n53,pr5inpr5,prisms,prism5,prism5,53,4.21100+,4.2110084789125,4.211007960017,,3.75629,0.7098,True,True,False,records/pr5inpr5/pr5inpr5_n53.json
 pr5inpr5_n54,pr5inpr5,prisms,prism5,prism5,54,4.21156+,4.211564495829,4.211563989829,,3.77976,0.7229,True,True,False,records/pr5inpr5/pr5inpr5_n54.json
@@ -2831,7 +2831,7 @@ pr5inpr5_n58,pr5inpr5,prisms,prism5,prism5,58,4.23606+,4.2360685883763,4.2360681
 pr5inpr5_n59,pr5inpr5,prisms,prism5,prism5,59,4.23606+,4.2360686823702,4.236068247256,2 + √5,3.89300,0.7762,True,True,False,records/pr5inpr5/pr5inpr5_n59.json
 pr5inpr5_n60,pr5inpr5,prisms,prism5,prism5,60,4.41700+,4.4170066828233,4.417006197172,,3.91487,0.6963,True,True,False,records/pr5inpr5/pr5inpr5_n60.json
 pr5inpr5_n61,pr5inpr5,prisms,prism5,prism5,61,4.43417+,4.4341703820191,4.434169896383,,3.93650,0.6997,True,True,False,records/pr5inpr5/pr5inpr5_n61.json
-pr5inpr5_n62,pr5inpr5,prisms,prism5,prism5,62,4.50066+,4.5006620053686,4.500661457421,,3.95789,0.6801,True,True,False,records/pr5inpr5/pr5inpr5_n62.json
+pr5inpr5_n62,pr5inpr5,prisms,prism5,prism5,62,4.48509+,4.4850912249391,4.485090757318,,3.95789,0.6872,True,True,False,records/pr5inpr5/pr5inpr5_n62.json
 pr5inpr5_n63,pr5inpr5,prisms,prism5,prism5,63,4.53115+,4.5311535024969,4.531153302497,-1/2 + 9√5/4,3.97906,0.6772,True,True,False,records/pr5inpr5/pr5inpr5_n63.json
 pr5inpr5_n64,pr5inpr5,prisms,prism5,prism5,64,4.53115+,4.531153502497,4.531153302497,-1/2 + 9√5/4,4.00000,0.6879,True,True,False,records/pr5inpr5/pr5inpr5_n64.json
 pr5inpr5_n65,pr5inpr5,prisms,prism5,prism5,65,4.62920+,4.6292011264621,4.629200563738,,4.02073,0.6552,True,True,False,records/pr5inpr5/pr5inpr5_n65.json
@@ -2898,7 +2898,7 @@ pr5incub_n26,pr5incub,prisms,prism5,cube,26,4.18186+,4.1818624356879,4.181862235
 pr5incub_n27,pr5incub,prisms,prism5,cube,27,4.27255+,4.2725509317426,4.272550404514,,3.59477,0.5956,True,True,False,records/pr5incub/pr5incub_n27.json
 pr5incub_n28,pr5incub,prisms,prism5,cube,28,4.32144+,4.3214476225298,4.321447090400,,3.63861,0.5969,True,True,False,records/pr5incub/pr5incub_n28.json
 pr5incub_n29,pr5incub,prisms,prism5,cube,29,4.35415+,4.3541528402204,4.354152323634,,3.68142,0.6044,True,True,False,records/pr5incub/pr5incub_n29.json
-pr5incub_n30,pr5incub,prisms,prism5,cube,30,4.42467+,4.424676078655,4.424675878655,,3.72326,0.5958,True,True,False,records/pr5incub/pr5incub_n30.json
+pr5incub_n30,pr5incub,prisms,prism5,cube,30,4.40469+,4.4046911861266,4.404690743886,,3.72326,0.6040,True,True,False,records/pr5incub/pr5incub_n30.json
 pr5incub_n31,pr5incub,prisms,prism5,cube,31,4.42467+,4.424676078655,4.424675878655,,3.76418,0.6157,True,True,True,records/pr5incub/pr5incub_n31.json
 pr5incub_n32,pr5incub,prisms,prism5,cube,32,4.42467+,4.424676078655,4.424675878655,,3.80423,0.6356,True,True,False,records/pr5incub/pr5incub_n32.json
 pr5incub_n33,pr5incub,prisms,prism5,cube,33,4.55343+,4.553433057781,4.553432629557,,3.84345,0.6014,True,True,False,records/pr5incub/pr5incub_n33.json
@@ -3582,9 +3582,9 @@ ap4inap4_n17,ap4inap4,prisms,antiprism4,antiprism4,17,3.00000+,3.0000004756834,3
 ap4inap4_n18,ap4inap4,prisms,antiprism4,antiprism4,18,3.04212+,3.0421206928958,3.042120214686,,2.62074,0.6394,True,True,False,records/ap4inap4/ap4inap4_n18.json
 ap4inap4_n19,ap4inap4,prisms,antiprism4,antiprism4,19,3.13108+,3.131088156433,3.131087665354,,2.66840,0.6190,True,True,False,records/ap4inap4/ap4inap4_n19.json
 ap4inap4_n20,ap4inap4,prisms,antiprism4,antiprism4,20,3.21934+,3.2193474776934,3.219346975923,,2.71442,0.5994,True,True,False,records/ap4inap4/ap4inap4_n20.json
-ap4inap4_n21,ap4inap4,prisms,antiprism4,antiprism4,21,3.38459+,3.3845976048955,3.384597079045,,2.75892,0.5416,True,True,False,records/ap4inap4/ap4inap4_n21.json
+ap4inap4_n21,ap4inap4,prisms,antiprism4,antiprism4,21,3.30023+,3.3002316890081,3.300231237579,,2.75892,0.5842,True,True,False,records/ap4inap4/ap4inap4_n21.json
 ap4inap4_n22,ap4inap4,prisms,antiprism4,antiprism4,22,3.39070+,3.3907000500153,3.390699551742,,2.80204,0.5644,True,True,False,records/ap4inap4/ap4inap4_n22.json
-ap4inap4_n23,ap4inap4,prisms,antiprism4,antiprism4,23,3.42935+,3.4293511978383,3.429350701122,,2.84387,0.5703,True,True,False,records/ap4inap4/ap4inap4_n23.json
+ap4inap4_n23,ap4inap4,prisms,antiprism4,antiprism4,23,3.41882+,3.4188256623643,3.418825199264,,2.84387,0.5756,True,True,False,records/ap4inap4/ap4inap4_n23.json
 ap4inap4_n24,ap4inap4,prisms,antiprism4,antiprism4,24,3.48735+,3.4873550846645,3.487354541464,,2.88450,0.5659,True,True,False,records/ap4inap4/ap4inap4_n24.json
 ap4inap4_n25,ap4inap4,prisms,antiprism4,antiprism4,25,3.49524+,3.4952478403379,3.495247329425,,2.92402,0.5855,True,True,False,records/ap4inap4/ap4inap4_n25.json
 ap4inap4_n26,ap4inap4,prisms,antiprism4,antiprism4,26,3.57564+,3.5756473100099,3.575646764361,,2.96250,0.5687,True,True,False,records/ap4inap4/ap4inap4_n26.json
@@ -3600,9 +3600,9 @@ ap4inap4_n35,ap4inap4,prisms,antiprism4,antiprism4,35,3.93597+,3.9359782190915,3
 ap4inap4_n36,ap4inap4,prisms,antiprism4,antiprism4,36,3.96927+,3.9692760421813,3.969275578490,,3.30193,0.5757,True,True,False,records/ap4inap4/ap4inap4_n36.json
 ap4inap4_n37,ap4inap4,prisms,antiprism4,antiprism4,37,4.00000+,4.0000005946043,4.000000003000,4,3.33222,0.5781,True,True,False,records/ap4inap4/ap4inap4_n37.json
 ap4inap4_n38,ap4inap4,prisms,antiprism4,antiprism4,38,4.00000+,4.0000005946043,4.000000003000,4,3.36198,0.5937,True,True,False,records/ap4inap4/ap4inap4_n38.json
-ap4inap4_n39,ap4inap4,prisms,antiprism4,antiprism4,39,4.09061+,4.0906114432458,4.090610892107,,3.39121,0.5698,True,True,False,records/ap4inap4/ap4inap4_n39.json
-ap4inap4_n40,ap4inap4,prisms,antiprism4,antiprism4,40,4.12407+,4.1240770231152,4.124076412794,,3.41995,0.5703,True,True,False,records/ap4inap4/ap4inap4_n40.json
-ap4inap4_n41,ap4inap4,prisms,antiprism4,antiprism4,41,4.14166+,4.141666400031,4.141665775957,,3.44822,0.5771,True,True,False,records/ap4inap4/ap4inap4_n41.json
+ap4inap4_n39,ap4inap4,prisms,antiprism4,antiprism4,39,4.00266+,4.0026695605882,4.002669039313,,3.39121,0.6082,True,True,False,records/ap4inap4/ap4inap4_n39.json
+ap4inap4_n40,ap4inap4,prisms,antiprism4,antiprism4,40,4.00266+,4.0026695605882,4.002669039313,,3.41995,0.6238,True,True,False,records/ap4inap4/ap4inap4_n40.json
+ap4inap4_n41,ap4inap4,prisms,antiprism4,antiprism4,41,4.02006+,4.020066703698,4.020066181872,,3.44822,0.6311,True,True,False,records/ap4inap4/ap4inap4_n41.json
 ap4inap4_n42,ap4inap4,prisms,antiprism4,antiprism4,42,4.17515+,4.1751535356732,4.175152909158,,3.47603,0.5771,True,True,False,records/ap4inap4/ap4inap4_n42.json
 ap4inap4_n43,ap4inap4,prisms,antiprism4,antiprism4,43,4.20114+,4.2011449313686,4.201144309140,,3.50340,0.5799,True,True,False,records/ap4inap4/ap4inap4_n43.json
 ap4inap4_n44,ap4inap4,prisms,antiprism4,antiprism4,44,4.22078+,4.2207875341939,4.220786916286,,3.53035,0.5852,True,True,False,records/ap4inap4/ap4inap4_n44.json
@@ -3610,16 +3610,16 @@ ap4inap4_n45,ap4inap4,prisms,antiprism4,antiprism4,45,4.25683+,4.2568312229556,4
 ap4inap4_n46,ap4inap4,prisms,antiprism4,antiprism4,46,4.29853+,4.2985372640047,4.298536634228,47385022/6042631 - 15139546√2/6042631,3.58305,0.5792,True,True,False,records/ap4inap4/ap4inap4_n46.json
 ap4inap4_n47,ap4inap4,prisms,antiprism4,antiprism4,47,4.30539+,4.3053981611168,4.305397530525,-102385/1214 + 76093√2/1214,3.60883,0.5889,True,True,False,records/ap4inap4/ap4inap4_n47.json
 ap4inap4_n48,ap4inap4,prisms,antiprism4,antiprism4,48,4.33333+,4.333333967578,4.333333333667,,3.63424,0.5899,True,True,False,records/ap4inap4/ap4inap4_n48.json
-ap4inap4_n49,ap4inap4,prisms,antiprism4,antiprism4,49,4.38578+,4.3857870664989,4.385786437988,,3.65931,0.5808,True,True,False,records/ap4inap4/ap4inap4_n49.json
-ap4inap4_n50,ap4inap4,prisms,antiprism4,antiprism4,50,4.43667+,4.4366738512338,4.436673548367,,3.68403,0.5725,True,True,False,records/ap4inap4/ap4inap4_n50.json
-ap4inap4_n51,ap4inap4,prisms,antiprism4,antiprism4,51,4.46577+,4.4657782985975,4.465777631120,,3.70843,0.5726,True,True,False,records/ap4inap4/ap4inap4_n51.json
+ap4inap4_n49,ap4inap4,prisms,antiprism4,antiprism4,49,4.35356+,4.3535645997114,4.353564048072,,3.65931,0.5938,True,True,False,records/ap4inap4/ap4inap4_n49.json
+ap4inap4_n50,ap4inap4,prisms,antiprism4,antiprism4,50,4.35356+,4.3535645997295,4.353564048072,,3.68403,0.6059,True,True,False,records/ap4inap4/ap4inap4_n50.json
+ap4inap4_n51,ap4inap4,prisms,antiprism4,antiprism4,51,4.35356+,4.3535645997295,4.353564048072,,3.70843,0.6181,True,True,False,records/ap4inap4/ap4inap4_n51.json
 ap4inap4_n52,ap4inap4,prisms,antiprism4,antiprism4,52,4.46962+,4.4696287466246,4.469628066834,,3.73251,0.5824,True,True,False,records/ap4inap4/ap4inap4_n52.json
 ap4inap4_n53,ap4inap4,prisms,antiprism4,antiprism4,53,4.48197+,4.4819795904772,4.481978971071,,3.75629,0.5887,True,True,False,records/ap4inap4/ap4inap4_n53.json
 ap4inap4_n54,ap4inap4,prisms,antiprism4,antiprism4,54,4.52562+,4.5256208515226,4.525620190726,,3.77976,0.5826,True,True,False,records/ap4inap4/ap4inap4_n54.json
 ap4inap4_n55,ap4inap4,prisms,antiprism4,antiprism4,55,4.55939+,4.5593943432425,4.559393653191,,3.80295,0.5803,True,True,False,records/ap4inap4/ap4inap4_n55.json
-ap4inap4_n56,ap4inap4,prisms,antiprism4,antiprism4,56,4.58118+,4.5811890223854,4.581188339074,,3.82586,0.5824,True,True,False,records/ap4inap4/ap4inap4_n56.json
-ap4inap4_n57,ap4inap4,prisms,antiprism4,antiprism4,57,4.63614+,4.6361451365083,4.636144435704,,3.84850,0.5720,True,True,False,records/ap4inap4/ap4inap4_n57.json
-ap4inap4_n58,ap4inap4,prisms,antiprism4,antiprism4,58,4.65610+,4.6561077204784,4.656107022563,,3.87088,0.5746,True,True,False,records/ap4inap4/ap4inap4_n58.json
+ap4inap4_n56,ap4inap4,prisms,antiprism4,antiprism4,56,4.56819+,4.5681934928462,4.568192920042,,3.82586,0.5874,True,True,False,records/ap4inap4/ap4inap4_n56.json
+ap4inap4_n57,ap4inap4,prisms,antiprism4,antiprism4,57,4.56819+,4.5681934928462,4.568192920042,,3.84850,0.5979,True,True,False,records/ap4inap4/ap4inap4_n57.json
+ap4inap4_n58,ap4inap4,prisms,antiprism4,antiprism4,58,4.65165+,4.6516576168296,4.651657036830,,3.87088,0.5762,True,True,False,records/ap4inap4/ap4inap4_n58.json
 ap4inap4_n59,ap4inap4,prisms,antiprism4,antiprism4,59,4.66629+,4.6662911713236,4.666290489216,,3.89300,0.5807,True,True,False,records/ap4inap4/ap4inap4_n59.json
 ap4inap4_n60,ap4inap4,prisms,antiprism4,antiprism4,60,4.66958+,4.669586700141,4.669586011441,,3.91487,0.5893,True,True,False,records/ap4inap4/ap4inap4_n60.json
 ap4inap4_n61,ap4inap4,prisms,antiprism4,antiprism4,61,4.68903+,4.6890344522228,4.689033850541,,3.93650,0.5917,True,True,False,records/ap4inap4/ap4inap4_n61.json
@@ -3647,15 +3647,15 @@ ap4inap4_n82,ap4inap4,prisms,antiprism4,antiprism4,82,5.02801+,5.0280159502966,5
 ap4inap4_n83,ap4inap4,prisms,antiprism4,antiprism4,83,5.06250+,5.0625058043154,5.062505094008,,4.36207,0.6397,True,True,False,records/ap4inap4/ap4inap4_n83.json
 ap4inap4_n84,ap4inap4,prisms,antiprism4,antiprism4,84,5.13450+,5.1345055582773,5.134505320436,13373√2/486862 + 2480883/486862,4.37952,0.6206,True,True,False,records/ap4inap4/ap4inap4_n84.json
 ap4inap4_n85,ap4inap4,prisms,antiprism4,antiprism4,85,5.13995+,5.1399558498818,5.139955612040,58024√2/85787 + 358883/85787,4.39683,0.6260,True,True,False,records/ap4inap4/ap4inap4_n85.json
-ap4inap4_n86,ap4inap4,prisms,antiprism4,antiprism4,86,5.20286+,5.2028643744105,5.202864136574,,4.41400,0.6106,True,True,False,records/ap4inap4/ap4inap4_n86.json
-ap4inap4_n87,ap4inap4,prisms,antiprism4,antiprism4,87,5.26120+,5.2612046448879,5.261204407046,2√2/7 + 34/7,4.43105,0.5974,True,True,False,records/ap4inap4/ap4inap4_n87.json
-ap4inap4_n88,ap4inap4,prisms,antiprism4,antiprism4,88,5.28686+,5.2868603593884,5.286860040436,,4.44796,0.5955,True,True,False,records/ap4inap4/ap4inap4_n88.json
-ap4inap4_n89,ap4inap4,prisms,antiprism4,antiprism4,89,5.31211+,5.3121179114509,5.312117673614,,4.46475,0.5937,True,True,False,records/ap4inap4/ap4inap4_n89.json
-ap4inap4_n90,ap4inap4,prisms,antiprism4,antiprism4,90,5.33406+,5.3340624082362,5.334061657862,,4.48140,0.5930,True,True,False,records/ap4inap4/ap4inap4_n90.json
+ap4inap4_n86,ap4inap4,prisms,antiprism4,antiprism4,86,5.17692+,5.1769222918509,5.176921661880,,4.41400,0.6198,True,True,False,records/ap4inap4/ap4inap4_n86.json
+ap4inap4_n87,ap4inap4,prisms,antiprism4,antiprism4,87,5.17692+,5.1769222918509,5.176921661880,,4.43105,0.6271,True,True,False,records/ap4inap4/ap4inap4_n87.json
+ap4inap4_n88,ap4inap4,prisms,antiprism4,antiprism4,88,5.17692+,5.1769222918509,5.176921661880,,4.44796,0.6343,True,True,False,records/ap4inap4/ap4inap4_n88.json
+ap4inap4_n89,ap4inap4,prisms,antiprism4,antiprism4,89,5.17692+,5.1769222918509,5.176921661880,,4.46475,0.6415,True,True,False,records/ap4inap4/ap4inap4_n89.json
+ap4inap4_n90,ap4inap4,prisms,antiprism4,antiprism4,90,5.17692+,5.1769222918509,5.176921661880,,4.48140,0.6487,True,True,False,records/ap4inap4/ap4inap4_n90.json
 ap4inap4_n91,ap4inap4,prisms,antiprism4,antiprism4,91,5.34097+,5.3409783810702,5.340977643992,,4.49794,0.5973,True,True,False,records/ap4inap4/ap4inap4_n91.json
-ap4inap4_n92,ap4inap4,prisms,antiprism4,antiprism4,92,5.36409+,5.3640956074047,5.364095047414,,4.51436,0.5961,True,True,False,records/ap4inap4/ap4inap4_n92.json
-ap4inap4_n93,ap4inap4,prisms,antiprism4,antiprism4,93,5.38883+,5.3888352031072,5.388834490404,,4.53065,0.5943,True,True,False,records/ap4inap4/ap4inap4_n93.json
-ap4inap4_n94,ap4inap4,prisms,antiprism4,antiprism4,94,5.41316+,5.4131677021152,5.413167186012,,4.54684,0.5926,True,True,False,records/ap4inap4/ap4inap4_n94.json
+ap4inap4_n92,ap4inap4,prisms,antiprism4,antiprism4,92,5.36208+,5.3620860766977,5.362085429110,,4.51436,0.5967,True,True,False,records/ap4inap4/ap4inap4_n92.json
+ap4inap4_n93,ap4inap4,prisms,antiprism4,antiprism4,93,5.36208+,5.3620860766977,5.362085429110,,4.53065,0.6032,True,True,False,records/ap4inap4/ap4inap4_n93.json
+ap4inap4_n94,ap4inap4,prisms,antiprism4,antiprism4,94,5.36208+,5.3620860766977,5.362085429110,,4.54684,0.6097,True,True,False,records/ap4inap4/ap4inap4_n94.json
 ap4inap4_n95,ap4inap4,prisms,antiprism4,antiprism4,95,5.41330+,5.413307253752,5.413306477373,,4.56290,0.5989,True,True,False,records/ap4inap4/ap4inap4_n95.json
 ap4inap4_n96,ap4inap4,prisms,antiprism4,antiprism4,96,5.43949+,5.4394940457017,5.439493434414,,4.57886,0.5965,True,True,False,records/ap4inap4/ap4inap4_n96.json
 ap4inap4_n97,ap4inap4,prisms,antiprism4,antiprism4,97,5.44712+,5.4471213661569,5.447120724379,,4.59470,0.6002,True,True,False,records/ap4inap4/ap4inap4_n97.json
@@ -3688,10 +3688,10 @@ ap4incub_n24,ap4incub,prisms,antiprism4,cube,24,3.39746+,3.3974690860859,3.39746
 ap4incub_n25,ap4incub,prisms,antiprism4,cube,25,3.40678+,3.4067894960479,3.406789080114,,2.88149,0.6051,True,True,False,records/ap4incub/ap4incub_n25.json
 ap4incub_n26,ap4incub,prisms,antiprism4,cube,26,3.45986+,3.4598615036451,3.459861063919,,2.91941,0.6008,True,True,False,records/ap4incub/ap4incub_n26.json
 ap4incub_n27,ap4incub,prisms,antiprism4,cube,27,3.48205+,3.4820588044529,3.482058290363,,2.95637,0.6120,True,True,False,records/ap4incub/ap4incub_n27.json
-ap4incub_n28,ap4incub,prisms,antiprism4,cube,28,3.62707+,3.6270719357058,3.627071405625,,2.99243,0.5616,True,True,False,records/ap4incub/ap4incub_n28.json
+ap4incub_n28,ap4incub,prisms,antiprism4,cube,28,3.62426+,3.6242655094955,3.624265044692,,2.99243,0.5629,True,True,False,records/ap4incub/ap4incub_n28.json
 ap4incub_n29,ap4incub,prisms,antiprism4,cube,29,3.64055+,3.6405585041941,3.640557980180,,3.02763,0.5752,True,True,False,records/ap4incub/ap4incub_n29.json
-ap4incub_n30,ap4incub,prisms,antiprism4,cube,30,3.69069+,3.690692714246,3.690692175352,,3.06204,0.5711,True,True,False,records/ap4incub/ap4incub_n30.json
-ap4incub_n31,ap4incub,prisms,antiprism4,cube,31,3.76041+,3.76041055923,3.760410065121,,3.09569,0.5579,True,True,False,records/ap4incub/ap4incub_n31.json
+ap4incub_n30,ap4incub,prisms,antiprism4,cube,30,3.66430+,3.6643054835858,3.664305016465,,3.06204,0.5835,True,True,False,records/ap4incub/ap4incub_n30.json
+ap4incub_n31,ap4incub,prisms,antiprism4,cube,31,3.70669+,3.7066938793342,3.706693410245,,3.09569,0.5825,True,True,False,records/ap4incub/ap4incub_n31.json
 ap4incub_n32,ap4incub,prisms,antiprism4,cube,32,3.76067+,3.7606769908951,3.760676481880,,3.12863,0.5758,True,True,False,records/ap4incub/ap4incub_n32.json
 ap4incub_n33,ap4incub,prisms,antiprism4,cube,33,3.77746+,3.7774605977182,3.777460331308,,3.16088,0.5859,True,True,False,records/ap4incub/ap4incub_n33.json
 ap4incub_n34,ap4incub,prisms,antiprism4,cube,34,3.77746+,3.7774605977182,3.777460331308,,3.19250,0.6037,True,True,False,records/ap4incub/ap4incub_n34.json
@@ -3711,14 +3711,14 @@ ap4incub_n47,ap4incub,prisms,antiprism4,cube,47,4.26574+,4.2657459741865,4.26574
 ap4incub_n48,ap4incub,prisms,antiprism4,cube,48,4.28969+,4.2896933790204,4.289692783751,,3.58139,0.5819,True,True,False,records/ap4incub/ap4incub_n48.json
 ap4incub_n49,ap4incub,prisms,antiprism4,cube,49,4.32299+,4.3229923940733,4.322992194073,(-3√(-19258936 + 25922982√2) + 20524√2)/16498 + 27405/8249,3.60609,0.5804,True,True,False,records/ap4incub/ap4incub_n49.json
 ap4incub_n50,ap4incub,prisms,antiprism4,cube,50,4.32615+,4.3261595380768,4.326159338077,,3.63045,0.5910,True,True,False,records/ap4incub/ap4incub_n50.json
-ap4incub_n51,ap4incub,prisms,antiprism4,cube,51,4.42842+,4.4284295022245,4.428428877914,,3.65449,0.5620,True,True,False,records/ap4incub/ap4incub_n51.json
-ap4incub_n52,ap4incub,prisms,antiprism4,cube,52,4.43506+,4.4350641338926,4.435063642121,,3.67823,0.5704,True,True,False,records/ap4incub/ap4incub_n52.json
-ap4incub_n53,ap4incub,prisms,antiprism4,cube,53,4.44428+,4.4442835043573,4.444282875839,,3.70165,0.5778,True,True,False,records/ap4incub/ap4incub_n53.json
-ap4incub_n54,ap4incub,prisms,antiprism4,cube,54,4.48550+,4.485508928747,4.485508429726,,3.72479,0.5726,True,True,False,records/ap4incub/ap4incub_n54.json
-ap4incub_n55,ap4incub,prisms,antiprism4,cube,55,4.50812+,4.5081233590792,4.508122860884,,3.74764,0.5745,True,True,False,records/ap4incub/ap4incub_n55.json
-ap4incub_n56,ap4incub,prisms,antiprism4,cube,56,4.51314+,4.513145399523,4.513144874515,,3.77022,0.5830,True,True,False,records/ap4incub/ap4incub_n56.json
-ap4incub_n57,ap4incub,prisms,antiprism4,cube,57,4.53229+,4.5322994227632,4.532298813403,,3.79253,0.5859,True,True,False,records/ap4incub/ap4incub_n57.json
-ap4incub_n58,ap4incub,prisms,antiprism4,cube,58,4.57026+,4.5702673037342,4.570266659063,,3.81458,0.5815,True,True,False,records/ap4incub/ap4incub_n58.json
+ap4incub_n51,ap4incub,prisms,antiprism4,cube,51,4.37995+,4.3799510918586,4.379950555164,,3.65449,0.5809,True,True,False,records/ap4incub/ap4incub_n51.json
+ap4incub_n52,ap4incub,prisms,antiprism4,cube,52,4.42623+,4.4262358004699,4.426235259372,,3.67823,0.5739,True,True,False,records/ap4incub/ap4incub_n52.json
+ap4incub_n53,ap4incub,prisms,antiprism4,cube,53,4.43821+,4.4382170897961,4.438216513928,,3.70165,0.5802,True,True,True,records/ap4incub/ap4incub_n53.json
+ap4incub_n54,ap4incub,prisms,antiprism4,cube,54,4.43821+,4.4382170897961,4.438216514170,,3.72479,0.5911,True,True,False,records/ap4incub/ap4incub_n54.json
+ap4incub_n55,ap4incub,prisms,antiprism4,cube,55,4.47839+,4.4783974566194,4.478396910559,,3.74764,0.5860,True,True,False,records/ap4incub/ap4incub_n55.json
+ap4incub_n56,ap4incub,prisms,antiprism4,cube,56,4.48650+,4.4865050539093,4.486504476348,,3.77022,0.5934,True,True,False,records/ap4incub/ap4incub_n56.json
+ap4incub_n57,ap4incub,prisms,antiprism4,cube,57,4.48650+,4.4865050539093,4.486504476348,,3.79253,0.6040,True,True,False,records/ap4incub/ap4incub_n57.json
+ap4incub_n58,ap4incub,prisms,antiprism4,cube,58,4.48650+,4.4865050539093,4.486504476348,,3.81458,0.6146,True,True,False,records/ap4incub/ap4incub_n58.json
 ap4incub_n59,ap4incub,prisms,antiprism4,cube,59,4.58749+,4.587491652937,4.587491051983,,3.83638,0.5848,True,True,False,records/ap4incub/ap4incub_n59.json
 ap4incub_n60,ap4incub,prisms,antiprism4,cube,60,4.58844+,4.5884498958955,4.588449249443,,3.85793,0.5944,True,True,False,records/ap4incub/ap4incub_n60.json
 ap4incub_n61,ap4incub,prisms,antiprism4,cube,61,4.61240+,4.6124043704468,4.612403754162,,3.87925,0.5949,True,True,False,records/ap4incub/ap4incub_n61.json
@@ -3729,11 +3729,11 @@ ap4incub_n65,ap4incub,prisms,antiprism4,cube,65,4.71345+,4.7134546564464,4.71345
 ap4incub_n66,ap4incub,prisms,antiprism4,cube,66,4.76280+,4.7628051197057,4.762804477446,,3.98246,0.5846,True,True,False,records/ap4incub/ap4incub_n66.json
 ap4incub_n67,ap4incub,prisms,antiprism4,cube,67,4.77106+,4.7710674453518,4.771066782281,,4.00248,0.5904,True,True,False,records/ap4incub/ap4incub_n67.json
 ap4incub_n68,ap4incub,prisms,antiprism4,cube,68,4.79241+,4.7924164564458,4.792415788743,,4.02229,0.5912,True,True,False,records/ap4incub/ap4incub_n68.json
-ap4incub_n69,ap4incub,prisms,antiprism4,cube,69,4.84636+,4.8463610023946,4.846360326061,,4.04191,0.5801,True,True,False,records/ap4incub/ap4incub_n69.json
-ap4incub_n70,ap4incub,prisms,antiprism4,cube,70,4.86671+,4.8667162437769,4.866715565023,,4.06135,0.5812,True,True,False,records/ap4incub/ap4incub_n70.json
-ap4incub_n71,ap4incub,prisms,antiprism4,cube,71,4.89487+,4.8948705684489,4.894869886346,,4.08059,0.5794,True,True,False,records/ap4incub/ap4incub_n71.json
-ap4incub_n72,ap4incub,prisms,antiprism4,cube,72,4.90199+,4.9019966110362,4.901995928091,,4.09966,0.5850,True,True,False,records/ap4incub/ap4incub_n72.json
-ap4incub_n73,ap4incub,prisms,antiprism4,cube,73,4.93428+,4.9342842266154,4.934283571163,,4.11856,0.5815,True,True,False,records/ap4incub/ap4incub_n73.json
+ap4incub_n69,ap4incub,prisms,antiprism4,cube,69,4.83831+,4.8383140474222,4.838313435075,,4.04191,0.5830,True,True,False,records/ap4incub/ap4incub_n69.json
+ap4incub_n70,ap4incub,prisms,antiprism4,cube,70,4.86426+,4.8642635013236,4.864262903983,,4.06135,0.5820,True,True,False,records/ap4incub/ap4incub_n70.json
+ap4incub_n71,ap4incub,prisms,antiprism4,cube,71,4.86426+,4.8642635013236,4.864262903983,,4.08059,0.5904,True,True,False,records/ap4incub/ap4incub_n71.json
+ap4incub_n72,ap4incub,prisms,antiprism4,cube,72,4.87394+,4.8739471053243,4.873946488314,,4.09966,0.5951,True,True,False,records/ap4incub/ap4incub_n72.json
+ap4incub_n73,ap4incub,prisms,antiprism4,cube,73,4.87394+,4.8739471053243,4.873946488314,,4.11856,0.6034,True,True,False,records/ap4incub/ap4incub_n73.json
 ap4incub_n74,ap4incub,prisms,antiprism4,cube,74,4.94053+,4.9405318244755,4.940531241421,,4.13728,0.5872,True,True,False,records/ap4incub/ap4incub_n74.json
 ap4incub_n75,ap4incub,prisms,antiprism4,cube,75,4.98010+,4.9801013716233,4.980100679471,,4.15583,0.5811,True,True,False,records/ap4incub/ap4incub_n75.json
 ap4incub_n76,ap4incub,prisms,antiprism4,cube,76,4.99089+,4.9908962490413,4.990895530955,,4.17422,0.5850,True,True,False,records/ap4incub/ap4incub_n76.json
@@ -3811,8 +3811,8 @@ ap5inap5_n48,ap5inap5,prisms,antiprism5,antiprism5,48,4.12600+,4.1260076592504,4
 ap5inap5_n49,ap5inap5,prisms,antiprism5,antiprism5,49,4.13855+,4.1385583922984,4.138557808238,,3.65931,0.6913,True,True,False,records/ap5inap5/ap5inap5_n49.json
 ap5inap5_n50,ap5inap5,prisms,antiprism5,antiprism5,50,4.17509+,4.1750917711337,4.175091165583,,3.68403,0.6870,True,True,False,records/ap5inap5/ap5inap5_n50.json
 ap5inap5_n51,ap5inap5,prisms,antiprism5,antiprism5,51,4.19845+,4.1984528119887,4.198452225225,,3.70843,0.6891,True,True,False,records/ap5inap5/ap5inap5_n51.json
-ap5inap5_n52,ap5inap5,prisms,antiprism5,antiprism5,52,4.27639+,4.2763938417855,4.276393606671,9/2 - √5/10,3.73251,0.6649,True,True,False,records/ap5inap5/ap5inap5_n52.json
-ap5inap5_n53,ap5inap5,prisms,antiprism5,antiprism5,53,4.32228+,4.3222814873616,4.322280861825,,3.75629,0.6564,True,True,False,records/ap5inap5/ap5inap5_n53.json
+ap5inap5_n52,ap5inap5,prisms,antiprism5,antiprism5,52,4.26590+,4.2659037910085,4.265903252676,,3.73251,0.6698,True,True,False,records/ap5inap5/ap5inap5_n52.json
+ap5inap5_n53,ap5inap5,prisms,antiprism5,antiprism5,53,4.26590+,4.2659037910085,4.265903252676,,3.75629,0.6827,True,True,False,records/ap5inap5/ap5inap5_n53.json
 ap5inap5_n54,ap5inap5,prisms,antiprism5,antiprism5,54,4.32228+,4.3222814873642,4.322280861825,,3.77976,0.6687,True,True,True,records/ap5inap5/ap5inap5_n54.json
 ap5inap5_n55,ap5inap5,prisms,antiprism5,antiprism5,55,4.32228+,4.3222814873642,4.322280861826,,3.80295,0.6811,True,True,False,records/ap5inap5/ap5inap5_n55.json
 ap5inap5_n56,ap5inap5,prisms,antiprism5,antiprism5,56,4.38137+,4.3813704271927,4.381370211711,,3.82586,0.6658,True,True,False,records/ap5inap5/ap5inap5_n56.json
@@ -3877,7 +3877,7 @@ ap5incub_n15,ap5incub,prisms,antiprism5,cube,15,3.32428+,3.3242838094373,3.32428
 ap5incub_n16,ap5incub,prisms,antiprism5,cube,16,3.40260+,3.4026037484082,3.402603548408,√(8√5/5 + 8),2.93408,0.6412,True,True,False,records/ap5incub/ap5incub_n16.json
 ap5incub_n17,ap5incub,prisms,antiprism5,cube,17,3.71674+,3.7167460799797,3.716745550402,,2.99398,0.5227,True,True,False,records/ap5incub/ap5incub_n17.json
 ap5incub_n18,ap5incub,prisms,antiprism5,cube,18,3.76063+,3.7606367681971,3.760636216713,,3.05157,0.5343,True,True,False,records/ap5incub/ap5incub_n18.json
-ap5incub_n19,ap5incub,prisms,antiprism5,cube,19,3.87369+,3.8736965206119,3.873696064666,,3.10706,0.5160,True,True,False,records/ap5incub/ap5incub_n19.json
+ap5incub_n19,ap5incub,prisms,antiprism5,cube,19,3.81075+,3.8107511921742,3.810750726701,,3.10706,0.5420,True,True,False,records/ap5incub/ap5incub_n19.json
 ap5incub_n20,ap5incub,prisms,antiprism5,cube,20,3.89352+,3.8935259935578,3.893525456890,,3.16064,0.5349,True,True,False,records/ap5incub/ap5incub_n20.json
 ap5incub_n21,ap5incub,prisms,antiprism5,cube,21,3.94385+,3.9438512486028,3.943850648374,,3.21247,0.5404,True,True,False,records/ap5incub/ap5incub_n21.json
 ap5incub_n22,ap5incub,prisms,antiprism5,cube,22,3.98100+,3.9810088097417,3.981008254613,,3.26267,0.5505,True,True,False,records/ap5incub/ap5incub_n22.json
@@ -3887,17 +3887,17 @@ ap5incub_n25,ap5incub,prisms,antiprism5,cube,25,4.01444+,4.0144455695699,4.01444
 ap5incub_n26,ap5incub,prisms,antiprism5,cube,26,4.06347+,4.0634756694778,4.063475053232,,3.44950,0.6118,True,True,False,records/ap5incub/ap5incub_n26.json
 ap5incub_n27,ap5incub,prisms,antiprism5,cube,27,4.09065+,4.0906501958544,4.090649580377,,3.49317,0.6227,True,True,False,records/ap5incub/ap5incub_n27.json
 ap5incub_n28,ap5incub,prisms,antiprism5,cube,28,4.16973+,4.1697344419046,4.169733850156,,3.53578,0.6097,True,True,False,records/ap5incub/ap5incub_n28.json
-ap5incub_n29,ap5incub,prisms,antiprism5,cube,29,4.27616+,4.2761663672352,4.276165783410,,3.57738,0.5855,True,True,False,records/ap5incub/ap5incub_n29.json
-ap5incub_n30,ap5incub,prisms,antiprism5,cube,30,4.32928+,4.3292890352725,4.329288434432,,3.61803,0.5837,True,True,False,records/ap5incub/ap5incub_n30.json
+ap5incub_n29,ap5incub,prisms,antiprism5,cube,29,4.25325+,4.2532547162442,4.253254122446,,3.57738,0.5950,True,True,False,records/ap5incub/ap5incub_n29.json
+ap5incub_n30,ap5incub,prisms,antiprism5,cube,30,4.25325+,4.2532547165606,4.253254122762,,3.61803,0.6155,True,True,False,records/ap5incub/ap5incub_n30.json
 ap5incub_n31,ap5incub,prisms,antiprism5,cube,31,4.36108+,4.3610864708415,4.361085872071,,3.65780,0.5900,True,True,False,records/ap5incub/ap5incub_n31.json
 ap5incub_n32,ap5incub,prisms,antiprism5,cube,32,4.45376+,4.4537616098019,4.453761102443,,3.69671,0.5718,True,True,False,records/ap5incub/ap5incub_n32.json
 ap5incub_n33,ap5incub,prisms,antiprism5,cube,33,4.53456+,4.5345685548764,4.534567884522,(√15 + 3√3)/2,3.73482,0.5587,True,True,False,records/ap5incub/ap5incub_n33.json
 ap5incub_n34,ap5incub,prisms,antiprism5,cube,34,4.55093+,4.5509338863306,4.550933276182,,3.77218,0.5695,True,True,False,records/ap5incub/ap5incub_n34.json
 ap5incub_n35,ap5incub,prisms,antiprism5,cube,35,4.55093+,4.5509338863306,4.550933276182,,3.80880,0.5862,True,True,False,records/ap5incub/ap5incub_n35.json
 ap5incub_n36,ap5incub,prisms,antiprism5,cube,36,4.55093+,4.5509338863306,4.550933276182,,3.84473,0.6030,True,True,False,records/ap5incub/ap5incub_n36.json
-ap5incub_n37,ap5incub,prisms,antiprism5,cube,37,4.67940+,4.6794002799866,4.679399629889,,3.88001,0.5701,True,True,False,records/ap5incub/ap5incub_n37.json
-ap5incub_n38,ap5incub,prisms,antiprism5,cube,38,4.68266+,4.6826669129008,4.682666262419,,3.91465,0.5843,True,True,False,records/ap5incub/ap5incub_n38.json
-ap5incub_n39,ap5incub,prisms,antiprism5,cube,39,4.72733+,4.7273389949116,4.727338554100,,3.94870,0.5828,True,True,False,records/ap5incub/ap5incub_n39.json
+ap5incub_n37,ap5incub,prisms,antiprism5,cube,37,4.56296+,4.5629682220824,4.562967610280,,3.88001,0.6148,True,True,False,records/ap5incub/ap5incub_n37.json
+ap5incub_n38,ap5incub,prisms,antiprism5,cube,38,4.56820+,4.5682038981814,4.568203360526,,3.91465,0.6293,True,True,False,records/ap5incub/ap5incub_n38.json
+ap5incub_n39,ap5incub,prisms,antiprism5,cube,39,4.56820+,4.5682038981814,4.568203360526,,3.94870,0.6458,True,True,False,records/ap5incub/ap5incub_n39.json
 ap5incub_n40,ap5incub,prisms,antiprism5,cube,40,4.73164+,4.7316417601061,4.731641235912,,3.98216,0.5961,True,True,False,records/ap5incub/ap5incub_n40.json
 ap5incub_n41,ap5incub,prisms,antiprism5,cube,41,4.77527+,4.7752710541405,4.775270437513,,4.01507,0.5944,True,True,False,records/ap5incub/ap5incub_n41.json
 ap5incub_n42,ap5incub,prisms,antiprism5,cube,42,4.77844+,4.7784453529176,4.778444691177,,4.04745,0.6077,True,True,False,records/ap5incub/ap5incub_n42.json
@@ -3929,8 +3929,8 @@ ap5incub_n67,ap5incub,prisms,antiprism5,cube,67,5.52211+,5.5221196830893,5.52211
 ap5incub_n68,ap5incub,prisms,antiprism5,cube,68,5.54535+,5.545358965364,5.545358250827,,4.75264,0.6295,True,True,False,records/ap5incub/ap5incub_n68.json
 ap5incub_n69,ap5incub,prisms,antiprism5,cube,69,5.54724+,5.5472423944936,5.547241656655,,4.77583,0.6381,True,True,False,records/ap5incub/ap5incub_n69.json
 ap5incub_n70,ap5incub,prisms,antiprism5,cube,70,5.55820+,5.5582053434629,5.558204600582,,4.79879,0.6436,True,True,False,records/ap5incub/ap5incub_n70.json
-ap5incub_n71,ap5incub,prisms,antiprism5,cube,71,5.60046+,5.6004633451112,5.600462630263,,4.82153,0.6381,True,True,False,records/ap5incub/ap5incub_n71.json
-ap5incub_n72,ap5incub,prisms,antiprism5,cube,72,5.62974+,5.6297470973405,5.629746389823,,4.84406,0.6370,True,True,False,records/ap5incub/ap5incub_n72.json
+ap5incub_n71,ap5incub,prisms,antiprism5,cube,71,5.59140+,5.5914027259436,5.591402017588,,4.82153,0.6412,True,True,False,records/ap5incub/ap5incub_n71.json
+ap5incub_n72,ap5incub,prisms,antiprism5,cube,72,5.59140+,5.5914027259436,5.591402017588,,4.84406,0.6502,True,True,False,records/ap5incub/ap5incub_n72.json
 ap5incub_n73,ap5incub,prisms,antiprism5,cube,73,5.63657+,5.6365783738541,5.636577861127,,4.86639,0.6435,True,True,False,records/ap5incub/ap5incub_n73.json
 ap5incub_n74,ap5incub,prisms,antiprism5,cube,74,5.65773+,5.6577326219971,5.657731857793,,4.88851,0.6451,True,True,False,records/ap5incub/ap5incub_n74.json
 ap5incub_n75,ap5incub,prisms,antiprism5,cube,75,5.67109+,5.6710906562318,5.671090152643,,4.91043,0.6492,True,True,False,records/ap5incub/ap5incub_n75.json
@@ -3944,10 +3944,10 @@ ap5incub_n82,ap5incub,prisms,antiprism5,cube,82,5.81170+,5.811704329771,5.811703
 ap5incub_n83,ap5incub,prisms,antiprism5,cube,83,5.84386+,5.8438678122141,5.843867142732,,5.07916,0.6566,True,True,False,records/ap5incub/ap5incub_n83.json
 ap5incub_n84,ap5incub,prisms,antiprism5,cube,84,5.84950+,5.8495098403149,5.849509341375,,5.09947,0.6625,True,True,False,records/ap5incub/ap5incub_n84.json
 ap5incub_n85,ap5incub,prisms,antiprism5,cube,85,5.86745+,5.867451240098,5.867450450499,,5.11963,0.6643,True,True,False,records/ap5incub/ap5incub_n85.json
-ap5incub_n86,ap5incub,prisms,antiprism5,cube,86,5.96309+,5.9630913892966,5.963090588293,,5.13963,0.6403,True,True,False,records/ap5incub/ap5incub_n86.json
-ap5incub_n87,ap5incub,prisms,antiprism5,cube,87,5.96529+,5.9652934151621,5.965292674336,,5.15947,0.6470,True,True,False,records/ap5incub/ap5incub_n87.json
-ap5incub_n88,ap5incub,prisms,antiprism5,cube,88,5.99091+,5.9909194461213,5.990918744180,,5.17917,0.6461,True,True,False,records/ap5incub/ap5incub_n88.json
-ap5incub_n89,ap5incub,prisms,antiprism5,cube,89,6.02163+,6.0216384338149,6.021637892728,,5.19871,0.6435,True,True,False,records/ap5incub/ap5incub_n89.json
+ap5incub_n86,ap5incub,prisms,antiprism5,cube,86,5.95817+,5.9581720973259,5.958171416954,,5.13963,0.6419,True,True,False,records/ap5incub/ap5incub_n86.json
+ap5incub_n87,ap5incub,prisms,antiprism5,cube,87,5.95817+,5.9581720973259,5.958171416954,,5.15947,0.6493,True,True,False,records/ap5incub/ap5incub_n87.json
+ap5incub_n88,ap5incub,prisms,antiprism5,cube,88,5.95817+,5.958172097326,5.958171416954,,5.17917,0.6568,True,True,False,records/ap5incub/ap5incub_n88.json
+ap5incub_n89,ap5incub,prisms,antiprism5,cube,89,6.01614+,6.0161476824314,6.016146996638,,5.19871,0.6453,True,True,False,records/ap5incub/ap5incub_n89.json
 ap5incub_n90,ap5incub,prisms,antiprism5,cube,90,6.02551+,6.0255146327089,6.025513852782,,5.21811,0.6495,True,True,False,records/ap5incub/ap5incub_n90.json
 ap5incub_n91,ap5incub,prisms,antiprism5,cube,91,6.03110+,6.0311027954798,6.031102169382,,5.23736,0.6549,True,True,False,records/ap5incub/ap5incub_n91.json
 ap5incub_n92,ap5incub,prisms,antiprism5,cube,92,6.05012+,6.0501215819372,6.050120771497,,5.25648,0.6558,True,True,False,records/ap5incub/ap5incub_n92.json
@@ -3981,7 +3981,7 @@ ap6inap6_n20,ap6inap6,prisms,antiprism6,antiprism6,20,3.13397+,3.1339750918532,3
 ap6inap6_n21,ap6inap6,prisms,antiprism6,antiprism6,21,3.13397+,3.1339750991605,3.133974869060,4 - √3/2,2.75892,0.6822,True,True,False,records/ap6inap6/ap6inap6_n21.json
 ap6inap6_n22,ap6inap6,prisms,antiprism6,antiprism6,22,3.31382+,3.3138252328194,3.313824698672,,2.80204,0.6046,True,True,False,records/ap6inap6/ap6inap6_n22.json
 ap6inap6_n23,ap6inap6,prisms,antiprism6,antiprism6,23,3.40863+,3.408630717067,3.408630161813,,2.84387,0.5807,True,True,False,records/ap6inap6/ap6inap6_n23.json
-ap6inap6_n24,ap6inap6,prisms,antiprism6,antiprism6,24,3.46500+,3.4650000022442,3.464999469260,,2.88450,0.5769,True,True,False,records/ap6inap6/ap6inap6_n24.json
+ap6inap6_n24,ap6inap6,prisms,antiprism6,antiprism6,24,3.42231+,3.4223181653136,3.422317768391,,2.88450,0.5988,True,True,False,records/ap6inap6/ap6inap6_n24.json
 ap6inap6_n25,ap6inap6,prisms,antiprism6,antiprism6,25,3.49771+,3.4977187707203,3.497718311379,,2.92402,0.5842,True,True,False,records/ap6inap6/ap6inap6_n25.json
 ap6inap6_n26,ap6inap6,prisms,antiprism6,antiprism6,26,3.60263+,3.6026306910691,3.602630123010,,2.96250,0.5561,True,True,False,records/ap6inap6/ap6inap6_n26.json
 ap6inap6_n27,ap6inap6,prisms,antiprism6,antiprism6,27,3.67158+,3.6715895950995,3.671589010576,,3.00000,0.5455,True,True,False,records/ap6inap6/ap6inap6_n27.json
@@ -4004,10 +4004,10 @@ ap6inap6_n43,ap6inap6,prisms,antiprism6,antiprism6,43,4.00747+,4.0074738160788,4
 ap6inap6_n44,ap6inap6,prisms,antiprism6,antiprism6,44,4.02575+,4.0257509625769,4.025750472319,,3.53035,0.6744,True,True,False,records/ap6inap6/ap6inap6_n44.json
 ap6inap6_n45,ap6inap6,prisms,antiprism6,antiprism6,45,4.05622+,4.0562241072141,4.056223518106,,3.55689,0.6743,True,True,False,records/ap6inap6/ap6inap6_n45.json
 ap6inap6_n46,ap6inap6,prisms,antiprism6,antiprism6,46,4.06096+,4.0609623356036,4.060961943092,,3.58305,0.6869,True,True,False,records/ap6inap6/ap6inap6_n46.json
-ap6inap6_n47,ap6inap6,prisms,antiprism6,antiprism6,47,4.14479+,4.1447990122352,4.144798778478,,3.60883,0.6601,True,True,False,records/ap6inap6/ap6inap6_n47.json
+ap6inap6_n47,ap6inap6,prisms,antiprism6,antiprism6,47,4.08897+,4.0889740030126,4.088973559353,,3.60883,0.6875,True,True,False,records/ap6inap6/ap6inap6_n47.json
 ap6inap6_n48,ap6inap6,prisms,antiprism6,antiprism6,48,4.14479+,4.1447990122352,4.144798778485,,3.63424,0.6741,True,True,False,records/ap6inap6/ap6inap6_n48.json
-ap6inap6_n49,ap6inap6,prisms,antiprism6,antiprism6,49,4.30159+,4.3015972826904,4.301597048936,109√3/1687 + 7068/1687,3.65931,0.6156,True,True,False,records/ap6inap6/ap6inap6_n49.json
-ap6inap6_n50,ap6inap6,prisms,antiprism6,antiprism6,50,4.31836+,4.3183602159975,4.318359982249,,3.68403,0.6209,True,True,False,records/ap6inap6/ap6inap6_n50.json
+ap6inap6_n49,ap6inap6,prisms,antiprism6,antiprism6,49,4.30122+,4.3012292679019,4.301228808825,,3.65931,0.6158,True,True,False,records/ap6inap6/ap6inap6_n49.json
+ap6inap6_n50,ap6inap6,prisms,antiprism6,antiprism6,50,4.30122+,4.3012292679019,4.301228808825,,3.68403,0.6283,True,True,False,records/ap6inap6/ap6inap6_n50.json
 ap6inap6_n51,ap6inap6,prisms,antiprism6,antiprism6,51,4.35002+,4.3500232365453,4.350023002796,,3.70843,0.6196,True,True,False,records/ap6inap6/ap6inap6_n51.json
 ap6inap6_n52,ap6inap6,prisms,antiprism6,antiprism6,52,4.36600+,4.3660023872619,4.366002153512,,3.73251,0.6248,True,True,False,records/ap6inap6/ap6inap6_n52.json
 ap6inap6_n53,ap6inap6,prisms,antiprism6,antiprism6,53,4.38878+,4.3887862278061,4.388785995612,2768√3/5001 + 5718/1667,3.75629,0.6270,True,True,False,records/ap6inap6/ap6inap6_n53.json
@@ -4017,16 +4017,16 @@ ap6inap6_n56,ap6inap6,prisms,antiprism6,antiprism6,56,4.43396+,4.4339666860568,4
 ap6inap6_n57,ap6inap6,prisms,antiprism6,antiprism6,57,4.53673+,4.5367384326213,4.536737782738,,3.84850,0.6104,True,True,False,records/ap6inap6/ap6inap6_n57.json
 ap6inap6_n58,ap6inap6,prisms,antiprism6,antiprism6,58,4.57658+,4.5765805051122,4.576579909868,,3.87088,0.6051,True,True,False,records/ap6inap6/ap6inap6_n58.json
 ap6inap6_n59,ap6inap6,prisms,antiprism6,antiprism6,59,4.63073+,4.6307373848989,4.630736671542,,3.89300,0.5942,True,True,False,records/ap6inap6/ap6inap6_n59.json
-ap6inap6_n60,ap6inap6,prisms,antiprism6,antiprism6,60,4.67901+,4.6790133530813,4.679012640980,,3.91487,0.5857,True,True,False,records/ap6inap6/ap6inap6_n60.json
-ap6inap6_n61,ap6inap6,prisms,antiprism6,antiprism6,61,4.71393+,4.7139357210684,4.713935209123,,3.93650,0.5823,True,True,False,records/ap6inap6/ap6inap6_n61.json
-ap6inap6_n62,ap6inap6,prisms,antiprism6,antiprism6,62,4.72780+,4.7278056691415,4.727804979272,,3.95789,0.5867,True,True,False,records/ap6inap6/ap6inap6_n62.json
+ap6inap6_n60,ap6inap6,prisms,antiprism6,antiprism6,60,4.66405+,4.6640556242645,4.664055140086,,3.91487,0.5914,True,True,False,records/ap6inap6/ap6inap6_n60.json
+ap6inap6_n61,ap6inap6,prisms,antiprism6,antiprism6,61,4.66405+,4.6640556242645,4.664055140086,,3.93650,0.6012,True,True,False,records/ap6inap6/ap6inap6_n61.json
+ap6inap6_n62,ap6inap6,prisms,antiprism6,antiprism6,62,4.71813+,4.7181310377663,4.718130550136,,3.95789,0.5903,True,True,False,records/ap6inap6/ap6inap6_n62.json
 ap6inap6_n63,ap6inap6,prisms,antiprism6,antiprism6,63,4.74802+,4.7480229663567,4.748022236137,,3.97906,0.5886,True,True,False,records/ap6inap6/ap6inap6_n63.json
 ap6inap6_n64,ap6inap6,prisms,antiprism6,antiprism6,64,4.76516+,4.7651614918845,4.765160965375,,4.00000,0.5915,True,True,False,records/ap6inap6/ap6inap6_n64.json
 ap6inap6_n65,ap6inap6,prisms,antiprism6,antiprism6,65,4.77622+,4.7762201675186,4.776219438238,,4.02073,0.5966,True,True,False,records/ap6inap6/ap6inap6_n65.json
-ap6inap6_n66,ap6inap6,prisms,antiprism6,antiprism6,66,4.82231+,4.8223103831171,4.822309753511,,4.04124,0.5885,True,True,False,records/ap6inap6/ap6inap6_n66.json
-ap6inap6_n67,ap6inap6,prisms,antiprism6,antiprism6,67,4.88424+,4.8842448451027,4.884244433110,,4.06155,0.5750,True,True,False,records/ap6inap6/ap6inap6_n67.json
-ap6inap6_n68,ap6inap6,prisms,antiprism6,antiprism6,68,4.93100+,4.9310080240842,4.931007399757,,4.08166,0.5672,True,True,False,records/ap6inap6/ap6inap6_n68.json
-ap6inap6_n69,ap6inap6,prisms,antiprism6,antiprism6,69,4.93363+,4.9336313367186,4.933630594000,,4.10157,0.5746,True,True,False,records/ap6inap6/ap6inap6_n69.json
+ap6inap6_n66,ap6inap6,prisms,antiprism6,antiprism6,66,4.80133+,4.8013338753167,4.801333381702,,4.04124,0.5963,True,True,False,records/ap6inap6/ap6inap6_n66.json
+ap6inap6_n67,ap6inap6,prisms,antiprism6,antiprism6,67,4.80133+,4.8013338753167,4.801333381702,,4.06155,0.6053,True,True,False,records/ap6inap6/ap6inap6_n67.json
+ap6inap6_n68,ap6inap6,prisms,antiprism6,antiprism6,68,4.80133+,4.8013338753167,4.801333381702,,4.08166,0.6144,True,True,False,records/ap6inap6/ap6inap6_n68.json
+ap6inap6_n69,ap6inap6,prisms,antiprism6,antiprism6,69,4.80133+,4.8013338753167,4.801333381702,,4.10157,0.6234,True,True,False,records/ap6inap6/ap6inap6_n69.json
 ap6inap6_n70,ap6inap6,prisms,antiprism6,antiprism6,70,4.96321+,4.9632129422878,4.963212203083,,4.12129,0.5725,True,True,False,records/ap6inap6/ap6inap6_n70.json
 ap6inap6_n71,ap6inap6,prisms,antiprism6,antiprism6,71,4.97784+,4.9778466673936,4.977846208579,,4.14082,0.5756,True,True,False,records/ap6inap6/ap6inap6_n71.json
 ap6inap6_n72,ap6inap6,prisms,antiprism6,antiprism6,72,4.98385+,4.9838558512777,4.983855333137,,4.16017,0.5816,True,True,False,records/ap6inap6/ap6inap6_n72.json
@@ -4177,16 +4177,16 @@ ap8inap8_n18,ap8inap8,prisms,antiprism8,antiprism8,18,3.07103+,3.0710333770377,3
 ap8inap8_n19,ap8inap8,prisms,antiprism8,antiprism8,19,3.07612+,3.0761209613734,3.076120744076,4 - √(√2 + 2)/2,2.66840,0.6527,True,True,False,records/ap8inap8/ap8inap8_n19.json
 ap8inap8_n20,ap8inap8,prisms,antiprism8,antiprism8,20,3.07775+,3.0777591560648,3.077758929277,(-4√2 - 2√(26 - 17√2))/7 + 30/7,2.71442,0.6860,True,True,False,records/ap8inap8/ap8inap8_n20.json
 ap8inap8_n21,ap8inap8,prisms,antiprism8,antiprism8,21,3.07888+,3.0788821503802,3.078881918536,(-4062√2 + √(34477924 - 22034638√2))/2111 + 10423/2111,2.75892,0.7195,True,True,False,records/ap8inap8/ap8inap8_n21.json
-ap8inap8_n22,ap8inap8,prisms,antiprism8,antiprism8,22,3.33377+,3.3337708506941,3.333770617054,-7√2/4 - 1/2 + √(14√2 + 20),2.80204,0.5938,True,True,False,records/ap8inap8/ap8inap8_n22.json
-ap8inap8_n23,ap8inap8,prisms,antiprism8,antiprism8,23,3.38116+,3.381164376612,3.381164144133,,2.84387,0.5950,True,True,False,records/ap8inap8/ap8inap8_n23.json
+ap8inap8_n22,ap8inap8,prisms,antiprism8,antiprism8,22,3.33165+,3.3316593731208,3.331658984176,,2.80204,0.5949,True,True,False,records/ap8inap8/ap8inap8_n22.json
+ap8inap8_n23,ap8inap8,prisms,antiprism8,antiprism8,23,3.33165+,3.3316593735533,3.331658984176,,2.84387,0.6219,True,True,False,records/ap8inap8/ap8inap8_n23.json
 ap8inap8_n24,ap8inap8,prisms,antiprism8,antiprism8,24,3.38116+,3.381164376612,3.381164144134,,2.88450,0.6209,True,True,False,records/ap8inap8/ap8inap8_n24.json
 ap8inap8_n25,ap8inap8,prisms,antiprism8,antiprism8,25,3.60027+,3.6002704386798,3.600270206941,(-5882√2 + √(683905268 - 483577586√2))/5921 + 29483/5921,2.92402,0.5357,True,True,False,records/ap8inap8/ap8inap8_n25.json
-ap8inap8_n26,ap8inap8,prisms,antiprism8,antiprism8,26,3.66558+,3.6655871823958,3.665586633594,,2.96250,0.5279,True,True,False,records/ap8inap8/ap8inap8_n26.json
-ap8inap8_n27,ap8inap8,prisms,antiprism8,antiprism8,27,3.71853+,3.7185353619775,3.718535129431,,3.00000,0.5251,True,True,False,records/ap8inap8/ap8inap8_n27.json
+ap8inap8_n26,ap8inap8,prisms,antiprism8,antiprism8,26,3.62235+,3.6223557601558,3.622355354516,,2.96250,0.5470,True,True,False,records/ap8inap8/ap8inap8_n26.json
+ap8inap8_n27,ap8inap8,prisms,antiprism8,antiprism8,27,3.62235+,3.6223557601558,3.622355354516,,3.00000,0.5681,True,True,False,records/ap8inap8/ap8inap8_n27.json
 ap8inap8_n28,ap8inap8,prisms,antiprism8,antiprism8,28,3.74076+,3.7407609412137,3.740760431038,,3.03659,0.5349,True,True,False,records/ap8inap8/ap8inap8_n28.json
-ap8inap8_n29,ap8inap8,prisms,antiprism8,antiprism8,29,3.87094+,3.8709406880491,3.870940215220,,3.07232,0.5000,True,True,False,records/ap8inap8/ap8inap8_n29.json
-ap8inap8_n30,ap8inap8,prisms,antiprism8,antiprism8,30,3.87559+,3.8755937899499,3.875593418939,,3.10723,0.5154,True,True,False,records/ap8inap8/ap8inap8_n30.json
-ap8inap8_n31,ap8inap8,prisms,antiprism8,antiprism8,31,3.93709+,3.9370922939903,3.937091710016,,3.14138,0.5080,True,True,False,records/ap8inap8/ap8inap8_n31.json
+ap8inap8_n29,ap8inap8,prisms,antiprism8,antiprism8,29,3.76760+,3.7676037186944,3.767603294549,,3.07232,0.5423,True,True,False,records/ap8inap8/ap8inap8_n29.json
+ap8inap8_n30,ap8inap8,prisms,antiprism8,antiprism8,30,3.83946+,3.839461985841,3.839461608203,,3.10723,0.5300,True,True,False,records/ap8inap8/ap8inap8_n30.json
+ap8inap8_n31,ap8inap8,prisms,antiprism8,antiprism8,31,3.83946+,3.8394619910857,3.839461608203,,3.14138,0.5477,True,True,False,records/ap8inap8/ap8inap8_n31.json
 ap8inap8_n32,ap8inap8,prisms,antiprism8,antiprism8,32,3.94093+,3.9409397492307,3.940939393108,,3.17480,0.5228,True,True,False,records/ap8inap8/ap8inap8_n32.json
 ap8inap8_n33,ap8inap8,prisms,antiprism8,antiprism8,33,3.97911+,3.979111048622,3.979110363412,1 + (10 - 7√2)^(1/4)√(2^(1/4) + 2^(3/4) + 7√2 + 10)·(-13√(7√2 + 10) - 2^(3/4)√(7√2 + 10) + 7·2^(1/4) + 3·2^(1/4)√(7√2 + 10) + 9√2√(7√2 + 10))/14,3.20753,0.5238,True,True,False,records/ap8inap8/ap8inap8_n33.json
 ap8inap8_n34,ap8inap8,prisms,antiprism8,antiprism8,34,4.00000+,4.0000005811965,4.000000000000,4,3.23961,0.5312,True,True,False,records/ap8inap8/ap8inap8_n34.json
@@ -4201,7 +4201,7 @@ ap8inap8_n42,ap8inap8,prisms,antiprism8,antiprism8,42,4.01097+,4.0109728505127,4
 ap8inap8_n43,ap8inap8,prisms,antiprism8,antiprism8,43,4.01097+,4.0109728505127,4.010972497503,,3.50340,0.6664,True,True,False,records/ap8inap8/ap8inap8_n43.json
 ap8inap8_n44,ap8inap8,prisms,antiprism8,antiprism8,44,4.01097+,4.0109728505127,4.010972497503,,3.53035,0.6819,True,True,False,records/ap8inap8/ap8inap8_n44.json
 ap8inap8_n45,ap8inap8,prisms,antiprism8,antiprism8,45,4.01097+,4.0109728505127,4.010972497503,,3.55689,0.6974,True,True,False,records/ap8inap8/ap8inap8_n45.json
-ap8inap8_n46,ap8inap8,prisms,antiprism8,antiprism8,46,4.07219+,4.0721948338208,4.072194358907,,3.58305,0.6812,True,True,False,records/ap8inap8/ap8inap8_n46.json
+ap8inap8_n46,ap8inap8,prisms,antiprism8,antiprism8,46,4.05105+,4.0510508088793,4.051050369415,,3.58305,0.6919,True,True,False,records/ap8inap8/ap8inap8_n46.json
 ap8inap8_n47,ap8inap8,prisms,antiprism8,antiprism8,47,4.09503+,4.0950340855005,4.095033508165,,3.60883,0.6844,True,True,False,records/ap8inap8/ap8inap8_n47.json
 ap8inap8_n48,ap8inap8,prisms,antiprism8,antiprism8,48,4.11309+,4.1130964000081,4.113096076322,,3.63424,0.6898,True,True,False,records/ap8inap8/ap8inap8_n48.json
 ap8inap8_n49,ap8inap8,prisms,antiprism8,antiprism8,49,4.14647+,4.1464735202258,4.146472950451,,3.65931,0.6873,True,True,False,records/ap8inap8/ap8inap8_n49.json
@@ -4271,7 +4271,7 @@ ap8incub_n13,ap8incub,prisms,antiprism8,cube,13,4.65924+,4.6592485800144,4.65924
 ap8incub_n14,ap8incub,prisms,antiprism8,cube,14,4.65924+,4.6592485800144,4.659248380014,,3.90945,0.5907,True,True,False,records/ap8incub/ap8incub_n14.json
 ap8incub_n15,ap8incub,prisms,antiprism8,cube,15,4.93930+,4.939309945601,4.939309274402,,4.00040,0.5313,True,True,False,records/ap8incub/ap8incub_n15.json
 ap8incub_n16,ap8incub,prisms,antiprism8,cube,16,4.95722+,4.9572245001204,4.957223824961,,4.08740,0.5606,True,True,False,records/ap8incub/ap8incub_n16.json
-ap8incub_n17,ap8incub,prisms,antiprism8,cube,17,5.06700+,5.0670062492023,5.067005463116,,4.17083,0.5577,True,True,False,records/ap8incub/ap8incub_n17.json
+ap8incub_n17,ap8incub,prisms,antiprism8,cube,17,5.05128+,5.0512851734651,5.051284623010,,4.17083,0.5629,True,True,False,records/ap8incub/ap8incub_n17.json
 ap8incub_n18,ap8incub,prisms,antiprism8,cube,18,5.12366+,5.1236666449769,5.123666162692,,4.25106,0.5711,True,True,False,records/ap8incub/ap8incub_n18.json
 ap8incub_n19,ap8incub,prisms,antiprism8,cube,19,5.14380+,5.1438036423824,5.143803442382,,4.32837,0.5958,True,True,False,records/ap8incub/ap8incub_n19.json
 ap8incub_n20,ap8incub,prisms,antiprism8,cube,20,5.14380+,5.1438036423824,5.143803442382,,4.40301,0.6272,True,True,False,records/ap8incub/ap8incub_n20.json
@@ -4288,7 +4288,7 @@ ap8incub_n30,ap8incub,prisms,antiprism8,cube,30,5.92909+,5.9290994260964,5.92909
 ap8incub_n31,ap8incub,prisms,antiprism8,cube,31,6.00006+,6.0000606148711,6.000059817434,,5.09558,0.6125,True,True,False,records/ap8incub/ap8incub_n31.json
 ap8incub_n32,ap8incub,prisms,antiprism8,cube,32,6.00286+,6.0028684316457,6.002867662441,,5.14980,0.6314,True,True,False,records/ap8incub/ap8incub_n32.json
 ap8incub_n33,ap8incub,prisms,antiprism8,cube,33,6.00409+,6.0040985252842,6.004097727568,,5.20289,0.6507,True,True,False,records/ap8incub/ap8incub_n33.json
-ap8incub_n34,ap8incub,prisms,antiprism8,cube,34,6.16466+,6.164662001915,6.164661801915,,5.25492,0.6194,True,True,False,records/ap8incub/ap8incub_n34.json
+ap8incub_n34,ap8incub,prisms,antiprism8,cube,34,6.16114+,6.1611477417429,6.161147172042,,5.25492,0.6205,True,True,False,records/ap8incub/ap8incub_n34.json
 ap8incub_n35,ap8incub,prisms,antiprism8,cube,35,6.16466+,6.1646622158498,6.164662015850,,5.30594,0.6376,True,True,False,records/ap8incub/ap8incub_n35.json
 ap8incub_n36,ap8incub,prisms,antiprism8,cube,36,6.32830+,6.328308349673,6.328307767357,,5.35600,0.6063,True,True,False,records/ap8incub/ap8incub_n36.json
 ap8incub_n37,ap8incub,prisms,antiprism8,cube,37,6.40324+,6.4032416195048,6.403241097308,,5.40514,0.6015,True,True,False,records/ap8incub/ap8incub_n37.json
@@ -4308,9 +4308,9 @@ ap8incub_n50,ap8incub,prisms,antiprism8,cube,50,7.09274+,7.0927495148619,7.09274
 ap8incub_n51,ap8incub,prisms,antiprism8,cube,51,7.20168+,7.2016881522685,7.201687222569,,6.01538,0.5828,True,True,False,records/ap8incub/ap8incub_n51.json
 ap8incub_n52,ap8incub,prisms,antiprism8,cube,52,7.23609+,7.2360925367878,7.236092082809,,6.05445,0.5857,True,True,False,records/ap8incub/ap8incub_n52.json
 ap8incub_n53,ap8incub,prisms,antiprism8,cube,53,7.23821+,7.2382199374871,7.238218999130,,6.09301,0.5965,True,True,False,records/ap8incub/ap8incub_n53.json
-ap8incub_n54,ap8incub,prisms,antiprism8,cube,54,7.36083+,7.3608336166703,7.360832663833,,6.13109,0.5779,True,True,False,records/ap8incub/ap8incub_n54.json
-ap8incub_n55,ap8incub,prisms,antiprism8,cube,55,7.37295+,7.3729593620886,7.372958538747,,6.16871,0.5857,True,True,False,records/ap8incub/ap8incub_n55.json
-ap8incub_n56,ap8incub,prisms,antiprism8,cube,56,7.38303+,7.383036430471,7.383035472272,,6.20587,0.5939,True,True,False,records/ap8incub/ap8incub_n56.json
+ap8incub_n54,ap8incub,prisms,antiprism8,cube,54,7.24460+,7.2446005351282,7.244599891300,,6.13109,0.6061,True,True,False,records/ap8incub/ap8incub_n54.json
+ap8incub_n55,ap8incub,prisms,antiprism8,cube,55,7.27195+,7.2719501122356,7.271949465068,,6.16871,0.6104,True,True,False,records/ap8incub/ap8incub_n55.json
+ap8incub_n56,ap8incub,prisms,antiprism8,cube,56,7.27195+,7.2719501122356,7.271949465068,,6.20587,0.6215,True,True,False,records/ap8incub/ap8incub_n56.json
 ap8incub_n57,ap8incub,prisms,antiprism8,cube,57,7.38820+,7.3882051193673,7.388204640306,,6.24259,0.6032,True,True,False,records/ap8incub/ap8incub_n57.json
 ap8incub_n58,ap8incub,prisms,antiprism8,cube,58,7.39084+,7.3908402413001,7.390839282194,,6.27889,0.6131,True,True,False,records/ap8incub/ap8incub_n58.json
 ap8incub_n59,ap8incub,prisms,antiprism8,cube,59,7.39084+,7.3908402413001,7.390839282194,,6.31477,0.6237,True,True,False,records/ap8incub/ap8incub_n59.json
@@ -4376,14 +4376,14 @@ ap12inap12_n19,ap12inap12,prisms,antiprism12,antiprism12,19,3.00000+,3.000000469
 ap12inap12_n20,ap12inap12,prisms,antiprism12,antiprism12,20,3.00000+,3.0000004695857,3.000000006096,3,2.71442,0.7407,True,True,False,records/ap12inap12/ap12inap12_n20.json
 ap12inap12_n21,ap12inap12,prisms,antiprism12,antiprism12,21,3.03437+,3.0343763702317,3.034376118381,,2.75892,0.7516,True,True,False,records/ap12inap12/ap12inap12_n21.json
 ap12inap12_n22,ap12inap12,prisms,antiprism12,antiprism12,22,3.31909+,3.3190999774742,3.319099745864,(-√(849680964√2 + 1202251794) + 18141√2)/5233 + 40743/5233,2.80204,0.6017,True,True,False,records/ap12inap12/ap12inap12_n22.json
-ap12inap12_n23,ap12inap12,prisms,antiprism12,antiprism12,23,3.32621+,3.3262199347168,3.326219432089,,2.84387,0.6250,True,True,True,records/ap12inap12/ap12inap12_n23.json
+ap12inap12_n23,ap12inap12,prisms,antiprism12,antiprism12,23,3.32082+,3.3208244953802,3.320824105117,,2.84387,0.6280,True,True,False,records/ap12inap12/ap12inap12_n23.json
 ap12inap12_n24,ap12inap12,prisms,antiprism12,antiprism12,24,3.32621+,3.3262199347168,3.326219432089,,2.88450,0.6522,True,True,False,records/ap12inap12/ap12inap12_n24.json
-ap12inap12_n25,ap12inap12,prisms,antiprism12,antiprism12,25,3.65433+,3.6543391874782,3.654338955870,,2.92402,0.5123,True,True,False,records/ap12inap12/ap12inap12_n25.json
+ap12inap12_n25,ap12inap12,prisms,antiprism12,antiprism12,25,3.51259+,3.5125932581165,3.512592856981,,2.92402,0.5768,True,True,False,records/ap12inap12/ap12inap12_n25.json
 ap12inap12_n26,ap12inap12,prisms,antiprism12,antiprism12,26,3.69264+,3.6926438891649,3.692643657556,,2.96250,0.5164,True,True,True,records/ap12inap12/ap12inap12_n26.json
 ap12inap12_n27,ap12inap12,prisms,antiprism12,antiprism12,27,3.69264+,3.6926438891649,3.692643657558,,3.00000,0.5362,True,True,False,records/ap12inap12/ap12inap12_n27.json
-ap12inap12_n28,ap12inap12,prisms,antiprism12,antiprism12,28,3.84291+,3.8429146131897,3.842914381580,,3.03659,0.4934,True,True,False,records/ap12inap12/ap12inap12_n28.json
-ap12inap12_n29,ap12inap12,prisms,antiprism12,antiprism12,29,3.89503+,3.8950394060633,3.895039174455,,3.07232,0.4908,True,True,True,records/ap12inap12/ap12inap12_n29.json
-ap12inap12_n30,ap12inap12,prisms,antiprism12,antiprism12,30,3.89503+,3.8950394060633,3.895039174457,,3.10723,0.5077,True,True,False,records/ap12inap12/ap12inap12_n30.json
+ap12inap12_n28,ap12inap12,prisms,antiprism12,antiprism12,28,3.75986+,3.7598605232987,3.759860102876,,3.03659,0.5268,True,True,False,records/ap12inap12/ap12inap12_n28.json
+ap12inap12_n29,ap12inap12,prisms,antiprism12,antiprism12,29,3.86216+,3.8621684148049,3.862167986906,,3.07232,0.5034,True,True,False,records/ap12inap12/ap12inap12_n29.json
+ap12inap12_n30,ap12inap12,prisms,antiprism12,antiprism12,30,3.86216+,3.8621684148049,3.862167986906,,3.10723,0.5207,True,True,False,records/ap12inap12/ap12inap12_n30.json
 ap12inap12_n31,ap12inap12,prisms,antiprism12,antiprism12,31,4.00000+,4.0000005790264,4.000000000000,4,3.14138,0.4844,True,True,False,records/ap12inap12/ap12inap12_n31.json
 ap12inap12_n32,ap12inap12,prisms,antiprism12,antiprism12,32,4.00000+,4.0000005790264,4.000000000000,4,3.17480,0.5000,True,True,False,records/ap12inap12/ap12inap12_n32.json
 ap12inap12_n33,ap12inap12,prisms,antiprism12,antiprism12,33,4.00000+,4.0000005790264,4.000000000000,4,3.20753,0.5156,True,True,False,records/ap12inap12/ap12inap12_n33.json
@@ -4403,7 +4403,7 @@ ap12inap12_n46,ap12inap12,prisms,antiprism12,antiprism12,46,4.04377+,4.043770403
 ap12inap12_n47,ap12inap12,prisms,antiprism12,antiprism12,47,4.05302+,4.0530280945649,4.053027517472,,3.60883,0.7059,True,True,False,records/ap12inap12/ap12inap12_n47.json
 ap12inap12_n48,ap12inap12,prisms,antiprism12,antiprism12,48,4.07899+,4.0789923564923,4.078992127296,(-2913√3 - √(2549160√3 + 10830026))/7406 + 39159/7406,3.63424,0.7073,True,True,False,records/ap12inap12/ap12inap12_n48.json
 ap12inap12_n49,ap12inap12,prisms,antiprism12,antiprism12,49,4.15848+,4.1584820413256,4.158481377276,,3.65931,0.6814,True,True,False,records/ap12inap12/ap12inap12_n49.json
-ap12inap12_n50,ap12inap12,prisms,antiprism12,antiprism12,50,4.26050+,4.2605069478818,4.260506716272,,3.68403,0.6465,True,True,False,records/ap12inap12/ap12inap12_n50.json
+ap12inap12_n50,ap12inap12,prisms,antiprism12,antiprism12,50,4.23898+,4.2389884551146,4.238988000255,,3.68403,0.6564,True,True,False,records/ap12inap12/ap12inap12_n50.json
 ap12inap12_n51,ap12inap12,prisms,antiprism12,antiprism12,51,4.26308+,4.2630871661494,4.263086934541,,3.70843,0.6583,True,True,False,records/ap12inap12/ap12inap12_n51.json
 ap12inap12_n52,ap12inap12,prisms,antiprism12,antiprism12,52,4.29436+,4.2943612595092,4.294361027901,,3.73251,0.6566,True,True,False,records/ap12inap12/ap12inap12_n52.json
 ap12inap12_n53,ap12inap12,prisms,antiprism12,antiprism12,53,4.30388+,4.3038801559291,4.303879851575,,3.75629,0.6648,True,True,False,records/ap12inap12/ap12inap12_n53.json
@@ -4416,7 +4416,7 @@ ap12inap12_n59,ap12inap12,prisms,antiprism12,antiprism12,59,4.55482+,4.554820961
 ap12inap12_n60,ap12inap12,prisms,antiprism12,antiprism12,60,4.57715+,4.5771595174887,4.577159285882,,3.91487,0.6257,True,True,False,records/ap12inap12/ap12inap12_n60.json
 ap12inap12_n61,ap12inap12,prisms,antiprism12,antiprism12,61,4.60174+,4.6017488204954,4.601748104024,,3.93650,0.6260,True,True,False,records/ap12inap12/ap12inap12_n61.json
 ap12inap12_n62,ap12inap12,prisms,antiprism12,antiprism12,62,4.62866+,4.6286656967877,4.628664991907,,3.95789,0.6252,True,True,False,records/ap12inap12/ap12inap12_n62.json
-ap12inap12_n63,ap12inap12,prisms,antiprism12,antiprism12,63,4.67005+,4.6700557947223,4.670055067126,,3.97906,0.6185,True,True,False,records/ap12inap12/ap12inap12_n63.json
+ap12inap12_n63,ap12inap12,prisms,antiprism12,antiprism12,63,4.66670+,4.6667069308752,4.666706413842,,3.97906,0.6199,True,True,False,records/ap12inap12/ap12inap12_n63.json
 ap12inap12_n64,ap12inap12,prisms,antiprism12,antiprism12,64,4.69618+,4.6961854419374,4.696184750281,,4.00000,0.6179,True,True,False,records/ap12inap12/ap12inap12_n64.json
 ap12inap12_n65,ap12inap12,prisms,antiprism12,antiprism12,65,4.70931+,4.709314144038,4.709313596495,,4.02073,0.6224,True,True,False,records/ap12inap12/ap12inap12_n65.json
 ap12inap12_n66,ap12inap12,prisms,antiprism12,antiprism12,66,4.73089+,4.7308986651429,4.730897960804,,4.04124,0.6233,True,True,False,records/ap12inap12/ap12inap12_n66.json
@@ -4499,9 +4499,9 @@ ap12incub_n43,ap12incub,prisms,antiprism12,cube,43,8.97603+,8.9760355438501,8.97
 ap12incub_n44,ap12incub,prisms,antiprism12,cube,44,8.98238+,8.9823835565994,8.982382416391,,7.55017,0.5939,True,True,False,records/ap12incub/ap12incub_n44.json
 ap12incub_n45,ap12incub,prisms,antiprism12,cube,45,9.04699+,9.0469933111968,9.046992168386,,7.60694,0.5945,True,True,False,records/ap12incub/ap12incub_n45.json
 ap12incub_n46,ap12incub,prisms,antiprism12,cube,46,9.07803+,9.0780309564648,9.078029805178,,7.66288,0.6015,True,True,False,records/ap12incub/ap12incub_n46.json
-ap12incub_n47,ap12incub,prisms,antiprism12,cube,47,9.26444+,9.2644455025878,9.264444979952,,7.71801,0.5782,True,True,False,records/ap12incub/ap12incub_n47.json
-ap12incub_n48,ap12incub,prisms,antiprism12,cube,48,9.29241+,9.2924107976112,9.292410278414,,7.77236,0.5852,True,True,False,records/ap12incub/ap12incub_n48.json
-ap12incub_n49,ap12incub,prisms,antiprism12,cube,49,9.36052+,9.3605231676558,9.360522036934,,7.82597,0.5844,True,True,False,records/ap12incub/ap12incub_n49.json
+ap12incub_n47,ap12incub,prisms,antiprism12,cube,47,9.14524+,9.1452462559001,9.145245480459,,7.71801,0.6011,True,True,False,records/ap12incub/ap12incub_n47.json
+ap12incub_n48,ap12incub,prisms,antiprism12,cube,48,9.16090+,9.1609069782644,9.160906201735,,7.77236,0.6107,True,True,False,records/ap12incub/ap12incub_n48.json
+ap12incub_n49,ap12incub,prisms,antiprism12,cube,49,9.16090+,9.1609069782644,9.160906201735,,7.82597,0.6234,True,True,False,records/ap12incub/ap12incub_n49.json
 ap12incub_n50,ap12incub,prisms,antiprism12,cube,50,9.49872+,9.4987219298079,9.498721597556,,7.87885,0.5707,True,True,False,records/ap12incub/ap12incub_n50.json
 ap12incub_n51,ap12incub,prisms,antiprism12,cube,51,9.49872+,9.4987219298079,9.498721597556,,7.93103,0.5821,True,True,False,records/ap12incub/ap12incub_n51.json
 ap12incub_n52,ap12incub,prisms,antiprism12,cube,52,9.49872+,9.4987219298079,9.498721597556,,7.98253,0.5935,True,True,False,records/ap12incub/ap12incub_n52.json
@@ -4876,10 +4876,10 @@ pr5l15incub_n24,pr5l15incub,prisms,prism5_l15,cube,24,4.56672+,4.566726125086,4.
 pr5l15incub_n25,pr5l15incub,prisms,prism5_l15,cube,25,4.59811+,4.5981137290556,4.598113305375,,4.01076,0.6637,True,True,False,records/pr5l15incub/pr5l15incub_n25.json
 pr5l15incub_n26,pr5l15incub,prisms,prism5_l15,cube,26,4.61663+,4.6166327597383,4.616632325429,,4.06354,0.6819,True,True,False,records/pr5l15incub/pr5l15incub_n26.json
 pr5l15incub_n27,pr5l15incub,prisms,prism5_l15,cube,27,4.61663+,4.6166327597383,4.616632325431,,4.11498,0.7082,True,True,False,records/pr5l15incub/pr5l15incub_n27.json
-pr5l15incub_n28,pr5l15incub,prisms,prism5_l15,cube,28,4.98912+,4.9891203959511,4.989119938005,,4.16517,0.5819,True,True,False,records/pr5l15incub/pr5l15incub_n28.json
-pr5l15incub_n29,pr5l15incub,prisms,prism5_l15,cube,29,5.07539+,5.0753914929149,5.075391024166,,4.21418,0.5724,True,True,False,records/pr5l15incub/pr5l15incub_n29.json
+pr5l15incub_n28,pr5l15incub,prisms,prism5_l15,cube,28,4.92165+,4.921655601651,4.921655241714,,4.16517,0.6061,True,True,False,records/pr5l15incub/pr5l15incub_n28.json
+pr5l15incub_n29,pr5l15incub,prisms,prism5_l15,cube,29,4.92165+,4.921655601651,4.921655241714,,4.21418,0.6278,True,True,False,records/pr5l15incub/pr5l15incub_n29.json
 pr5l15incub_n30,pr5l15incub,prisms,prism5_l15,cube,30,5.07703+,5.0770335951343,5.077033395134,1225/641 + (-105√(82√5 + 1445) + 3710√5)/1282,4.26207,0.5916,True,True,False,records/pr5l15incub/pr5l15incub_n30.json
-pr5l15incub_n31,pr5l15incub,prisms,prism5_l15,cube,31,5.21517+,5.2151741893712,5.215173738840,,4.30891,0.5640,True,True,False,records/pr5l15incub/pr5l15incub_n31.json
+pr5l15incub_n31,pr5l15incub,prisms,prism5_l15,cube,31,5.15077+,5.1507744136304,5.150774044253,,4.30891,0.5854,True,True,False,records/pr5l15incub/pr5l15incub_n31.json
 pr5l15incub_n32,pr5l15incub,prisms,prism5_l15,cube,32,5.23221+,5.2322148474389,5.232214367296,,4.35475,0.5765,True,True,False,records/pr5l15incub/pr5l15incub_n32.json
 pr5l15incub_n33,pr5l15incub,prisms,prism5_l15,cube,33,5.23221+,5.2322148474389,5.232214367296,,4.39965,0.5946,True,True,False,records/pr5l15incub/pr5l15incub_n33.json
 pr5l15incub_n34,pr5l15incub,prisms,prism5_l15,cube,34,5.23221+,5.2322148474389,5.232214367296,,4.44365,0.6126,True,True,False,records/pr5l15incub/pr5l15incub_n34.json
@@ -4905,9 +4905,9 @@ pr5l15incub_n53,pr5l15incub,prisms,prism5_l15,cube,53,5.98126+,5.9812666811731,5
 pr5l15incub_n54,pr5l15incub,prisms,prism5_l15,cube,54,6.00000+,6.0000005000006,6.000000004500,6,5.18455,0.6452,True,True,False,records/pr5l15incub/pr5l15incub_n54.json
 pr5l15incub_n55,pr5l15incub,prisms,prism5_l15,cube,55,6.00000+,6.0000005000006,6.000000004500,6,5.21636,0.6571,True,True,False,records/pr5l15incub/pr5l15incub_n55.json
 pr5l15incub_n56,pr5l15incub,prisms,prism5_l15,cube,56,6.00000+,6.0000005000006,6.000000004500,6,5.24779,0.6691,True,True,False,records/pr5l15incub/pr5l15incub_n56.json
-pr5l15incub_n57,pr5l15incub,prisms,prism5_l15,cube,57,6.11619+,6.1161924957047,6.116191992800,,5.27884,0.6429,True,True,False,records/pr5l15incub/pr5l15incub_n57.json
-pr5l15incub_n58,pr5l15incub,prisms,prism5_l15,cube,58,6.11652+,6.1165255321018,6.116525002511,,5.30953,0.6541,True,True,False,records/pr5l15incub/pr5l15incub_n58.json
-pr5l15incub_n59,pr5l15incub,prisms,prism5_l15,cube,59,6.14114+,6.1411400962121,6.141139551946,,5.33987,0.6574,True,True,False,records/pr5l15incub/pr5l15incub_n59.json
+pr5l15incub_n57,pr5l15incub,prisms,prism5_l15,cube,57,6.00000+,6.0000005324796,6.000000122244,,5.27884,0.6810,True,True,False,records/pr5l15incub/pr5l15incub_n57.json
+pr5l15incub_n58,pr5l15incub,prisms,prism5_l15,cube,58,6.00000+,6.0000005324796,6.000000122543,,5.30953,0.6930,True,True,False,records/pr5l15incub/pr5l15incub_n58.json
+pr5l15incub_n59,pr5l15incub,prisms,prism5_l15,cube,59,6.00000+,6.0000005324796,6.000000122601,,5.33987,0.7049,True,True,False,records/pr5l15incub/pr5l15incub_n59.json
 pr5l15incub_n60,pr5l15incub,prisms,prism5_l15,cube,60,6.15741+,6.1574148531603,6.157414653160,,5.36987,0.6633,True,True,False,records/pr5l15incub/pr5l15incub_n60.json
 pr5l15incub_n61,pr5l15incub,prisms,prism5_l15,cube,61,6.16136+,6.1613642810509,6.161363733231,,5.39954,0.6730,True,True,False,records/pr5l15incub/pr5l15incub_n61.json
 pr5l15incub_n62,pr5l15incub,prisms,prism5_l15,cube,62,6.17274+,6.1727465491635,6.172746021211,,5.42888,0.6803,True,True,False,records/pr5l15incub/pr5l15incub_n62.json

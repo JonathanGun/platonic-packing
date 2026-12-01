@@ -90,10 +90,10 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 85 | [21.55291+](dodintet_n85.json) | 21.552912585311 |  | 17.68060 | 0.5520 | ![](dodintet_n85.png) |
 | 86 | [21.75283+](dodintet_n86.json) | 21.752837751062 |  | 17.74966 | 0.5433 | ![](dodintet_n86.png) |
 | 87 | [21.98520+](dodintet_n87.json) | 21.985208485364 |  | 17.81819 | 0.5324 | ![](dodintet_n87.png) |
-| 88 | [22.41346+](dodintet_n88.json) | 22.413462071187 |  | 17.88620 | 0.5082 | ![](dodintet_n88.png) |
-| 89 | [22.41346+](dodintet_n89.json) | 22.413462071187 |  | 17.95370 | 0.5140 | ![](dodintet_n89.png) |
-| 90 | [22.60233+](dodintet_n90.json) | 22.602330403853 |  | 18.02069 | 0.5068 | ![](dodintet_n90.png) |
-| 91 | [22.60233+](dodintet_n91.json) | 22.602330404512 |  | 18.08719 | 0.5125 | ![](dodintet_n91.png) |
+| 88 | [22.26158+](dodintet_n88.json) | 22.261581388574 |  | 17.88620 | 0.5187 | ![](dodintet_n88.png) |
+| 89 | [22.26158+](dodintet_n89.json) | 22.261581388574 |  | 17.95370 | 0.5246 | ![](dodintet_n89.png) |
+| 90 | [22.37560+](dodintet_n90.json) | 22.375600311302 |  | 18.02069 | 0.5224 | ![](dodintet_n90.png) |
+| 91 | [22.37560+](dodintet_n91.json) | 22.375600311302 |  | 18.08719 | 0.5282 | ![](dodintet_n91.png) |
 | 92 | [22.70911+](dodintet_n92.json) | 22.709113690087 |  | 18.15320 | 0.5108 | ![](dodintet_n92.png) |
 | 93 | [22.73639+](dodintet_n93.json) | 22.736396128782 |  | 18.21874 | 0.5145 | ![](dodintet_n93.png) |
 | 94 | [22.73639+](dodintet_n94.json) | 22.736396167612 |  | 18.28380 | 0.5200 | ![](dodintet_n94.png) |

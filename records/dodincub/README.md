@@ -40,13 +40,13 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 35 | [8.11393+](dodincub_n35.json) | 8.113931984249 |  | 6.44898 | 0.5021 | ![](dodincub_n35.png) |
 | 36 | [8.17562+](dodincub_n36.json) | 8.175622758736 |  | 6.50983 | 0.5048 | ![](dodincub_n36.png) |
 | 37 | [8.32196+](dodincub_n37.json) | 8.321969591146 |  | 6.56955 | 0.4920 | ![](dodincub_n37.png) |
-| 38 | [8.37965+](dodincub_n38.json) | 8.379653459384 |  | 6.62821 | 0.4949 | ![](dodincub_n38.png) |
+| 38 | [8.36409+](dodincub_n38.json) | 8.364095373094 |  | 6.62821 | 0.4977 | ![](dodincub_n38.png) |
 | 39 | [8.40146+](dodincub_n39.json) | 8.401461587651 |  | 6.68585 | 0.5040 | ![](dodincub_n39.png) |
 | 40 | [8.43521+](dodincub_n40.json) | 8.435211502232 |  | 6.74251 | 0.5107 | ![](dodincub_n40.png) |
 | 41 | [8.44295+](dodincub_n41.json) | 8.442959288450 |  | 6.79824 | 0.5220 | ![](dodincub_n41.png) |
 | 42 | [8.44747+](dodincub_n42.json) | 8.447475689685 |  | 6.85307 | 0.5339 | ![](dodincub_n42.png) |
-| 43 | [8.67563+](dodincub_n43.json) | 8.675631458264 |  | 6.90703 | 0.5046 | ![](dodincub_n43.png) |
-| 44 | [8.78911+](dodincub_n44.json) | 8.789110317887 |  | 6.96016 | 0.4966 | ![](dodincub_n44.png) |
+| 43 | [8.64389+](dodincub_n43.json) | 8.643891285924 |  | 6.90703 | 0.5102 | ![](dodincub_n43.png) |
+| 44 | [8.64389+](dodincub_n44.json) | 8.643891285924 |  | 6.96016 | 0.5221 | ![](dodincub_n44.png) |
 | 45 | [8.90813+](dodincub_n45.json) | 8.908132919622 | √(88√5/5 + 40) | 7.01250 | 0.4878 | ![](dodincub_n45.png) |
 | 46 | [8.90813+](dodincub_n46.json) | 8.908132919622 | √(88√5/5 + 40) | 7.06406 | 0.4987 | ![](dodincub_n46.png) |
 | 47 | [8.93450+](dodincub_n47.json) | 8.934503524029 |  | 7.11488 | 0.5050 | ![](dodincub_n47.png) |
@@ -70,10 +70,10 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 65 | [9.42184+](dodincub_n65.json) | 9.421842860287 |  | 7.92695 | 0.5955 | ![](dodincub_n65.png) |
 | 66 | [9.42184+](dodincub_n66.json) | 9.421842860334 |  | 7.96740 | 0.6047 | ![](dodincub_n66.png) |
 | 67 | [9.76422+](dodincub_n67.json) | 9.764223001503 |  | 8.00744 | 0.5515 | ![](dodincub_n67.png) |
-| 68 | [9.95618+](dodincub_n68.json) | 9.956186733686 |  | 8.04708 | 0.5280 | ![](dodincub_n68.png) |
-| 69 | [9.95713+](dodincub_n69.json) | 9.957131771047 |  | 8.08633 | 0.5356 | ![](dodincub_n69.png) |
+| 68 | [9.94479+](dodincub_n68.json) | 9.944793689884 |  | 8.04708 | 0.5298 | ![](dodincub_n68.png) |
+| 69 | [9.95665+](dodincub_n69.json) | 9.956658703281 |  | 8.08633 | 0.5357 | ![](dodincub_n69.png) |
 | 70 | [9.96062+](dodincub_n70.json) | 9.960627131329 |  | 8.12521 | 0.5428 | ![](dodincub_n70.png) |
-| 71 | [10.10135+](dodincub_n71.json) | 10.101356235891 |  | 8.16372 | 0.5279 | ![](dodincub_n71.png) |
+| 71 | [10.05099+](dodincub_n71.json) | 10.050989771984 |  | 8.16372 | 0.5358 | ![](dodincub_n71.png) |
 | 72 | [10.10995+](dodincub_n72.json) | 10.109957190552 |  | 8.20187 | 0.5339 | ![](dodincub_n72.png) |
 | 73 | [10.16831+](dodincub_n73.json) | 10.168313020789 |  | 8.23966 | 0.5321 | ![](dodincub_n73.png) |
 | 74 | [10.16927+](dodincub_n74.json) | 10.169275580255 |  | 8.27712 | 0.5392 | ![](dodincub_n74.png) |
@@ -85,7 +85,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 80 | [10.25996+](dodincub_n80.json) | 10.259961159950 |  | 8.49504 | 0.5676 | ![](dodincub_n80.png) |
 | 81 | [10.42362+](dodincub_n81.json) | 10.423627504078 |  | 8.53028 | 0.5481 | ![](dodincub_n81.png) |
 | 82 | [10.42362+](dodincub_n82.json) | 10.423627504078 |  | 8.56525 | 0.5548 | ![](dodincub_n82.png) |
-| 83 | [10.45199+](dodincub_n83.json) | 10.451997260666 |  | 8.59992 | 0.5570 | ![](dodincub_n83.png) |
+| 83 | [10.42888+](dodincub_n83.json) | 10.428881948810 |  | 8.59992 | 0.5608 | ![](dodincub_n83.png) |
 | 84 | [10.45748+](dodincub_n84.json) | 10.457487024860 |  | 8.63432 | 0.5629 | ![](dodincub_n84.png) |
 | 85 | [10.45944+](dodincub_n85.json) | 10.459443151505 |  | 8.66845 | 0.5692 | ![](dodincub_n85.png) |
 | 86 | [10.46409+](dodincub_n86.json) | 10.464099650078 |  | 8.70231 | 0.5752 | ![](dodincub_n86.png) |

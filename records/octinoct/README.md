@@ -52,7 +52,7 @@ s = container edge / piece edge; every row certified in exact arithmetic.
 | 47 | [4.12718+](octinoct_n47.json) | 4.127185186960 |  | 3.60883 | 0.6686 | ![](octinoct_n47.png) |
 | 48 | [4.17798+](octinoct_n48.json) | 4.177987370583 |  | 3.63424 | 0.6582 | ![](octinoct_n48.png) |
 | 49 | [4.20327+](octinoct_n49.json) | 4.203270252592 |  | 3.65931 | 0.6598 | ![](octinoct_n49.png) |
-| 50 | [4.26187+](octinoct_n50.json) | 4.261871934402 |  | 3.68403 | 0.6459 | ![](octinoct_n50.png) |
+| 50 | [4.25916+](octinoct_n50.json) | 4.259167627717 |  | 3.68403 | 0.6471 | ![](octinoct_n50.png) |
 | 51 | [4.27622+](octinoct_n51.json) | 4.276225453211 |  | 3.70843 | 0.6522 | ![](octinoct_n51.png) |
 | 52 | [4.30860+](octinoct_n52.json) | 4.308602236031 |  | 3.73251 | 0.6501 | ![](octinoct_n52.png) |
 | 53 | [4.35345+](octinoct_n53.json) | 4.353450356599 |  | 3.75629 | 0.6424 | ![](octinoct_n53.png) |
