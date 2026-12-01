@@ -1,0 +1,57 @@
+# Review of #150, revision (packing-optimality-certificates v1.1.0): write the 330 generated modules of the dodintet
+# equality (PackLean/A9q/GenX, BunX, LocalXK) with the authors' generators and compare them with the SHA-256 list
+# stored in git (lean/tools/a9q/sha256_a9q.txt). Read-only token. The build runs in review150-lean (mode rev).
+name: review150r-gen
+on:
+  workflow_dispatch:
+    inputs:
+      prepare_run: {description: 'run id of review150-prepare (the v1.0.0 generated E3i modules)', required: false, default: '46199934364'}
+permissions:
+  contents: read
+  actions: read
+env:
+  CERT_COMMIT: 54060ec69175edd3d3bf9a28a59507c0b4866119
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with: {path: pp}
+      - uses: actions/checkout@v4
+        with: {repository: konoha-ily2/packing-optimality-certificates, ref: '${{ env.CERT_COMMIT }}', path: cert, persist-credentials: false}
+      - name: The reviewed commit and its stored SHA-256 sums
+        run: |
+          cd cert && test "$(git rev-parse HEAD)" = "$CERT_COMMIT"
+          (cd lean && sha256sum -c --quiet SHA256SUMS_sources.txt) && echo "lean sources: all $(wc -l < lean/SHA256SUMS_sources.txt) match"
+          (cd certificates && sha256sum -c --quiet SHA256SUMS) && echo "certificates: all match"
+      - name: The generated E3i modules of v1.0.0 (checked in review150-prepare)
+        env: {GH_TOKEN: '${{ github.token }}', PREP: '${{ inputs.prepare_run }}'}
+        run: gh run download "$PREP" -R "$GITHUB_REPOSITORY" -n e3i-src -D /tmp/e3i && tar -xzf /tmp/e3i/e3i-src.tar.gz -C cert/lean
+      - name: Audit for code that runs while Lean compiles
+        run: python3 pp/review/150/prepare150.py audit cert/lean
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - name: Python packages, and the far checker where the generators expect it (lean/README.md, step 3)
+        run: |
+          pip install -q -r cert/requirements.txt
+          cd cert && mkdir -p pp && cp -r verifier pp/global_opt
+          cp certificates/d45_dodintet_upper.json certificates/d45_dodintet_far.json certificates/dodintet_n02.json pp/global_opt/
+      - name: Lean v4.36.0-rc2 and the Mathlib cache
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0-rc2 --no-modify-path
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          cd cert/lean && ~/.elan/bin/lake exe cache get
+      - name: Generate GenX, BunX and LocalXK (each stage stops at the first file that differs from sha256_a9q.txt)
+        run: |
+          cd cert
+          python -X utf8 lean/tools/a9q/rebuild_x.py --only export
+          python -X utf8 lean/tools/a9q/rebuild_x.py --only bundle
+          python -X utf8 lean/tools/a9q/rebuild_x.py --only local --jobs 3
+          python -X utf8 lean/tools/a9q/rebuild_x.py --check-sha && echo "all generated files match sha256_a9q.txt"
+      - name: Keep the generated modules for the build jobs
+        run: |
+          tar -czf a9q-src.tar.gz -C cert/lean PackLean/A9q/GenX PackLean/A9q/BunX PackLean/A9q/LocalXK
+          ls -la a9q-src.tar.gz; tar -tzf a9q-src.tar.gz | grep -c '\.lean$'
+      - uses: actions/upload-artifact@v4
+        with: {name: a9q-src, path: a9q-src.tar.gz, retention-days: 30}
