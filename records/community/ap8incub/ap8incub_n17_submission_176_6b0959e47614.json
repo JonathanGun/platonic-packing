@@ -1,0 +1,203 @@
+{
+ "problem": "min/antiprism8_in_cube",
+ "piece": "antiprism8",
+ "container": "cube",
+ "n": 17,
+ "s_full": 5.05128470301024,
+ "pieces": [
+  [
+   0.372955676483062,
+   -1.244194877010282,
+   1.243361180317338,
+   0.677260970932587,
+   0.204774377431255,
+   -0.676762594338724,
+   -0.203414410755513
+  ],
+  [
+   -1.233186940387464,
+   -2.09549452657354,
+   -0.750923747900894,
+   0.0519556656086648,
+   -0.0519556656086107,
+   -0.705195440151994,
+   -0.705195440151993
+  ],
+  [
+   -2.04735027131164,
+   1.244176842440398,
+   -1.229828681052914,
+   0.546594117698242,
+   0.448592098122092,
+   -0.546594117698347,
+   -0.448592098122187
+  ],
+  [
+   1.232988446595268,
+   -1.116183885488576,
+   1.21914740531049,
+   0.587384741598383,
+   0.394902966483817,
+   -0.586508146961233,
+   -0.393749928187654
+  ],
+  [
+   1.196924457913192,
+   1.53982558542712,
+   1.244458318778216,
+   0.114460305964752,
+   -0.010739459038951,
+   -0.710741114442395,
+   -0.693996088331331
+  ],
+  [
+   1.244184587634366,
+   -2.09549452657364,
+   -1.244184587634364,
+   -0.0693085845995458,
+   0.0693085845995457,
+   -0.703701868763191,
+   -0.703701868763191
+  ],
+  [
+   -0.638932544749914,
+   -0.70347361261483,
+   1.228946776994636,
+   -0.679833908283274,
+   -0.27788197436283,
+   -0.665138860136213,
+   -0.134899081572869
+  ],
+  [
+   -0.807601319736014,
+   0.79130068259823,
+   -1.21916072853809,
+   0.682895993352756,
+   0.18359408510916,
+   -0.600546668719283,
+   -0.373215718942618
+  ],
+  [
+   -1.296295219542974,
+   1.468011149615914,
+   1.219079346628742,
+   -0.672481188396606,
+   -0.672481188396606,
+   -0.218561321492823,
+   -0.218561321492823
+  ],
+  [
+   -1.277122962542226,
+   -1.106812683923204,
+   -1.232695418830822,
+   -0.677379597098184,
+   -0.6263953042012,
+   -0.304147622269336,
+   0.237234121023299
+  ],
+  [
+   2.09549452657364,
+   0.335744665647458,
+   -1.218885753339764,
+   0.703701868762513,
+   0.0693085846064371,
+   -0.703701868762513,
+   -0.0693085846064361
+  ],
+  [
+   1.277122962542242,
+   0.612009820813314,
+   1.246280100811272,
+   -0.720012235686133,
+   -0.663676006263529,
+   -0.174674593179711,
+   0.102982161901231
+  ],
+  [
+   1.244184587634364,
+   2.09549452657364,
+   -1.244184587634364,
+   -0.0693085845995471,
+   0.0693085845995459,
+   -0.703701868763191,
+   -0.703701868763191
+  ],
+  [
+   0.374903306742744,
+   0.359389511598502,
+   -1.219685121586958,
+   -0.657325783845709,
+   -0.260620056588838,
+   -0.657325783785761,
+   -0.26062005672183
+  ],
+  [
+   2.09549452624352,
+   -1.00194017589557,
+   0.973243652425758,
+   -0.514400742134314,
+   -0.485172007210837,
+   -0.514400741955738,
+   -0.485172007216061
+  ],
+  [
+   1.23519891681351,
+   -0.1363918752707156,
+   -1.205142771680704,
+   -0.70660976170605,
+   -0.0265074478376864,
+   -0.706609761520686,
+   -0.0265074479067825
+  ],
+  [
+   -1.69010490017408,
+   -0.679612194623296,
+   1.244355734574818,
+   0.636127441930031,
+   0.0805439098129093,
+   -0.699533325182854,
+   -0.315448384326539
+  ]
+ ],
+ "s": 5.05128,
+ "s_plus": "5.05128+",
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap": 3.958266e-08,
+  "min_wall_gap": 3.999999e-08
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per canonical piece; scalar-first quaternion; container = s_full times canonical container",
+ "method": "All 241 packings were constructed from scratch (or further polished from my own sole-credit #161 layouts) via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and Z3.\n\nNo records warm-start, refine, or wall-pad another contributor's packing. 225 improve on other catalog records, and 16 tighten my existing records. All 95 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+ "date": "2026-12-01",
+ "record_id": "ap8incub_n17_submission_176_6b0959e47614",
+ "title": "17 octagonal antiprisms in a cube",
+ "family": "prisms",
+ "source": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/176",
+  "submitted_by": "Trainjumper1"
+ },
+ "s_tight": null,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 4.170834690355587,
+ "density": 0.5629416605337575,
+ "found_by": "Trainjumper",
+ "credit": "Trainjumper, submitted in https://github.com/alejandrozu/platonic-packing/issues/176",
+ "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
+ "contribution": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/176",
+  "submitted_by": "Trainjumper1",
+  "credit": "Trainjumper",
+  "kind": "construction",
+  "replayed_on": "2026-12-01",
+  "witness_sha256": "7444f22b65685cff9775f20fb0136a94f83be8625f28f66abb871b31d6070dbd",
+  "method": "All 241 packings were constructed from scratch (or further polished from my own sole-credit #161 layouts) via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and Z3.\n\nNo records warm-start, refine, or wall-pad another contributor's packing. 225 improve on other catalog records, and 16 tighten my existing records. All 95 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+  "archive": "https://github.com/user-attachments/files/35608251/polyhedrainpolyhedra_wave4_master_batch.zip",
+  "archive_sha256": "75fafced1dcf67eaa3b5727ce158ff691811f20038facd4190b4ae393ff326cd"
+ },
+ "previous_record": {
+  "s_full": 5.0670062492023,
+  "found_by": "Alejandro Zarzuelo",
+  "date": "2026-10-14"
+ },
+ "case_id": "ap8incub_n17"
+}

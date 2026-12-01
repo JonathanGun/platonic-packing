@@ -1,0 +1,4 @@
+solid check: antiprism6: V=12 E=24 F=14, faces planar and supporting, closed surface, all edges exactly 1
+containment: 4032 vertex/face inequalities, smallest slack >= 3.464e-08 (times |normal|)
+disjointness: 73 near pairs separated by explicit rational planes (smallest gap >= 4.000e-08 along the plane normal), 203 pairs farther apart than twice the circumradius
+CERTIFIED: 24 antiprism6 in s = 3.42231780842849 x antiprism6  (0.2s)

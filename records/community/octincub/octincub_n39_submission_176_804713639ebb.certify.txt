@@ -1,0 +1,5 @@
+solid check: octahedron: V=6 E=12 F=8, faces planar and supporting, closed surface, all edges exactly 1
+solid check: cube: V=8 E=12 F=6, faces planar and supporting, closed surface, all edges exactly 1
+containment: 1404 vertex/face inequalities, smallest slack >= 1.920e-08 (times |normal|)
+disjointness: 169 near pairs separated by explicit rational planes (smallest gap >= 1.926e-08 along the plane normal), 572 pairs farther apart than twice the circumradius
+CERTIFIED: 39 octahedron in s = 3.21165897080616 x cube  (0.1s)

@@ -1,0 +1,2 @@
+/home/runner/work/_temp/out/candidate-0163.json: 75 pieces, 393 near pairs tested; min wall gap 1.999999e-08, min pair separation 1.992873e-08
+VALID

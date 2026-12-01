@@ -1,0 +1,5 @@
+solid check: octahedron: V=6 E=12 F=8, faces planar and supporting, closed surface, all edges exactly 1
+solid check: tetrahedron: V=4 E=6 F=4, faces planar and supporting, closed surface, all edges exactly 1
+containment: 1728 vertex/face inequalities, smallest slack >= 1.732e-08 (times |normal|)
+disjointness: 339 near pairs separated by explicit rational planes (smallest gap >= 1.930e-08 along the plane normal), 2217 pairs farther apart than twice the circumradius
+CERTIFIED: 72 octahedron in s = 7.76860005016297 x tetrahedron  (0.2s)

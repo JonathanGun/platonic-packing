@@ -1,0 +1,221 @@
+{
+ "problem": "min/antiprism5_in_cube",
+ "piece": "antiprism5",
+ "container": "cube",
+ "n": 19,
+ "s_full": 3.8107507667005,
+ "pieces": [
+  [
+   -1.10357598456935,
+   1.1028668674955,
+   -1.11794521200665,
+   0.248735459141571,
+   0.609227217859042,
+   0.261771017827981,
+   0.706009066946499
+  ],
+  [
+   -1.43008944055295,
+   0.00459098935384112,
+   -0.0396937241306653,
+   0.243280102906213,
+   0.635344066038108,
+   0.262081649398238,
+   0.684445701519708
+  ],
+  [
+   -1.19845170235465,
+   -1.10278429003231,
+   1.11809903354316,
+   0.248679463965397,
+   0.609229213272697,
+   0.261361870924429,
+   0.706178633437671
+  ],
+  [
+   -0.244276580859067,
+   1.10278429003231,
+   -1.11809903354316,
+   0.248679463965397,
+   0.609229213272697,
+   0.261361870924429,
+   0.706178633437671
+  ],
+  [
+   -0.518384745731894,
+   -0.00294197747247112,
+   -0.0514584914406765,
+   0.180623023459426,
+   0.635324797029874,
+   0.248506722958093,
+   0.708506975491388
+  ],
+  [
+   -0.339590128571119,
+   -1.10278429003231,
+   1.11809903354316,
+   0.248679463965397,
+   0.609229213272697,
+   0.261361870924429,
+   0.706178633437671
+  ],
+  [
+   0.614584992924463,
+   1.10278429003231,
+   -1.11809903354316,
+   0.248679463965397,
+   0.609229213272697,
+   0.261361870924428,
+   0.706178633437671
+  ],
+  [
+   0.374016259598548,
+   -0.00863106237673832,
+   -0.0264455334945073,
+   0.233929614935994,
+   0.601417334335537,
+   0.284116004078179,
+   0.709120738269079
+  ],
+  [
+   0.593363068980839,
+   -1.10927584983525,
+   1.1092758484853,
+   0.252058635196393,
+   0.60852337461484,
+   0.287946271793547,
+   0.69516378755693
+  ],
+  [
+   1.3899353138524,
+   1.04337087365492,
+   -0.393953905994082,
+   0.164546571406448,
+   0.636041867564191,
+   0.188822252712403,
+   0.729877609893914
+  ],
+  [
+   1.43180573982159,
+   -1.02739954503516,
+   -0.425186345322542,
+   0.26360659616837,
+   0.650182694749166,
+   0.234223838375972,
+   0.672988275857511
+  ],
+  [
+   1.39272113699655,
+   -0.485986915151922,
+   1.10927584517628,
+   0.252058638389744,
+   0.608523373743968,
+   0.287946276235651,
+   0.695163785321408
+  ],
+  [
+   -0.266634496770616,
+   -1.0963583689753,
+   -1.14961404927408,
+   0.238122857028919,
+   0.606147469832671,
+   0.196949251770376,
+   0.732866796903042
+  ],
+  [
+   -0.577185212494045,
+   1.09997103395648,
+   1.08248848061783,
+   0.236012922026855,
+   0.638085837966654,
+   0.255333775022674,
+   0.686985463714778
+  ],
+  [
+   0.595721260176617,
+   -1.08481154918823,
+   -1.12729189002316,
+   0.255346706617124,
+   0.601371966648446,
+   0.21106921140302,
+   0.72704855762657
+  ],
+  [
+   0.313458291445614,
+   1.10844430834356,
+   1.11013591167733,
+   0.251709938017856,
+   0.608659320879398,
+   0.285005407638212,
+   0.696381975518216
+  ],
+  [
+   -1.43008944055295,
+   1.09598721755661,
+   1.0841752468889,
+   0.243280102906213,
+   0.635344066038108,
+   0.262081649398238,
+   0.684445701519708
+  ],
+  [
+   -1.26515177463892,
+   -1.0964863754392,
+   -1.13218207557964,
+   0.234502252712718,
+   0.612207270563503,
+   0.190044547152464,
+   0.730817365310556
+  ],
+  [
+   1.32802509416063,
+   1.0963583689753,
+   1.14961404927408,
+   0.23812285702892,
+   0.606147469832672,
+   0.196949251770379,
+   0.732866796903041
+  ]
+ ],
+ "s": 3.81075,
+ "s_plus": "3.81075+",
+ "measure": "edge length of the container divided by the edge length of the pieces",
+ "clearance": {
+  "min_pair_gap": 1.999999e-08,
+  "min_wall_gap": 1.999999e-08
+ },
+ "format": "[x, y, z, qw, qx, qy, qz] per canonical piece; scalar-first quaternion; container = s_full times canonical container",
+ "method": "All 241 packings were constructed from scratch (or further polished from my own sole-credit #161 layouts) via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and Z3.\n\nNo records warm-start, refine, or wall-pad another contributor's packing. 225 improve on other catalog records, and 16 tighten my existing records. All 95 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+ "date": "2026-12-01",
+ "record_id": "ap5incub_n19_submission_176_370156c94ff9",
+ "title": "19 pentagonal antiprisms in a cube",
+ "family": "prisms",
+ "source": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/176",
+  "submitted_by": "Trainjumper1"
+ },
+ "s_tight": null,
+ "closed_form_conjecture": null,
+ "volume_lower_bound": 3.107063228198481,
+ "density": 0.5420241492477033,
+ "found_by": "Trainjumper",
+ "credit": "Trainjumper, submitted in https://github.com/alejandrozu/platonic-packing/issues/176",
+ "certificate": "exact certificate: certify_general.py (src/solids_exact.json)",
+ "contribution": {
+  "issue": "https://github.com/alejandrozu/platonic-packing/issues/176",
+  "submitted_by": "Trainjumper1",
+  "credit": "Trainjumper",
+  "kind": "construction",
+  "replayed_on": "2026-12-01",
+  "witness_sha256": "ef7a45457efa5e69d050bc6de5bc36e94c431d391f6fd01f2005396fe4f3ff32",
+  "method": "All 241 packings were constructed from scratch (or further polished from my own sole-credit #161 layouts) via 3D periodic super-tile search, occasional hand-built lattice starts, and FIRE/HiGHS polish, then dual-checked locally with unmodified certify_general.py and Z3.\n\nNo records warm-start, refine, or wall-pad another contributor's packing. 225 improve on other catalog records, and 16 tighten my existing records. All 95 lower-n cuts in the batch were obtained strictly by removing pieces from my own higher-n packings in this same archive. Heavy implementation assistance from Gemini 4 Neon and GPT 6.2 Astra.",
+  "archive": "https://github.com/user-attachments/files/35608251/polyhedrainpolyhedra_wave4_master_batch.zip",
+  "archive_sha256": "75fafced1dcf67eaa3b5727ce158ff691811f20038facd4190b4ae393ff326cd"
+ },
+ "previous_record": {
+  "s_full": 3.8736965206119,
+  "found_by": "Alejandro Zarzuelo",
+  "date": "2026-10-14"
+ },
+ "case_id": "ap5incub_n19"
+}
