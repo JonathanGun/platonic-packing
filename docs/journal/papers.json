@@ -1,6 +1,6 @@
 {
   "schema": "polyhedra-journal-catalogue-v1",
-  "checked_on": "2026-11-11",
+  "checked_on": "2026-12-01",
   "issue": {
     "volume": 1,
     "number": 1,
@@ -19,12 +19,12 @@
       "date": "2026-11-10",
       "summary": "Proves that side 2 is optimal for every number of unit cubes from 2 to 2^d in dimensions three, four and five, and that s_d(k^d) = k in every dimension. The lower bound is the cube centre lemma, reduced by Hosono to a matrix inequality (Lemma F); the proofs, including 1174 interval cases in dimension five, are formalized in Lean.",
       "pages": 17,
-      "group": "project",
-      "kind": "Preprint",
+      "group": "preprints",
+      "kind": "Journal preprint",
       "url": "https://polyhedrainpolyhedra.wiki/journal/articles/cube-centre-2026-11-10/",
-      "review_status": "Author manuscript / preprint; journal acceptance or independent external peer review is not documented",
+      "review_status": "Preprint by the Journal's chief editor. As the conflict policy requires for an editor's own paper, it will have an independent handling editor as well as independent reviewers when the issue closes.",
       "accepted_by_journal": false,
-      "venue": "Author manuscript",
+      "venue": "Polyhedra in Polyhedra Journal, preprint for Volume 1, Issue 1 (Q4 2026)",
       "pdf_url": "https://polyhedrainpolyhedra.wiki/journal/downloads/cube-centre-2026-11-10.pdf",
       "pdf_sha256": "fa355fb7470b29fc44c996c458de45e58193a194e45f50812981ac18e8bd0a6d",
       "version_note": "Author version of 10 November 2026, 17 pages. Until the Q4 2026 issue is published, this version may still receive small revisions.",
@@ -46,12 +46,12 @@
       "date": "2026-11-10",
       "summary": "Proves thirty catalogue packings optimal, from prisms in prisms and cubes to two regular polytopes in four-dimensional containers. Each lower bound comes from one of five short arguments (volume, facet width, two balls, an inequality for orthogonal 3x3 matrices, box centres) and is attained by an explicit packing; all statements are formalized in Lean.",
       "pages": 22,
-      "group": "project",
-      "kind": "Preprint",
+      "group": "preprints",
+      "kind": "Journal preprint",
       "url": "https://polyhedrainpolyhedra.wiki/journal/articles/width-ball-2026-11-10/",
-      "review_status": "Author manuscript / preprint; journal acceptance or independent external peer review is not documented",
+      "review_status": "Preprint by the Journal's chief editor. As the conflict policy requires for an editor's own paper, it will have an independent handling editor as well as independent reviewers when the issue closes.",
       "accepted_by_journal": false,
-      "venue": "Author manuscript",
+      "venue": "Polyhedra in Polyhedra Journal, preprint for Volume 1, Issue 1 (Q4 2026)",
       "pdf_url": "https://polyhedrainpolyhedra.wiki/journal/downloads/width-ball-2026-11-10.pdf",
       "pdf_sha256": "c8e903f41ff9279cdd9d3e0cd3c9db43824fbe857fd96f0e9ae3ec7e0aa611c4",
       "version_note": "Author version of 10 November 2026, 22 pages. Until the Q4 2026 issue is published, this version may still receive small revisions.",
@@ -73,12 +73,12 @@
       "date": "2026-11-10",
       "summary": "Collects the work on two unit cubes needing a container of side 2 in every dimension: equivalent forms, including the largest cube in a simplex with vertices on orthogonal axes; reductions proved in Lean that reduce every dimension to a single facet lemma; the Helmert conjecture, with Croft's tetrahedron theorem as a check; the routes that fail, with verified counterexamples; and a numerical search in dimensions 3 to 32 that finds no counterexample.",
       "pages": 23,
-      "group": "project",
-      "kind": "Preprint",
+      "group": "preprints",
+      "kind": "Journal preprint",
       "url": "https://polyhedrainpolyhedra.wiki/journal/articles/all-dimensions-2026-11-10/",
-      "review_status": "Author manuscript / preprint; journal acceptance or independent external peer review is not documented",
+      "review_status": "Preprint by the Journal's chief editor. As the conflict policy requires for an editor's own paper, it will have an independent handling editor as well as independent reviewers when the issue closes.",
       "accepted_by_journal": false,
-      "venue": "Author manuscript",
+      "venue": "Polyhedra in Polyhedra Journal, preprint for Volume 1, Issue 1 (Q4 2026)",
       "pdf_url": "https://polyhedrainpolyhedra.wiki/journal/downloads/all-dimensions-2026-11-10.pdf",
       "pdf_sha256": "e6956294b9add614d467c14ace80cde18d96e5bbb96d9407fc98a635bb2476a4",
       "version_note": "Author version of 10 November 2026, 23 pages. Until the Q4 2026 issue is published, this version may still receive small revisions.",
@@ -108,12 +108,12 @@
       "date": "2026-11-08",
       "summary": "Classifies eleven structural patterns across the 10,404-record catalogue in dimensions three to six. It distinguishes Lean-verified construction mechanisms, empirical descriptive patterns and extremal results, then studies their relationships, higher-dimensional rotations and contributor constructions.",
       "pages": 21,
-      "group": "project",
-      "kind": "Preprint",
+      "group": "preprints",
+      "kind": "Journal preprint",
       "url": "https://polyhedrainpolyhedra.wiki/journal/articles/patterns-2026-11-08/",
-      "review_status": "Author manuscript / preprint; journal acceptance or independent external peer review is not documented",
+      "review_status": "Preprint by the Journal's chief editor. As the conflict policy requires for an editor's own paper, it will have an independent handling editor as well as independent reviewers when the issue closes.",
       "accepted_by_journal": false,
-      "venue": "Author manuscript",
+      "venue": "Polyhedra in Polyhedra Journal, preprint for Volume 1, Issue 1 (Q4 2026)",
       "pdf_url": "https://polyhedrainpolyhedra.wiki/journal/downloads/patterns-2026-11-08.pdf",
       "pdf_sha256": "919c2192fbb699f6db5217281e89aafbe02c2f549a7580dacc2af95f179c1dfb",
       "version_note": "Author-provided version dated 8 November 2026, 21 pages. The older repository PDF and its accompanying source remain separately available.",
@@ -122,6 +122,52 @@
       "related_links": [
         {
           "label": "Optimality notes and proof sources",
+          "url": "https://github.com/alejandrozu/platonic-packing/blob/main/docs/OPTIMALITY.md"
+        }
+      ]
+    },
+    {
+      "id": "nakano-two-platonic-2026",
+      "title": "Two Platonic solids in a Platonic container: nineteen minimal sizes, thirteen of them formalized in Lean",
+      "authors": [
+        "Hirotaka Nakano"
+      ],
+      "date": "2026-12-01",
+      "summary": "Determines the smallest Platonic container for two unit Platonic solids in the nineteen pairs that were open, which with earlier results settles all 25 pairs. Thirteen values are closed forms in square roots, and their full statements are proved in Lean 4 with Mathlib. The other six are roots of irreducible polynomials of degree 5 to 48: Lean proves an enclosure of width below 10^-9, and the exact equality is computer-assisted. Only one of the six, two dodecahedra in a tetrahedron, can be written with radicals.",
+      "pages": 46,
+      "group": "preprints",
+      "kind": "Journal preprint",
+      "url": "https://polyhedrainpolyhedra.wiki/journal/articles/nakano-two-platonic-2026/",
+      "review_status": "Passed the editor's initial review, which re-built all its Lean proofs and re-ran its Python certificates (an AI-assisted assessment, disclosed as such), and one revision. Independent peer review follows when the issue closes.",
+      "accepted_by_journal": false,
+      "venue": "Polyhedra in Polyhedra Journal, preprint for Volume 1, Issue 1 (Q4 2026)",
+      "doi": "10.5281/zenodo.24708883",
+      "version": "v1.1.1 of the certificates repository (revised 1 December 2026; submitted 25 November 2026)",
+      "license": "MIT (the license of the certificates repository, which contains the manuscript)",
+      "pdf_url": "https://github.com/konoha-ily2/packing-optimality-certificates/blob/v1.1.1/paper/p1.pdf",
+      "pdf_sha256": "f1af7f62f89b06a68fbb41d2adee1993eca775bb0962da4cf7174cc223335510",
+      "version_note": "Revised version of 1 December 2026, 46 pages, after the editor's report. The submitted version of 25 November 2026 (31 pages) is in release v1.0.1 of the certificates repository. Until the issue is published, the paper may still receive small revisions.",
+      "code_url": "https://github.com/konoha-ily2/packing-optimality-certificates/tree/v1.1.0",
+      "code_label": "Certificates, checkers and Lean proofs (v1.1.0)",
+      "related_links": [
+        {
+          "label": "Submission and editorial correspondence (#150)",
+          "url": "https://github.com/alejandrozu/platonic-packing/issues/150"
+        },
+        {
+          "label": "The editor's report: what was checked and how",
+          "url": "https://github.com/alejandrozu/platonic-packing/blob/main/review/150/REPORT.md"
+        },
+        {
+          "label": "Certificates release v1.1.0, cited by the paper (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.24706590"
+        },
+        {
+          "label": "Submitted version, release v1.0.1 (Zenodo)",
+          "url": "https://doi.org/10.5281/zenodo.24529695"
+        },
+        {
+          "label": "The nineteen results in the catalogue's optimality notes",
           "url": "https://github.com/alejandrozu/platonic-packing/blob/main/docs/OPTIMALITY.md"
         }
       ]
