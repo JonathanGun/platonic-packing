@@ -600,8 +600,9 @@ tetrahedron turned out to have a closed form in square roots.
   centre with the opposite vertex towards a corner (the facet-width argument). Two steps are missing: that a
   tetrahedron of the second kind meets any tetrahedron containing the ball, and that two of the second kind
   point to opposite corners. Then three cannot fit. This is a plan, not yet a proof.
-- n = 2 is settled for all 25 pairs of Platonic solids (section 1, #150). What is left there is to prove the six
-  algebraic equalities s\* = s0 in Lean, where only their enclosures are proven so far. Another next step is
+- n = 2 is settled for all 25 pairs of Platonic solids (section 1, #150). What is left there is to prove five
+  algebraic equalities s\* = s0 in Lean: tetintet, and, beyond their far regions, the four with a symmetric container.
+  Only their enclosures are proven so far. dodintet's is done, since the revision of #150. Another next step is
   `octintet_n05` / `icointet_n05` in Lean, a short argument with inscribed balls.
 - Plateaus starting above n = 2, which need new ideas:
   - octahedra in an octahedron, n = 3–6 (s = 2)
