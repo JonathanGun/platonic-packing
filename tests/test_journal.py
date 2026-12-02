@@ -76,7 +76,7 @@ class JournalTests(unittest.TestCase):
                 content=(out/'journal/articles'/item['id']/'index.html').read_text(encoding='utf8')
                 self.assertIn(journal.esc(item['review_status']),content)
                 self.assertTrue((out/'journal/citations'/(item['id']+'.bib')).is_file())
-                if item['group'] in ('project','literature','background'):
+                if item['group'] in journal.PAPER_GROUPS:
                     self.assertIn('citation_author',content)
                     self.assertIn('application/ld+json',content)
                 else:

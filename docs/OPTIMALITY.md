@@ -281,16 +281,18 @@ exact, because a piece can be translated independently along each axis.
   height 3, s₁ itself equals s(2). These are the next candidates; they need sector bounds for the 12-, 16- and
   10-gon.
 
-### Hirotaka Nakano: two Platonic solids in a Platonic container, the nineteen open pairs (#150, external Lean proofs, 29 Nov 2026)
+### Hirotaka Nakano: two Platonic solids in a Platonic container, the nineteen open pairs (#150, external Lean proofs, 29 Nov 2026, revised 1 Dec 2026)
 
 These Lean proofs are external. They are by Hirotaka Nakano (konoha-ily2), in
 [packing-optimality-certificates v1.0.0](https://github.com/konoha-ily2/packing-optimality-certificates/tree/57aa64bd10490b8b77b38010c191e8dca1d72ab6)
-(commit `57aa64bd10`, [doi:10.5281/zenodo.24529459](https://doi.org/10.5281/zenodo.24529459)), with the paper *Two
-Platonic solids in a Platonic container: nineteen minimal sizes, with the reduction checked in Lean*, submitted to the
-journal in [#150](https://github.com/alejandrozu/platonic-packing/issues/150). The proofs, code and text are
-AI-produced (the paper's Section C), and so is the editor's review ([review/150/REPORT.md](../review/150/REPORT.md)),
-which recommends acceptance after minor revisions. The paper is not yet accepted: under the Journal's policy,
-acceptance also needs two independent expert reports. The Lean theorems stand on their own: the kernel checked them.
+(commit `57aa64bd10`, [doi:10.5281/zenodo.24529459](https://doi.org/10.5281/zenodo.24529459)) and its revision
+v1.1.0 (commit `54060ec691`, [doi:10.5281/zenodo.24706590](https://doi.org/10.5281/zenodo.24706590)), with the paper
+*Two Platonic solids in a Platonic container: nineteen minimal sizes, thirteen of them formalized in Lean*, submitted
+to the journal in [#150](https://github.com/alejandrozu/platonic-packing/issues/150). The paper is a
+[preprint of the Journal](https://polyhedrainpolyhedra.wiki/journal/articles/nakano-two-platonic-2026/) for Volume 1,
+Issue 1 (Q4 2026). It passed the editor's initial review ([review/150/REPORT.md](../review/150/REPORT.md)) and one
+revision, and goes to independent reviewers when the issue closes. The proofs, code and text are AI-produced (the
+paper's Appendix D), and so is the editor's review. The Lean theorems stand on their own: the kernel checked them.
 
 With these, s\*(K, C, 2) is known for all 25 ordered pairs of Platonic solids: the 19 below, the five Lean proofs of
 the table above (`octincub_n02`, `tetincub_n02`, `tetinoct_n02`, `tetindod_n02`, `tetinico_n02`) and two cubes in a
@@ -302,8 +304,14 @@ cube (`cubincub_n02`).
   checked by the kernel (`decide +kernel`).
   - 13 pairs: `IsMinEdge K C 2 s`, the full statement s\* = s, with s in closed form.
   - 6 pairs: `EdgeBetween K C 2 a b`, an enclosure of s\* with b − a ≤ 6 × 10⁻¹⁰.
-- **Outside Lean.** For the six, the equality s\* = s0 with an algebraic number s0 is computer-assisted. It uses exact
-  arithmetic in the number field of s0 and ball arithmetic for signs, in Python.
+  - Added in the revision (v1.1.0):
+    - `IsMinEdge dod tet 2 s√` for the closed form s√ of `dodintet_n02` (`Formal/SpecEq.lean`). So that record is
+      now proved in Lean in full, for its closed form. That s√ is the root of the degree-16 polynomial is checked
+      exactly outside Lean (`review/150/dodintet_radicals.py`).
+    - The far region at the equality target for cubindod, icoinico, dodindod and octinoct (`P1k.*.far_eq`).
+    - That allowing reflections changes no value (`Formal/Refl.lean`).
+- **Outside Lean.** For five of the six, the equality s\* = s0 with an algebraic number s0 is computer-assisted. It
+  uses exact arithmetic in the number field of s0 and ball arithmetic for signs, in Python.
 
 | Record | s\*(K, C, 2) | In Lean | Lean theorem (`PackLean.Formal.`…) |
 |---|---|---|---|
@@ -321,7 +329,7 @@ cube (`cubincub_n02`).
 | `dodincub_n02` | (16 + 334√2 + 46√5 + 137√10)/267 | `IsMinEdge` | `Cases.DodCub.dodincub_n02_proof` |
 | `dodinoct_n02` | (411√2 + 157√10)/228 | `IsMinEdge` | `Cases.DodOct.dodinoct_n02_proof` |
 | `tetintet_n02` | s0 ≈ 1.9535642446, degree 5 | `EdgeBetween` | `Cases.TetTet.tetintet_n02_proof` |
-| `dodintet_n02` | s0 ≈ 8.4777897361, degree 16 (a closed form in square roots, below) | `EdgeBetween` | `Cases.DodTet.dodintet_n02_proof` |
+| `dodintet_n02` | s0 ≈ 8.4777897361, degree 16 (a closed form in square roots, below) | `EdgeBetween`; since v1.1.0 `IsMinEdge` for the closed form | `Cases.DodTet.dodintet_n02_proof`; `PackLean.A9q.Main.dodintet_n02_eq_proof` |
 | `cubindod_n02` | s0 ≈ 0.9155438532, degree 32 | `EdgeBetween` | `Cases.CubDodR.cubindod_n02_proof` |
 | `icoinico_n02` | s0 ≈ 1.9630860471, degree 48 | `EdgeBetween` | `Cases.IcoIco.icoinico_n02_proof` |
 | `dodindod_n02` | s0 ≈ 1.9875980855, degree 28 | `EdgeBetween` | `Cases.DodDod.dodindod_n02_proof` |
@@ -350,6 +358,13 @@ ran on GitHub-hosted runners with a read-only token.
   arguments of Sections 2 to 7 and Appendix A were re-derived. No error was found.
 - **The six polynomials,** checked with independent code: irreducible, with the root counts and isolating intervals
   as stated, and every Lean enclosure contains s0.
+- **The revision** (1 December 2026, report section 6):
+  - No `.lean` file of v1.0.0 changed, and the certificate records are unchanged.
+  - The 330 generated modules of the dodintet equality, written here with the authors' generators, match their
+    SHA-256 list.
+  - The new theorems were built on top of the v1.0.0 build: 571 modules, none failed. They use only the standard
+    axioms ([printout](../review/150/lean_results/Rev.out)).
+  - All Python checks pass with the fixed checkers.
 - **Trusted, not checked:** Lean, Mathlib and the kernel; that `Formal/Spec.lean` matches the paper's definition,
   which rests on reading it; and, for the six equalities, the Python checkers. The far and local certificate checks
   in the number fields were run, not re-implemented.
@@ -374,10 +389,11 @@ radicals:
 - `cubindod_n02`, `dodindod_n02`, `icoinico_n02`: over ℚ(√5) the Galois group contains an alternating group, by
   Jordan's theorem (`review/150/galois_q5.py`).
 
-## 2. Proven elsewhere, not in Lean (40 records)
+## 2. Proven elsewhere, not in Lean (39 records)
 
-Counted here: Hosono's 27 records; the seven n = 3–5 records of #131; and the six algebraic values of #150
-(section 1), whose equality s\* = s0 is computer-assisted, with only the enclosure in Lean.
+Counted here: Hosono's 27 records; the seven n = 3–5 records of #131; and five of the six algebraic values of #150
+(section 1), whose equality s\* = s0 is computer-assisted, with only the enclosure in Lean. The sixth,
+`dodintet_n02`, is proved in Lean for its closed form since the revision.
 
 ### Hiroaki Hosono: computer-assisted proofs (27 records)
 
@@ -584,8 +600,9 @@ tetrahedron turned out to have a closed form in square roots.
   centre with the opposite vertex towards a corner (the facet-width argument). Two steps are missing: that a
   tetrahedron of the second kind meets any tetrahedron containing the ball, and that two of the second kind
   point to opposite corners. Then three cannot fit. This is a plan, not yet a proof.
-- n = 2 is settled for all 25 pairs of Platonic solids (section 1, #150). What is left there is to prove the six
-  algebraic equalities s\* = s0 in Lean, where only their enclosures are proven so far. Another next step is
+- n = 2 is settled for all 25 pairs of Platonic solids (section 1, #150). What is left there is to prove five
+  algebraic equalities s\* = s0 in Lean: tetintet, and, beyond their far regions, the four with a symmetric container.
+  Only their enclosures are proven so far. dodintet's is done, since the revision of #150. Another next step is
   `octintet_n05` / `icointet_n05` in Lean, a short argument with inscribed balls.
 - Plateaus starting above n = 2, which need new ideas:
   - octahedra in an octahedron, n = 3–6 (s = 2)

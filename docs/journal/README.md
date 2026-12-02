@@ -1,6 +1,6 @@
 # Polyhedra in Polyhedra Journal
 
-The Journal is an open-access editorial programme with an inaugural Q4 2026 issue in progress. New research articles require two independent expert reports and an unconflicted handling editor's acceptance decision. Alejandro Zarzuelo Urdiales is the editor and reviewer. The Journal is seeking additional editors; further appointments are listed after agreement. The founder's own papers still require independent handling and review. A named independent editorial board and completed reviews are not claimed at launch.
+The Journal is an open-access editorial programme with an inaugural Q4 2026 issue in progress. Papers that pass the editor's initial review are published as preprints of the Journal. When an issue closes, the chief editor engages independent reviewers for its preprints; new research articles require two independent expert reports and an unconflicted handling editor's acceptance decision. Until then every paper of the Journal, including the editor's own, remains a preprint. Alejandro Zarzuelo Urdiales is the editor and reviewer. The Journal is seeking additional editors; further appointments are listed after agreement. The founder's own papers still require independent handling and review. A named independent editorial board and completed reviews are not claimed at launch.
 
 The launch research library indexes existing works. It does not retrospectively accept, peer review or republish them. Original venues, licenses, versions and review status remain visible on each paper page. It contains 14 research papers and eight datasets, software releases or construction resources. The three original Zenodo deposits are two preprints and one dataset.
 
@@ -16,6 +16,8 @@ The launch research library indexes existing works. It does not retrospectively 
 - Construction repositories retain their contributor credit and are not labelled research papers. The scope excludes 2D packing.
 
 ## Editorial operation
+
+The preprints of Volume 1, Issue 1 are Papers I–IV of the editor's series and Hirotaka Nakano's *Two Platonic solids in a Platonic container* (#150; the editor's report is `review/150/REPORT.md`). They are the `preprints` group of `papers.json`.
 
 The website's editorial policy explains screening, review, author responses, conflicts, acceptance, corrections, rights and fees. The GitHub paper form receives public editorial enquiries; it does not invoke packing-certification automation or accept a paper automatically. Authors should link a public manuscript and omit private information. Reviews and reviewer identities are made public only with consent.
 
