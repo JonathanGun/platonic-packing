@@ -1,0 +1,84 @@
+'review150_dodintet_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.A9q.Main.dodintet_n02_eq_proof : PackLean.Formal.dodintet_n02_eq
+'PackLean.A9q.Main.dodintet_n02_eq_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.A9q.BunX.All.okAll : PackLean.A9q.FarX.RecsOkX PackLean.E3i.Bun.Recs.recsAll
+'PackLean.A9q.BunX.All.okAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.A9q.LocalXDone.hlocX : PackLean.A9q.FarX.HLocX
+'PackLean.A9q.LocalXDone.hlocX' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.P1k.CubDodEq.far_eq : ∀ R ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+  ∀ (t : PackLean.Formal.E3) (S : ℝ),
+    PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.CubDodEq.PEq.Pe)
+        PackLean.P1k.CubDodEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.CubDodEq.PEq.Pe)
+        PackLean.P1k.CubDodEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.CubDodEq.PEq.Pe)
+        (PackLean.Formal.FarAccept.D0r PackLean.P1k.CubDodEq.PEq.Pe) R t S →
+      ∃ Q ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+        (∃ t',
+            PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.CubDodEq.PEq.Pe)
+              PackLean.P1k.CubDodEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.CubDodEq.PEq.Pe)
+              PackLean.P1k.CubDodEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.CubDodEq.PEq.Pe)
+              (PackLean.Formal.FarAccept.D0r PackLean.P1k.CubDodEq.PEq.Pe) Q t' S) ∧
+          (PackLean.Formal.FarAccept.Sb PackLean.P1k.CubDodEq.PEq.Pe ≤ S ∨
+            ∃ u,
+              PackLean.Formal.Charts.ChartPt Q (↑PackLean.P1k.CubDodEq.PEq.Pe.rden) 0 u ∧
+                ∀ (i : Fin 3), |u i| ≤ ↑PackLean.P1k.CubDodEq.PEq.Pe.r0)
+'PackLean.P1k.CubDodEq.far_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.P1k.IcoIcoEq.far_eq : ∀ R ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+  ∀ (t : PackLean.Formal.E3) (S : ℝ),
+    PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.IcoIcoEq.PEq.Pe)
+        PackLean.P1k.IcoIcoEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.IcoIcoEq.PEq.Pe)
+        PackLean.P1k.IcoIcoEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.IcoIcoEq.PEq.Pe)
+        (PackLean.Formal.FarAccept.D0r PackLean.P1k.IcoIcoEq.PEq.Pe) R t S →
+      ∃ Q ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+        (∃ t',
+            PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.IcoIcoEq.PEq.Pe)
+              PackLean.P1k.IcoIcoEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.IcoIcoEq.PEq.Pe)
+              PackLean.P1k.IcoIcoEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.IcoIcoEq.PEq.Pe)
+              (PackLean.Formal.FarAccept.D0r PackLean.P1k.IcoIcoEq.PEq.Pe) Q t' S) ∧
+          (PackLean.Formal.FarAccept.Sb PackLean.P1k.IcoIcoEq.PEq.Pe ≤ S ∨
+            ∃ u,
+              PackLean.Formal.Charts.ChartPt Q (↑PackLean.P1k.IcoIcoEq.PEq.Pe.rden) 0 u ∧
+                ∀ (i : Fin 3), |u i| ≤ ↑PackLean.P1k.IcoIcoEq.PEq.Pe.r0)
+'PackLean.P1k.IcoIcoEq.far_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.P1k.DodDodEq.far_eq : ∀ R ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+  ∀ (t : PackLean.Formal.E3) (S : ℝ),
+    PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.DodDodEq.PEq.Pe)
+        PackLean.P1k.DodDodEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.DodDodEq.PEq.Pe)
+        PackLean.P1k.DodDodEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.DodDodEq.PEq.Pe)
+        (PackLean.Formal.FarAccept.D0r PackLean.P1k.DodDodEq.PEq.Pe) R t S →
+      ∃ Q ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+        (∃ t',
+            PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.DodDodEq.PEq.Pe)
+              PackLean.P1k.DodDodEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.DodDodEq.PEq.Pe)
+              PackLean.P1k.DodDodEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.DodDodEq.PEq.Pe)
+              (PackLean.Formal.FarAccept.D0r PackLean.P1k.DodDodEq.PEq.Pe) Q t' S) ∧
+          (PackLean.Formal.FarAccept.Sb PackLean.P1k.DodDodEq.PEq.Pe ≤ S ∨
+            ∃ u,
+              PackLean.Formal.Charts.ChartPt Q (↑PackLean.P1k.DodDodEq.PEq.Pe.rden) 0 u ∧
+                ∀ (i : Fin 3), |u i| ≤ ↑PackLean.P1k.DodDodEq.PEq.Pe.r0)
+'PackLean.P1k.DodDodEq.far_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+PackLean.P1k.OctOctEq.far_eq : ∀ R ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+  ∀ (t : PackLean.Formal.E3) (S : ℝ),
+    PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.OctOctEq.PEq.Pe)
+        PackLean.P1k.OctOctEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.OctOctEq.PEq.Pe)
+        PackLean.P1k.OctOctEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.OctOctEq.PEq.Pe)
+        (PackLean.Formal.FarAccept.D0r PackLean.P1k.OctOctEq.PEq.Pe) R t S →
+      ∃ Q ∈ Matrix.specialOrthogonalGroup (Fin 3) ℝ,
+        (∃ t',
+            PackLean.Formal.PolyLP.polyLP (PackLean.Formal.FarAccept.Vv PackLean.P1k.OctOctEq.PEq.Pe)
+              PackLean.P1k.OctOctEq.PEq.Pe.verts.length (PackLean.Formal.FarAccept.NCv PackLean.P1k.OctOctEq.PEq.Pe)
+              PackLean.P1k.OctOctEq.PEq.Pe.normals.length (PackLean.Formal.FarAccept.N0v PackLean.P1k.OctOctEq.PEq.Pe)
+              (PackLean.Formal.FarAccept.D0r PackLean.P1k.OctOctEq.PEq.Pe) Q t' S) ∧
+          (PackLean.Formal.FarAccept.Sb PackLean.P1k.OctOctEq.PEq.Pe ≤ S ∨
+            ∃ u,
+              PackLean.Formal.Charts.ChartPt Q (↑PackLean.P1k.OctOctEq.PEq.Pe.rden) 0 u ∧
+                ∀ (i : Fin 3), |u i| ≤ ↑PackLean.P1k.OctOctEq.PEq.Pe.r0)
+'PackLean.P1k.OctOctEq.far_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PackLean.Formal.fitsRefl_iff_fits : ∀ {K : Set PackLean.Formal.E3},
+  PackLean.Formal.IsPlatonic K →
+    ∀ (C : Set PackLean.Formal.E3) (n : ℕ) (s : ℝ), PackLean.Formal.FitsRefl K C n s ↔ PackLean.Formal.Fits K C n s
+'PackLean.Formal.fitsRefl_iff_fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+@PackLean.Formal.isMinEdgeRefl_iff : ∀ {K : Set PackLean.Formal.E3},
+  PackLean.Formal.IsPlatonic K →
+    ∀ (C : Set PackLean.Formal.E3) (n : ℕ) (s : ℝ),
+      PackLean.Formal.IsMinEdgeRefl K C n s ↔ PackLean.Formal.IsMinEdge K C n s
+'PackLean.Formal.isMinEdgeRefl_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
