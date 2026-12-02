@@ -11,6 +11,10 @@ manuscript itself (its Section C). The decision is the editor's.
 and each has exactly the type of its claim in `Formal/Spec.lean`.** Each depends only on the standard axioms
 `propext`, `Classical.choice` and `Quot.sound` (2.2). Everything else is in the table below and in Section 3.
 
+**Revision (1 December 2026).** The revision (v1.1.0/v1.1.1) answers the report. Its new Lean theorems, including the
+dodintet equality, build on top of this build with the standard axioms only, and all Python checks pass with the
+fixed checkers. The paper is now a preprint of the Journal for Volume 1, Issue 1. Details are in Section 6.
+
 ## 1. Summary of the claims
 
 For two copies of a Platonic solid K of edge 1 in a Platonic container C, s\*(K, C, 2) is the smallest edge of C that
@@ -221,3 +225,111 @@ For the revision, as agreed with the author on #150:
   release of the certificates.
 * If the revision adds Lean files, the editor builds the new modules on top of this build. If the Lean files do not
   change, nothing more needs to be built.
+
+## 6. The revision (v1.1.0 and v1.1.1, 1 December 2026)
+
+The author revised the paper and the certificates after this report
+([#150](https://github.com/alejandrozu/platonic-packing/issues/150)). The material is release v1.1.0 of the
+certificates repository (commit `54060ec691`, [doi:10.5281/zenodo.24706590](https://doi.org/10.5281/zenodo.24706590)).
+v1.1.1 (commit `e3d973de2c`) differs from it only in `CITATION.cff`, `README.md` and the PDF, which is 46 pages
+(the submitted one had 31).
+
+### 6.1 What changed in the code and data
+
+Checked with `git diff v1.0.0 v1.1.0`:
+* **No `.lean` file of v1.0.0 changed.** Under `lean/`, 166 files were added. Five files were edited: `README.md`, the
+  two SHA-256 lists, `build.py` and `tools/check.py`. `lean-toolchain`, `lakefile.toml` and `lake-manifest.json` are
+  unchanged. So the build of section 2.2, and its nineteen theorems, still apply.
+* **The certificate records are unchanged.** In `certificates/`, only the manifests and stored test results of
+  octincub n = 9, dodinico n = 13 and tetintet n = 3 were regenerated, because they hold the SHA-256 of entry scripts
+  that changed. The SHA-256 of every record is the same as in v1.0.0.
+* **The checkers were fixed** where a broken record or run could still pass (the author's response, item 7). Our
+  logs of v1.0.0 show that the two equality chains concerned reported their own pass (`chain pass/fail True`), so
+  the results of section 2 do not depend on those weaknesses.
+
+### 6.2 The new Lean files, built on top of the v1.0.0 build
+
+The new files were built on GitHub-hosted runners with a read-only token, on top of the v1.0.0 build, with the same
+pinned Lean v4.36.0-rc2 (`review150r-gen`, `review150-lean` and `review150-case` in mode `rev`).
+* **The generated modules.** The 330 modules that are not stored (`A9q/GenX` 101, `BunX` 153, `LocalXK` 76) were
+  written with the authors' generators (run 46730086373), after the merged E3i far trees (`coarsen.py`, 90 minutes).
+  All 330 match `lean/tools/a9q/sha256_a9q.txt`. The audit for code that runs while Lean compiles finds nothing
+  outside the files reviewed by hand, in the new stored files or in the generated ones.
+* **The build.** The closure of the new theorems has 571 modules, 446 of them certificate modules. They were compiled
+  in five waves of 47 runner jobs (runs 46748148593, 46761936119, 46764664476, 46768431880, 46772052540), and the rest
+  in the assembly (run 46786757956). None failed. Every module compiled in more than one job (249 in the logs that were
+  tallied) gave byte-identical `.olean` files. The largest peak memory was 13.7 GB.
+* **The check file** `PackLean/Review150/Rev.lean` (written by `lean150.py`) imports the new modules and states
+  `theorem review150_dodintet_eq : PackLean.Formal.dodintet_n02_eq := PackLean.A9q.Main.dodintet_n02_eq_proof`. So
+  the dodintet equality has exactly the type of the claim in `Formal/SpecEq.lean`, `IsMinEdge dod tet 2 dodintet_s0`.
+  * `dodintet_s0` is the expression in square roots of section 3.3, written out in `SpecEq.lean`.
+  * That it is the root of the degree-16 polynomial is checked exactly outside Lean
+    (`review/150/dodintet_radicals.py`: its minimal polynomial and the isolating interval).
+* **Axioms.** `#print axioms` lists only `propext`, `Classical.choice` and `Quot.sound` for all ten:
+  * `review150_dodintet_eq`, `dodintet_n02_eq_proof`, `BunX.All.okAll` and `LocalXDone.hlocX`;
+  * the four `P1k.*.far_eq`;
+  * `fitsRefl_iff_fits` and `isMinEdgeRefl_iff`.
+
+  The printout is `review/150/lean_results/Rev.out`.
+* **What the new theorems add.**
+  * With the equality, `dodintet_n02` is proved in Lean in full, for its closed form.
+  * `far_eq` brings into Lean the far region of the equality proofs of cubindod, icoinico, dodindod and octinoct. The
+    rest of those four proofs (S̄ > C₀s₀, the local region, the upper bound) stays in Python, as the paper says.
+
+### 6.3 Python, with the v1.1.0 checkers
+
+Run on GitHub-hosted runners with a read-only token (`review150-replay`, run 46728278374, at commit `54060ec691`),
+with Python 3.10 and the pinned packages. Python's digit limit was left at its default (4,300), so the checkers had
+to lift it themselves, as the revision says they do. All 66 jobs passed:
+* **All 30 replays** of `tests/replay_all.py`, including the six equality chains. The chains of tetintet and dodintet
+  now end with `== all tests of this run passed: ['chain']`.
+* **All 21 groups of injected-error tests** (`tests/run_python_tests.py`).
+* **`tests/reject_cg4.py`:** all 8 broken inputs and runs of the checker fixes are rejected for the expected reason.
+  **`tests/reject_cg7.py`:** all 9 are rejected.
+* **`independent/`:** the five checks (cubindod, dodindod, octinoct, icoinico, tetintet), the two interval-form
+  controls (dodindod, and octinoct, which the author had not re-run), the tetintet handover, `p1kc_run.py` (the four
+  symmetric cases with the paper's R̂) and the verdict test all end with `RESULT: PASS`.
+* **The side remarks:**
+  * `verifier/p1_table2.py`: 0 failed, so every statement of Table 2 is confirmed by Sturm sequences.
+  * `verifier/p1_galois.py`: S₅, S₁₀, and S₁₆, S₂₄, S₁₄ over Q(√5); dodintet is solvable.
+  * `verifier/p1_dodintet_radical.py`: the minimal polynomial of √2 times the Ferrari form is P_w, and the form
+    agrees with w0/√2 to 130 digits.
+
+### 6.4 The revised manuscript
+
+* **Required changes (3.3, items 1–3): all made.**
+  * Every checker lifts Python's digit limit itself (Appendix B).
+  * §6.7 says that g bounds the whole remainder (Φ − e)/ρ.
+  * §2.3 has the brackets.
+* **Attributions: made as announced.**
+  * Lemma 4.1 is attributed to Paper II §2, with its Lean proofs.
+  * The 13 closed forms are credited to the catalogue, ten of them from zerogap-packing.
+  * Croft (1980) is cited through Firsching.
+  * The question on cubintet is indeed asked in Paper II §9 (checked in its source).
+* **Narrower claims.** Uniqueness of the optimal configurations is no longer claimed, and the n = 5 values are
+  removed from the paper. They are still claimed in the certificates repository, from #131, so the catalogue does
+  not change.
+* **New material, checked:**
+  * Proposition 2.6. Monotonicity in n and the four-piece configurations give n = 3, 4. The pigeonhole bound
+    L ≥ 20 r_K/√6 for n = 5 is correct: the cells of the inner tetrahedron have diameter √6 L′/4.
+  * Remark 2.5. It agrees with our check of section 3.3. Its odd permutations upgrade "contains the alternating group"
+    to the full S₁₆, S₁₄ and S₂₄.
+  * The existence argument after Lemma 4.1.
+* **Small points for the final version** (no new round of review):
+  1. Appendix D calls the journal's review the first human check. This review was produced by Claude (Anthropic)
+     working for the editor, so it is an AI-assisted assessment. The first human review comes from the independent
+     reviewers when the issue closes.
+  2. §7 and §9 say only that s√ and s0 agree to 79 digits. `review/150/dodintet_radicals.py` checks exactly that the
+     minimal polynomial of s√ is the degree-16 polynomial and that s√ lies in its isolating interval.
+  3. Appendix B says that no full build from a fresh copy of the tag has been made. This review made one: sections
+     2.2 and 6.2.
+  4. Papers II and III and the cube centre lemma should be cited as preprints of the Journal (see 6.5).
+
+### 6.5 Decision
+
+The revision answers the report. Under the Journal's policy (the policies page, "Preprints of the Journal"), the
+paper is published as a **preprint of the Journal for Volume 1, Issue 1 (Q4 2026)**. When the issue closes, the chief
+editor engages independent reviewers for its preprints, and the papers they accept become the issue's articles. Until
+then every paper of the Journal is a preprint, the editor's own included. The papers of the Journal are cited
+accordingly, for example: "Preprint, Polyhedra in Polyhedra Journal, Volume 1, Issue 1 (Q4 2026), not yet peer
+reviewed".

@@ -6,3 +6,6 @@
 * `modules.tsv`: every module compiled in the build (nine review150-lean waves and the case assembly). For each, the
   SHA-256 of its `.olean`, which is identical in every job that compiled it, then the number of jobs, the longest
   compile time, the peak memory, and the status (all `ok`).
+* `Rev.out`: the revision (v1.1.0, 1 Dec 2026). The printout of `PackLean/Review150/Rev.lean`, which states
+  `theorem review150_dodintet_eq : PackLean.Formal.dodintet_n02_eq := PackLean.A9q.Main.dodintet_n02_eq_proof` and
+  prints the type and axioms of the new main theorems (review150-case run 46786757956, mode `rev`).
